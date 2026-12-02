@@ -168,6 +168,305 @@
     "followup": {
       "url": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
       "label": "Compare the first drawing with the corrected elbow"
+    },
+    "reuse": [
+      {
+        "author": "@elvar_official",
+        "url": "https://x.com/elvar_official/status/2127473573359186220",
+        "summary": "A reader used the same idea on a hand. Dragging a slider closes the fingers into a fist.",
+        "result_url": "https://video.twimg.com/amplify_video/2127472469942419456/vid/avc1/720x900/psVlGccaxWr3ZhZR.mp4?tag=29",
+        "result_label": "▶ Hand demo (0:30)",
+        "highlight": true
+      }
+    ]
+  },
+  {
+    "id": "watercolor-tree",
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@dhvanil",
+    "source_language": "en",
+    "source_date": "2026-11-07",
+    "added_on": "2026-12-03",
+    "collection": "initial-2026-12-03",
+    "url": "https://x.com/dhvanil/status/2118756173721575767",
+    "title": "Claude used a robot arm to paint an autumn tree. When it ran short of colors, it mixed and photographed new shades on a second palette.",
+    "summary": "A camera let Claude check each new shade against the paint it had already mixed. The author counted 303 marks over about four and a half hours.",
+    "result": {
+      "url": "https://x.com/dhvanil/status/2118756173721575767",
+      "label": "Watch the demonstration",
+      "video": "https://video.twimg.com/amplify_video/2118756049909882880/vid/avc1/810x720/bOkfDazLbJp04OkG.mp4?tag=29",
+      "video_seconds": 24
+    }
+  },
+  {
+    "id": "sonata-score",
+    "group": "challenge",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@imjustnewatai",
+    "source_language": "en",
+    "source_date": "2026-11-10",
+    "added_on": "2026-12-03",
+    "collection": "initial-2026-12-03",
+    "url": "https://x.com/imjustnewatai/status/2119919644836347926",
+    "title": "Claude wrote a Beethoven-style sonata movement in LilyPond. You can follow the score as each note plays.",
+    "summary": "The author says every note in the video comes from the LilyPond file Claude wrote. The recording plays alongside the score and keyboard.",
+    "result": {
+      "url": "https://x.com/imjustnewatai/status/2119919644836347926",
+      "label": "Watch the demonstration",
+      "video": "https://video.twimg.com/amplify_video/2119919333140840449/vid/avc1/1280x720/GIknIxNelGC3j8_M.mp4?tag=29",
+      "video_seconds": 171
+    }
+  },
+  {
+    "id": "video-edit-by-example",
+    "group": "explain",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@leaf_sanren",
+    "source_language": "zh",
+    "source_date": "2026-12-01",
+    "added_on": "2026-12-03",
+    "url": "https://x.com/leaf_sanren/status/2127723096878748133",
+    "title": "Given a reference clip, Gemini cut a talking-head video to match its rhythm, then moved a graphic that covered the speaker’s eyes.",
+    "summary": "The author supplied the raw footage and a magazine-style reference. Gemini sampled frames from its first edit, spotted the misplaced red stamp and rendered the 18-second cut again.",
+    "result": {
+      "url": "https://x.com/leaf_sanren/status/2127723096878748133",
+      "label": "Watch the demonstration",
+      "video": "https://video.twimg.com/amplify_video/2127721723898605568/vid/avc1/720x1280/lb-AIvt38dxc3p7s.mp4?tag=29",
+      "video_seconds": 18
+    }
+  },
+  {
+    "id": "cartoon-that-waits",
+    "group": "make",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "@linxiaobei888",
+    "source_language": "zh",
+    "source_date": "2026-11-10",
+    "added_on": "2026-12-03",
+    "collection": "initial-2026-12-03",
+    "url": "https://x.com/linxiaobei888/status/2120050837347258451",
+    "title": "A parent made an English cartoon that asks a question, then leaves a beat for his child to answer aloud.",
+    "summary": "The demo teaches food words. The quoted request is the author’s example for a different episode about jumping, with crayon drawings and a toy march.",
+    "result": {
+      "url": "https://github.com/lwmxiaobei/xiaobei-skills/tree/main/kids-english-video",
+      "label": "Get the lesson maker",
+      "video": "https://video.twimg.com/amplify_video/2120047220783558656/vid/avc1/1280x720/AbHlI8G-ECYAq6Cl.mp4?tag=29",
+      "video_seconds": 139
+    },
+    "excerpt": "做一集 Can you jump? 蜡笔风，玩具进行曲",
+    "followup": {
+      "url": "https://x.com/linxiaobei888/status/2119978892861829227",
+      "label": "The first episode he made for his son"
+    }
+  },
+  {
+    "id": "pop-up-poems",
+    "group": "explain",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "@lxfater",
+    "source_language": "zh",
+    "source_date": "2026-11-17",
+    "added_on": "2026-12-03",
+    "collection": "initial-2026-12-03",
+    "url": "https://x.com/lxfater/status/2122615741568733237",
+    "title": "An uncle used Qwen to turn four Chinese poems into a digital pop-up book. The landscape unfolds as each page turns, and a tap reads the poem aloud.",
+    "summary": "The hardest part was folding each landscape back into its page. The author asked Qwen to record its page turns and compare them with examples, then chose the visuals and sounds.",
+    "result": {
+      "url": "https://x.com/lxfater/status/2122615741568733237",
+      "label": "Watch the demonstration",
+      "video": "https://video.twimg.com/amplify_video/2122599576855355393/vid/avc1/1248x720/1mDKFnGzVArlC5gt.mp4?tag=29",
+      "video_seconds": 147
+    },
+    "excerpt": "去网上参考一些项目，读代码、学原理，再录视频对照着改，做到至少有别人八分顺畅为止。"
+  },
+  {
+    "id": "renaissance-letter",
+    "group": "explain",
+    "task": "work",
+    "evidence": "artifact",
+    "author": "@fofrAI",
+    "source_language": "en",
+    "source_date": "2026-11-18",
+    "added_on": "2026-12-03",
+    "collection": "initial-2026-12-03",
+    "url": "https://x.com/fofrAI/status/2122745728359403942",
+    "title": "Gemini matched a 1466 Milanese letter to a surviving cipher key. You can inspect its proposed reading symbol by symbol.",
+    "summary": "The author reports a reading of 18 encrypted lines. The viewer puts the manuscript, key and proposed Italian words side by side.",
+    "result": {
+      "url": "https://www.fofr.ai/bianco-1466-cipher/inspect",
+      "label": "Inspect the manuscript",
+      "image": "https://pbs.twimg.com/media/HXbAdqNX0AAy2sq.jpg?name=medium",
+      "alt": "A word from the manuscript opened beside the historical key, with the matching symbols highlighted"
+    },
+    "followup": {
+      "url": "https://x.com/fofrAI/status/2123097273618006072",
+      "label": "How to read a word against the key"
+    }
+  },
+  {
+    "id": "lidar-earthworks",
+    "group": "challenge",
+    "task": "work",
+    "evidence": "artifact",
+    "author": "@chrissotraidis",
+    "source_language": "en",
+    "source_date": "2026-11-26",
+    "added_on": "2026-12-03",
+    "url": "https://x.com/chrissotraidis/status/2125907797653209488",
+    "title": "In a blind test, an archaeology agent found 67 of 105 known features in lidar scans. It often missed small, low mounds.",
+    "summary": "The developer tested Dighouse blind on 13 known sites. It strips away the tree cover and checks the ground in cross-section. The reported score counts previously documented features.",
+    "result": {
+      "url": "https://x.com/chrissotraidis/status/2125907797653209488",
+      "label": "Watch the demonstration",
+      "video": "https://video.twimg.com/amplify_video/2125907186266365952/vid/avc1/1280x720/HP9rbCGSWCgDwP6s.mp4?tag=29",
+      "video_seconds": 65
+    }
+  },
+  {
+    "id": "tristan-tube",
+    "group": "make",
+    "task": "life",
+    "evidence": "artifact",
+    "author": "@karpathy",
+    "source_language": "en",
+    "source_date": "2026-11-08",
+    "added_on": "2026-12-03",
+    "collection": "initial-2026-12-03",
+    "url": "https://x.com/karpathy/status/2119114537442189652",
+    "title": "Karpathy gave Claude a ranked list of YouTube channels and got a 47,000-video library with a TV mode.",
+    "summary": "The source was Tristan Hume’s personal channel ranking. Karpathy reports building the viewer in three minutes and later described his request from memory.",
+    "result": {
+      "url": "https://karpathy.ai/tristan-tube/",
+      "label": "Open TristanTube"
+    },
+    "followup": {
+      "url": "https://x.com/karpathy/status/2119130029699547594",
+      "label": "How the author remembers asking for TV mode"
+    }
+  },
+  {
+    "id": "sheep-gate",
+    "group": "ask",
+    "task": "life",
+    "evidence": "artifact",
+    "author": "@tlrobinson",
+    "source_language": "en",
+    "source_date": "2026-11-20",
+    "added_on": "2026-12-03",
+    "url": "https://x.com/tlrobinson/status/2123594585503068273",
+    "title": "Claude uses a camera and feeder to bring sheep in at night. If one wanders back out as the gate closes, it tries again.",
+    "summary": "The owner gave Claude control of the feeder and enclosure door. His screenshot pairs the camera views with Claude’s account of the evening check.",
+    "result": {
+      "url": "https://x.com/tlrobinson/status/2123594585503068273/photo/1",
+      "label": "See the camera log"
+    },
+    "followup": {
+      "url": "https://x.com/tlrobinson/status/2123680194305352188",
+      "label": "What happens when a sheep walks back out"
+    }
+  },
+  {
+    "id": "one-file-space-game",
+    "group": "challenge",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@kevin_t_ngo",
+    "source_language": "en",
+    "source_date": "2026-11-27",
+    "added_on": "2026-12-03",
+    "url": "https://x.com/kevin_t_ngo/status/2125982976483975534",
+    "title": "A playable space dungeon fits in one 164 kB HTML file. The code makes every texture, model and sound.",
+    "summary": "The author asked Fable for a space dungeon crawler and published the game as a single file. The same HTML opens directly in a browser.",
+    "result": {
+      "url": "https://kevintngo.github.io/voidlight/",
+      "label": "Play the game",
+      "video": "https://video.twimg.com/amplify_video/2125982823983267840/vid/avc1/720x720/z98oYc008gTINmDb.mp4?tag=29",
+      "video_seconds": 46
+    }
+  },
+  {
+    "id": "drive-shenzhen",
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@KinGao476942",
+    "source_language": "zh",
+    "source_date": "2026-11-21",
+    "added_on": "2026-12-03",
+    "url": "https://x.com/KinGao476942/status/2123967104601014521",
+    "title": "A builder turned Shenzhen’s street map into a city you can fly over, land in and drive through, with 83,182 buildings.",
+    "summary": "The author credits OpenStreetMap for the city data and Claude and Tripo for building the game. The demo drops from an aerial view to a drive on the expressway.",
+    "result": {
+      "url": "https://gtashenzhen.com/",
+      "label": "Explore Shenzhen",
+      "video": "https://video.twimg.com/amplify_video/2123966636378206208/vid/avc1/1280x720/6dBnu2c5AjWKztwT.mp4?tag=29",
+      "video_seconds": 43
+    }
+  },
+  {
+    "id": "rotary-encoder-scope",
+    "group": "make",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@CKalitin",
+    "source_language": "en",
+    "source_date": "2026-11-10",
+    "added_on": "2026-12-03",
+    "collection": "initial-2026-12-03",
+    "url": "https://x.com/CKalitin/status/2119937927866380794",
+    "title": "In five minutes, an engineer had Claude turn rotary-encoder readings into a live oscilloscope display.",
+    "summary": "The author’s bench recording shows the encoder beside the custom debugging interface.",
+    "result": {
+      "url": "https://x.com/CKalitin/status/2119937927866380794",
+      "label": "Watch the demonstration",
+      "video": "https://video.twimg.com/amplify_video/2119937858345775104/vid/avc1/720x1280/zDVpVBI4alO_kEJT.mp4?tag=29",
+      "video_seconds": 44
+    }
+  },
+  {
+    "id": "robot-fixture",
+    "group": "make",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@DrJoyee",
+    "source_language": "en",
+    "source_date": "2026-11-15",
+    "added_on": "2026-12-03",
+    "collection": "initial-2026-12-03",
+    "url": "https://x.com/DrJoyee/status/2121802576572420351",
+    "title": "Claude wrote code for a robot arm to seat a metal plate in a fixture, plug in a connector and close the lid.",
+    "summary": "The video follows the same assembly through all three steps and shows the failed attempts to seat the connector. The team reports that the arm ran without teleoperation.",
+    "result": {
+      "url": "https://x.com/DrJoyee/status/2121802576572420351",
+      "label": "Watch the demonstration",
+      "video": "https://video.twimg.com/amplify_video/2121802465737850881/vid/avc1/1280x720/5Iq_-kw-KN3zoojP.mp4?tag=29",
+      "video_seconds": 90
+    }
+  },
+  {
+    "id": "black-hole-ring",
+    "group": "explain",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "@SidraMiconi",
+    "source_language": "en",
+    "source_date": "2026-11-19",
+    "added_on": "2026-12-03",
+    "collection": "initial-2026-12-03",
+    "url": "https://x.com/SidraMiconi/status/2123098987817497062",
+    "title": "One prompt and four corrections turned a black-hole rendering into a size comparison you can check against telescope measurements.",
+    "summary": "The author separates the measured ring around Sagittarius A* from the simulated disk colors. The video labels the measurements and lets the viewer compare the predicted and observed sizes.",
+    "result": {
+      "url": "https://x.com/SidraMiconi/status/2123098987817497062",
+      "label": "Watch the demonstration",
+      "video": "https://video.twimg.com/ext_tw_video/2123098918477312000/pu/vid/avc1/1280x720/90IUc0w-PE31PtXf.mp4?tag=12",
+      "video_seconds": 26
     }
   }
 ]

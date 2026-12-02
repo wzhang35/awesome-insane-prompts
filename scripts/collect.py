@@ -33,8 +33,8 @@ def post_time(post_id):
     return datetime.fromtimestamp(((post_id >> 22) + X_EPOCH_MS) / 1000, SGT)
 
 
-def window_start(day):
-    return day - timedelta(days=WINDOW_DAYS - 1)
+def window_start(day, days=WINDOW_DAYS):
+    return day - timedelta(days=days - 1)
 
 
 def keep_through(day):
@@ -44,11 +44,11 @@ def keep_through(day):
     return date(year, month, min(day.day, monthrange(year, month)[1]))
 
 
-def recent_post(url, now):
+def recent_post(url, now, days=WINDOW_DAYS):
     match = post_parts(url)
     posted = post_time(int(match["id"]))
-    if posted > now or posted.date() < window_start(now.date()):
-        raise ValueError(f"X original is outside the current {WINDOW_DAYS}-day window: {url}")
+    if posted > now or posted.date() < window_start(now.date(), days):
+        raise ValueError(f"X original is outside the current {days}-day window: {url}")
     return match
 
 

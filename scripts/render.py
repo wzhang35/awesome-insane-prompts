@@ -8,7 +8,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from collect import SGT, keep_through, post_parts, post_time, recent_post, window_start
+from collect import SGT, WINDOW_DAYS, keep_through, post_parts, post_time, recent_post, window_start
 
 ROOT = Path(__file__).resolve().parents[1]
 ISSUES = "https://github.com/wzhang35/awesome-insane-prompts/issues/new"
@@ -57,6 +57,13 @@ def checked_prompt(value):
         raise ValueError("expected nonempty prompt text with LF line endings")
 
 
+def admission_days(case, day):
+    # The inaugural retrospective searched 30 days on December 3. Daily discovery uses 14.
+    if case.get("collection") == "initial-2026-12-03" and day == date(2026, 12, 3):
+        return 30
+    return WINDOW_DAYS
+
+
 def validate(cases, now):
     if not isinstance(cases, list):
         raise ValueError("catalogue must be a list")
@@ -71,8 +78,9 @@ def validate(cases, now):
         added = date.fromisoformat(case["added_on"])
         if published > now or published.date().isoformat() != case.get("source_date"):
             raise ValueError(f"original X post date mismatch: {key}")
-        if not window_start(added) <= published.date() <= added <= now.date():
-            raise ValueError(f"case must be admitted within 14 days of the original: {key}")
+        days = admission_days(case, added)
+        if not window_start(added, days) <= published.date() <= added <= now.date():
+            raise ValueError(f"case must be admitted within {days} days of the original: {key}")
         if now.date() > keep_through(published.date()):
             raise ValueError(f"expired X post: {key}. Run scripts/render.py --prune")
         checked_text(case["author"])
@@ -279,7 +287,7 @@ def main():
         originals = {c["id"]: c["url"] for c in before}
         for case in cases:
             if originals.get(case["id"]) != case["url"]:
-                recent_post(case["url"], now)
+                recent_post(case["url"], now, admission_days(case, now.date()))
     if args.filter:
         if args.check:
             parser.error("--filter cannot be used with --check")
