@@ -4,7 +4,7 @@ A collection of unusual things people have asked AI to do. Each case links to th
 
 [Browse by task](#browse-by-task) · [Share a case or a result / 投稿或反馈](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml)
 
-16 cases · Latest addition 2026-12-02
+22 cases · Latest addition 2026-12-02
 
 ## See the results
 
@@ -13,12 +13,13 @@ A collection of unusual things people have asked AI to do. Each case links to th
 | [Make the invisible steps of an algorithm visible](#case-word-cloud)<br>Simon Willison | [<img src="https://static.simonwillison.net/static/2026/animated-word-cloud-demo.gif" alt="Play the animation" width="175">](https://tools.simonwillison.net/animated-word-cloud)<br>[Play the animation](https://tools.simonwillison.net/animated-word-cloud) |
 | [给熟词写一条不正经的词典释义](#case-word-cards)<br>李继刚 | [<img src="https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/10.png" alt="看「OpenAI」词卡" width="175">](https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/10.png)<br>[看「OpenAI」词卡](https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/10.png) |
 | [Ask a critic to infer your intent before you reveal it](#case-cold-read)<br>Yves-Marie Stranger | “What happens if you make the author disappear by multiplying him?”<br>[Read the author’s conversation](https://uthiopia.com/chatgpt-literary-critic/) |
+| [只用代码拍《桃花源记》，把镜头和光色留给导演](#case-peach-blossom-film)<br>cookiesheep | [看《桃花源记》短片片段](https://x.com/abdussamad22940/status/2124081138432131161) |
 
 ## Browse by task
 
-- **Writing & making things** · [Give a painting a playable rule](#case-fog-game) / [给熟词写一条不正经的词典释义](#case-word-cards) / [让直译、意译、文学译法同台](#case-translation-triptych) / [Test a writer with a lifetime word budget](#case-forty-seven-words) / [Ask a critic to infer your intent before you reveal it](#case-cold-read)
-- **Learning & teaching** · [Make the invisible steps of an algorithm visible](#case-word-cloud) / [Switch seats and teach the AI](#case-teach-the-ai) / [Rebuild a historical machine so you can watch its memory change](#case-relay-mouse) / [Rehearse a decision that has consequences](#case-simulator)
-- **Product & knowledge work** · [Make the interviewer resolve decisions in dependency order](#case-design-tree) / [Give every new source an editing job in your wiki](#case-wiki-ingest) / [替顾客追问卖点到底有什么用](#case-so-what) / [Turn one market brief into a launch kit](#case-launch-kit)
+- **Writing & making things** · [Give a painting a playable rule](#case-fog-game) / [给熟词写一条不正经的词典释义](#case-word-cards) / [让直译、意译、文学译法同台](#case-translation-triptych) / [Test a writer with a lifetime word budget](#case-forty-seven-words) / [Ask a critic to infer your intent before you reveal it](#case-cold-read) / [只用代码拍《桃花源记》，把镜头和光色留给导演](#case-peach-blossom-film)
+- **Learning & teaching** · [Make the invisible steps of an algorithm visible](#case-word-cloud) / [Switch seats and teach the AI](#case-teach-the-ai) / [Rebuild a historical machine so you can watch its memory change](#case-relay-mouse) / [Rehearse a decision that has consequences](#case-simulator) / [Turn a real piano into the controller for a practice game](#case-piano-practice) / [让 Claude 分派任务、Codex 动手，把读者反馈变成词汇练习](#case-ogden-feedback) / [Ask for a live classroom experiment and keep the inconclusive first round](#case-classroom-eeg)
+- **Product & knowledge work** · [Make the interviewer resolve decisions in dependency order](#case-design-tree) / [Give every new source an editing job in your wiki](#case-wiki-ingest) / [替顾客追问卖点到底有什么用](#case-so-what) / [Turn one market brief into a launch kit](#case-launch-kit) / [Let the empty résumé decide what the AI asks next](#case-resume-interview) / [Read the US economy through a Civilization-style game map](#case-census-game-map)
 - **Software & model evaluation** · [让客户端提速 100 倍，内存和安装包同时缩到百分之一](#case-hundredfold) / [Give sixteen models the same absurd drawing test](#case-pelican)
 - **Everyday life** · [Set a mystery-box cooking challenge with a photo](#case-mystery-pantry)
 
@@ -90,6 +91,18 @@ Stranger opened with a link to his book, shared pages during the exchange and la
 
 [Read the author’s conversation](https://uthiopia.com/chatgpt-literary-critic/)
 
+<a id="case-peach-blossom-film"></a>
+
+### 只用代码拍《桃花源记》，把镜头和光色留给导演
+
+这份图形学作业给短片定了一个约束：所有画面都从代码渲染。作者让 Claude 写 Python，在 Blender 里搭场景，自己定镜头、灯光和色彩，再要求它返工。原帖放出了成片片段。
+
+[cookiesheep](https://x.com/abdussamad22940/status/2124081138432131161) · Published example · zh · 2026-11-21
+
+[看《桃花源记》短片片段](https://x.com/abdussamad22940/status/2124081138432131161)
+
+[看作者解释自己和 Claude 怎么分工](https://x.com/abdussamad22940/status/2124081895663399413)
+
 <a id="group-make"></a>
 
 ## Ask for a working artifact
@@ -136,6 +149,38 @@ Mollick documented a 30-minute experiment spanning market research, copy, graphi
 
 [Ethan Mollick](https://www.oneusefulthing.org/p/superhuman-what-can-ai-do-in-30-minutes) · Author's account · en · 2023-03-25
 
+<a id="case-piano-practice"></a>
+
+### Turn a real piano into the controller for a practice game
+
+Leachman asked Claude to build a tutor that listens to his daughter's keystrokes as she plays. The app shows the score and keyboard, then unlocks a rhythm game once the player passes the sheet-music exercise. The published tutor accepts a USB MIDI keyboard.
+
+[Ryan Leachman](https://x.com/RG_Leachman/status/2035537289812816128) · Published example · en · 2026-03-22
+
+[See Little Maestro Piano Tutor](https://ryanleachmaniac.gumroad.com/l/fojktx)
+
+[Read the author's explanation of how the game unlocks](https://x.com/RG_Leachman/status/2035699313498783943)
+
+<a id="case-census-game-map"></a>
+
+### Read the US economy through a Civilization-style game map
+
+Karpathy asked Claude to populate a strategy-game map with real US data. On the published map, gold represents GDP. Readers can locate a city, switch map layers and consult an almanac that explains the figures. The map covers the contiguous United States.
+
+[Andrej Karpathy](https://x.com/karpathy/status/2125779541952246039) · Published example · en · 2026-11-26
+
+[Explore the map and its almanac](https://karpathy.ai/usaciv/)
+
+<a id="case-ogden-feedback"></a>
+
+### 让 Claude 分派任务、Codex 动手，把读者反馈变成词汇练习
+
+虎小象把基础英语手册发到 X 收意见，再让 Claude 审核、分派修改，由 Codex 实现。更新后的手册可以翻卡练习，也可以点一个词比较近义词。原帖列出了这一轮反馈带来的改动。
+
+[虎小象](https://x.com/hx831126/status/2058745771986661643) · Published example · zh · 2026-05-25
+
+[翻看 850 词手册](https://ogden.munch.love/)
+
 <a id="group-ask"></a>
 
 ## Let the AI take the other seat
@@ -178,6 +223,20 @@ The Mollicks' published simulator prompt specifies a consequential choice after 
 
 [Ethan Mollick & Lilach Mollick](https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Simulator.MD) · Published method · en
 
+<a id="case-resume-interview"></a>
+
+### Let the empty résumé decide what the AI asks next
+
+Ramonov gives ChatGPT a résumé template and asks it to interview the applicant until it can fill the gaps. She suggests supplying the job description to guide the wording. Her post includes the template and a 35-second video.
+
+[Sabrina Ramonov](https://x.com/Sabrina_Ramonov/status/2031229338394243525) · Published method · en · 2026-03-10
+
+**Original prompt**
+
+```text
+interview me one question at a time until you've got enough info to fill this out.
+```
+
 <a id="group-explain"></a>
 
 ## Make the process visible
@@ -213,6 +272,18 @@ The author publishes a working simulation with relay and ladder-logic views. The
 [李继刚](https://github.com/lijigang/write-prompt/blob/main/claude-prompt-%E4%BF%A1%E8%BE%BE%E9%9B%85%E7%BF%BB%E8%AF%91.org) · Published method · zh
 
 Original excerpt · “将用户输入按信达雅三层标准翻译为中文”
+
+<a id="case-classroom-eeg"></a>
+
+### Ask for a live classroom experiment and keep the inconclusive first round
+
+A professor asked Claude Code to build and analyze an EEG exercise for a neuroscience class. In the first game, one participant played 20 rounds. The author reported too few losses and crashes to run the planned comparison. The thread then follows a second task in which the participant judged photographs and received feedback.
+
+[REMAZINE (@gdrpaul)](https://x.com/gdrpaul/status/2127824193475797355) · Author's account · en · 2026-12-02
+
+[See the second task's results chart](https://x.com/gdrpaul/status/2127824204477411500)
+
+[Read why the author skipped the first comparison](https://x.com/gdrpaul/status/2127824196399186403)
 
 ## Contribute
 

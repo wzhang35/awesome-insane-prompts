@@ -240,5 +240,117 @@
     "featured": true,
     "title": "Ask a critic to infer your intent before you reveal it",
     "summary": "Stranger opened with a link to his book, shared pages during the exchange and later discussed his intentions. He published the conversation, including a second reading that asks the model to set his later explanations aside."
+  },
+  {
+    "id": "peach-blossom-film",
+    "group": "challenge",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "cookiesheep",
+    "source_language": "zh",
+    "source_date": "2026-11-21",
+    "url": "https://x.com/abdussamad22940/status/2124081138432131161",
+    "title": "只用代码拍《桃花源记》，把镜头和光色留给导演",
+    "summary": "这份图形学作业给短片定了一个约束：所有画面都从代码渲染。作者让 Claude 写 Python，在 Blender 里搭场景，自己定镜头、灯光和色彩，再要求它返工。原帖放出了成片片段。",
+    "result": {
+      "url": "https://x.com/abdussamad22940/status/2124081138432131161",
+      "label": "看《桃花源记》短片片段"
+    },
+    "followup": {
+      "url": "https://x.com/abdussamad22940/status/2124081895663399413",
+      "label": "看作者解释自己和 Claude 怎么分工"
+    },
+    "featured": true,
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "piano-practice",
+    "group": "make",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "Ryan Leachman",
+    "source_language": "en",
+    "source_date": "2026-03-22",
+    "url": "https://x.com/RG_Leachman/status/2035537289812816128",
+    "title": "Turn a real piano into the controller for a practice game",
+    "summary": "Leachman asked Claude to build a tutor that listens to his daughter's keystrokes as she plays. The app shows the score and keyboard, then unlocks a rhythm game once the player passes the sheet-music exercise. The published tutor accepts a USB MIDI keyboard.",
+    "result": {
+      "url": "https://ryanleachmaniac.gumroad.com/l/fojktx",
+      "label": "See Little Maestro Piano Tutor"
+    },
+    "followup": {
+      "url": "https://x.com/RG_Leachman/status/2035699313498783943",
+      "label": "Read the author's explanation of how the game unlocks"
+    },
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "resume-interview",
+    "group": "ask",
+    "task": "work",
+    "evidence": "template",
+    "author": "Sabrina Ramonov",
+    "source_language": "en",
+    "source_date": "2026-03-10",
+    "url": "https://x.com/Sabrina_Ramonov/status/2031229338394243525",
+    "title": "Let the empty résumé decide what the AI asks next",
+    "summary": "Ramonov gives ChatGPT a résumé template and asks it to interview the applicant until it can fill the gaps. She suggests supplying the job description to guide the wording. Her post includes the template and a 35-second video.",
+    "original": "interview me one question at a time until you've got enough info to fill this out.",
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "census-game-map",
+    "group": "make",
+    "task": "work",
+    "evidence": "artifact",
+    "author": "Andrej Karpathy",
+    "source_language": "en",
+    "source_date": "2026-11-26",
+    "url": "https://x.com/karpathy/status/2125779541952246039",
+    "title": "Read the US economy through a Civilization-style game map",
+    "summary": "Karpathy asked Claude to populate a strategy-game map with real US data. On the published map, gold represents GDP. Readers can locate a city, switch map layers and consult an almanac that explains the figures. The map covers the contiguous United States.",
+    "result": {
+      "url": "https://karpathy.ai/usaciv/",
+      "label": "Explore the map and its almanac"
+    },
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "ogden-feedback",
+    "group": "make",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "虎小象",
+    "source_language": "zh",
+    "source_date": "2026-05-25",
+    "url": "https://x.com/hx831126/status/2058745771986661643",
+    "title": "让 Claude 分派任务、Codex 动手，把读者反馈变成词汇练习",
+    "summary": "虎小象把基础英语手册发到 X 收意见，再让 Claude 审核、分派修改，由 Codex 实现。更新后的手册可以翻卡练习，也可以点一个词比较近义词。原帖列出了这一轮反馈带来的改动。",
+    "result": {
+      "url": "https://ogden.munch.love/",
+      "label": "翻看 850 词手册"
+    },
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "classroom-eeg",
+    "group": "explain",
+    "task": "learn",
+    "evidence": "account",
+    "author": "REMAZINE (@gdrpaul)",
+    "source_language": "en",
+    "source_date": "2026-12-02",
+    "url": "https://x.com/gdrpaul/status/2127824193475797355",
+    "title": "Ask for a live classroom experiment and keep the inconclusive first round",
+    "summary": "A professor asked Claude Code to build and analyze an EEG exercise for a neuroscience class. In the first game, one participant played 20 rounds. The author reported too few losses and crashes to run the planned comparison. The thread then follows a second task in which the participant judged photographs and received feedback.",
+    "result": {
+      "url": "https://x.com/gdrpaul/status/2127824204477411500",
+      "label": "See the second task's results chart"
+    },
+    "followup": {
+      "url": "https://x.com/gdrpaul/status/2127824196399186403",
+      "label": "Read why the author skipped the first comparison"
+    },
+    "added_on": "2026-12-02"
   }
 ]

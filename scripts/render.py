@@ -79,6 +79,9 @@ def validate(cases):
             checked_text(case["excerpt"])
         checked_text(case["title"])
         checked_text(case["summary"])
+        if "followup" in case:
+            checked_url(case["followup"]["url"])
+            checked_text(case["followup"]["label"])
         if "result" in case:
             result = case["result"]
             checked_url(result["url"])
@@ -173,6 +176,9 @@ def render(cases):
                 if result.get("quote"):
                     lines += [f'> {result["quote"]}', ""]
                 lines += [f'[{result["label"]}]({result["url"]})', ""]
+            if c.get("followup"):
+                followup = c["followup"]
+                lines += [f'[{followup["label"]}]({followup["url"]})', ""]
             for report in c.get("reuse", []):
                 lines += [f"Reader report · [{report['author']}]({report['url']}) · {report['summary']}", ""]
     lines += ["## Contribute", "",
