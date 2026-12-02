@@ -1,0 +1,265 @@
+[
+  {
+    "id": "hundredfold",
+    "group": "challenge",
+    "evidence": "exchange",
+    "author": "数字生命卡兹克 (@Khazix0918)",
+    "url": "https://x.com/Khazix0918/status/2127599413153730643",
+    "en": {
+      "title": "Ask for three impossible improvements at once",
+      "ask": "Our desktop app should launch 100× faster, use 1/100 of the memory and ship in 1/100 of the space. Keep the same features. Which target breaks first? Name one measurement that could change your answer.",
+      "observed": "The screenshot shows a request about speed, memory and package size. The model discusses runtime limits and the possibility of dropping features. The post contains no benchmark."
+    },
+    "zh": {
+      "title": "一次把三个指标都提到 100 倍",
+      "ask": "同样的功能，客户端启动快 100 倍、内存和安装包各缩到百分之一。哪个目标最先碰壁？给出一个测量方法，说明什么结果会让你改判。",
+      "observed": "原帖截图里，提问者同时追问速度、内存和包体积。模型谈到了运行时开销和删功能的代价；帖子展示到这里，没有性能测试数据。"
+    },
+    "excerpt": "还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法"
+  },
+  {
+    "id": "fog-game",
+    "group": "make",
+    "evidence": "artifact",
+    "author": "Ethan Mollick",
+    "url": "https://www.linkedin.com/posts/emollick_interesting-claude-actually-came-up-with-activity-7219052477436866561-cbZe",
+    "en": {
+      "title": "Give a painting a playable rule",
+      "ask": "Look at this picture. Choose one thing I can change inside the scene and turn that into the main rule of a tiny playable game. Keep the palette. Give me a working first level.",
+      "observed": "Mollick shared a game in which the player controls the fog covering a city. A reader linked a remix that adds rain."
+    },
+    "zh": {
+      "title": "让一幅画长出自己的游戏规则",
+      "ask": "看这幅画，挑一个玩家能改变的东西，把它变成核心玩法。保留原有配色，给我一个能玩的第一关。",
+      "observed": "Mollick 分享了一个通过控制雾气探索城市的游戏。一位读者还贴出了自己加上降雨的改版。"
+    },
+    "excerpt": "use this picture as inspiration to create a working game for me."
+  },
+  {
+    "id": "word-cloud",
+    "group": "explain",
+    "evidence": "artifact",
+    "author": "Simon Willison",
+    "url": "https://simonwillison.net/guides/agentic-engineering-patterns/interactive-explanations/",
+    "en": {
+      "title": "Make the invisible steps of an algorithm visible",
+      "ask": "Animate the placement of one word in this word cloud. Draw every rejected position as well as the final one. Give me a pause button and a single-step control so I can see why a word landed there.",
+      "observed": "Willison links the interactive animation and a recording. The boxes show the algorithm trying positions along a spiral until a word fits."
+    },
+    "zh": {
+      "title": "把算法失败的尝试也画出来",
+      "ask": "把词云里一个词的摆放过程做成动画。碰撞而放弃的位置也要画出来，让我可以暂停、单步看它最后为什么落在那里。",
+      "observed": "作者给出了可操作的动画和演示动图。方框沿螺线试位置，直到新词与已有文字错开。"
+    },
+    "excerpt": "Include a slider for the animation which can be paused and the speed adjusted or even stepped through frame by frame while paused."
+  },
+  {
+    "id": "design-tree",
+    "group": "ask",
+    "evidence": "template",
+    "author": "Matt Pocock",
+    "url": "https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md",
+    "en": {
+      "title": "Make the interviewer resolve decisions in dependency order",
+      "ask": "Read my plan. Which decisions can we settle with what we know today? Ask those together and recommend an answer to each. Keep the decisions that depend on my answers for the next round.",
+      "observed": "Pocock's published skill recomputes which questions are ready after each round and has the agent investigate discoverable facts itself."
+    },
+    "zh": {
+      "title": "让 AI 按依赖关系来盘问你",
+      "ask": "读完方案，先挑出凭现有信息就能决定的问题。这一轮一起问，每题给一个建议答案；依赖我回答的问题放到下一轮。",
+      "observed": "作者发布的 skill 会根据每轮答案重排问题。环境里能查到的事实交给 AI 自己去查。"
+    },
+    "excerpt": "Interview the user relentlessly until you reach a shared understanding."
+  },
+  {
+    "id": "word-cards",
+    "group": "make",
+    "evidence": "template",
+    "author": "李继刚",
+    "url": "https://github.com/lijigang/write-prompt/blob/main/claude-prompt-%E6%B1%89%E8%AF%AD%E6%96%B0%E8%A7%A3.org",
+    "en": {
+      "title": "Give a familiar word an unofficial dictionary entry",
+      "ask": "Take the phrase “strategic alignment.” In one dry metaphor, describe a scene where someone would actually say it. Put the phrase, the line and a tiny drawing on a shareable vocabulary card.",
+      "observed": "Li's Chinese prompt combines satire, a metaphor and SVG layout. The source contains a worked line for 委婉, the word for tactful or indirect speech."
+    },
+    "zh": {
+      "title": "给熟词写一条不正经的词典释义",
+      "ask": "给「战略对齐」写一条民间释义。用一个冷幽默的比喻，让人看见这个词通常在什么场合出现。把词、释义和一幅小画排成一张卡。",
+      "observed": "《汉语新解》的原提示词把讽刺、比喻和 SVG 排版写在一起，给「委婉」留了一条示例释义。"
+    },
+    "excerpt": "你会用一个特殊视角来解释一个词汇"
+  },
+  {
+    "id": "teach-the-ai",
+    "group": "ask",
+    "evidence": "template",
+    "author": "Ethan Mollick & Lilach Mollick",
+    "url": "https://he.hbsp.harvard.edu/2024-01-30-the-faculty-lounge.html",
+    "en": {
+      "title": "Switch seats and teach the AI",
+      "ask": "Act as a new analyst learning correlation. Explain it to me with a fresh example, then wait while I mark up your answer. Ask me to justify one correction before you try again.",
+      "observed": "The educators describe an AI learner that produces explanations for students to critique. They also document a failure mode where it starts playing both roles."
+    },
+    "zh": {
+      "title": "换个位子，由你给 AI 上课",
+      "ask": "你是刚学相关性的分析师。自己举例讲给我听，等我批改。挑一处修正追问我的依据，再用新例子重讲。",
+      "observed": "两位教育者给出了让 AI 当学生、让真人纠正解释的做法，也提醒 AI 有时会把师生两边的台词都说了。"
+    }
+  },
+  {
+    "id": "relay-mouse",
+    "group": "explain",
+    "evidence": "artifact",
+    "author": "rupello",
+    "url": "https://github.com/rupello/theseus/",
+    "en": {
+      "title": "Rebuild a historical machine so you can watch its memory change",
+      "ask": "Build a small maze mouse simulation. When it reaches a junction, light up the relay that records its choice. Give me a second run through the same maze so I can see what it remembered. Mark any wiring you had to assume.",
+      "observed": "The author publishes a working simulation with relay and ladder-logic views. The original wiring was unavailable to the author, so historical fidelity remains uncertain."
+    },
+    "zh": {
+      "title": "重建一只机器鼠，看它怎么记住迷宫",
+      "ask": "做一个机器鼠迷宫模拟器。每到岔路就点亮记录这次选择的继电器，再跑一遍相同迷宫让我看它记住了什么。标出你推测的接线。",
+      "observed": "作者发布了可玩的模拟器、继电器视图和梯形逻辑图。作者没有找到原机的接线资料，模拟结果的历史准确性仍有疑问。"
+    }
+  },
+  {
+    "id": "wiki-ingest",
+    "group": "make",
+    "evidence": "template",
+    "author": "Andrej Karpathy",
+    "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+    "en": {
+      "title": "Give every new source an editing job in your wiki",
+      "ask": "Read this new interview alongside my project wiki. Update the pages its evidence changes. Link each revision to the interview, flag disagreements with older material and leave a short change log.",
+      "observed": "Karpathy published a reusable workflow for ingesting sources, querying the resulting wiki and checking it for stale or contradictory claims."
+    },
+    "zh": {
+      "title": "让每份新资料都去改一遍旧笔记",
+      "ask": "对照项目知识库读这份新访谈。把受它影响的页面改掉，每条改动链回访谈原文，与旧材料冲突的地方标出来，最后留一份改动记录。",
+      "observed": "Karpathy 在公开的工作说明里写了资料入库、后续查询，以及定期检查过时或矛盾结论的办法。"
+    }
+  },
+  {
+    "id": "pelican",
+    "group": "challenge",
+    "evidence": "artifact",
+    "author": "Simon Willison",
+    "url": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "en": {
+      "title": "Give sixteen models the same absurd drawing test",
+      "ask": "Draw an SVG of a pelican pedalling a bicycle. I will give each model the same request and compare where the feet, pedals, beak and wheels end up.",
+      "observed": "Willison ran his original short request across 16 models and published their drawings. The pictures expose different failures of spatial reasoning."
+    },
+    "zh": {
+      "title": "让 16 个模型画同一只骑车的鹈鹕",
+      "ask": "用 SVG 画一只正在蹬自行车的鹈鹕。我会把同一句话给不同模型，然后对照脚、踏板、喙和车轮的位置。",
+      "observed": "Willison 用同一个简短要求试了 16 个模型，并发布了画作。看鸟脚和踏板就能比较各模型对空间关系的处理。"
+    },
+    "excerpt": "Generate an SVG of a pelican riding a bicycle"
+  },
+  {
+    "id": "so-what",
+    "group": "ask",
+    "evidence": "template",
+    "author": "李继刚",
+    "url": "https://github.com/lijigang/write-prompt/blob/main/claude-prompt-so-what.org",
+    "en": {
+      "title": "Make a product feature survive the customer's “so what?”",
+      "ask": "Our headline says “offline sync.” Be the commuter reading it on a train. Keep asking what changes for you until the answer describes a moment you would care about. Write the card in your own words.",
+      "observed": "Li's prompt moves from feature to use situation to buyer benefit, then lays the result out as an SVG card."
+    },
+    "zh": {
+      "title": "替顾客追问卖点到底有什么用",
+      "ask": "我们的标题写着「支持离线同步」。你是一位坐在火车上的顾客，逐层追问这对你有什么用，直到说出一个具体时刻。用顾客自己的话写成一张卡。",
+      "observed": "原提示词先从功能转到顾客的使用场景，再提炼顾客得到的好处，最后排成 SVG 卡片。"
+    },
+    "excerpt": "将产品卖点转换为用户买点"
+  },
+  {
+    "id": "mystery-pantry",
+    "group": "challenge",
+    "evidence": "account",
+    "author": "Ryan Morrison",
+    "url": "https://www.tomsguide.com/ai/i-gave-claude-chatgpt-and-gemini-a-photo-of-some-ingredients-to-see-which-came-up-with-the-best-recipe-heres-the-results",
+    "en": {
+      "title": "Set a mystery-box cooking challenge with a photo",
+      "ask": "Here is today's mystery box. List the items you see and mark anything uncertain. Design one dish that uses every confirmed item, even the awkward pairing. Show where each one goes.",
+      "observed": "Morrison tried three models with the same photo, including anchovies and canned peaches. One model invented an extra ingredient during identification; the article compares recipe proposals."
+    },
+    "zh": {
+      "title": "用一张食材照片出一道厨房盲盒题",
+      "ask": "这是今天的食材盲盒。先列出认出来的食材，把拿不准的单列。即使搭配很怪，也要设计一道用上每种已确认食材的菜，说清各自在什么时候加入。",
+      "observed": "作者用同一张含有凤尾鱼和罐头黄桃的照片测试了三个模型。其中一个在识别时多认出一种食材；文章比较了它们提交的菜谱。"
+    }
+  },
+  {
+    "id": "launch-kit",
+    "group": "make",
+    "evidence": "account",
+    "author": "Ethan Mollick",
+    "url": "https://www.oneusefulthing.org/p/superhuman-what-can-ai-do-in-30-minutes",
+    "en": {
+      "title": "Turn one market brief into a launch kit",
+      "ask": "Use the market notes for this teaching game to pick an audience and a promise. Carry those two decisions through a landing page, a launch email and a video storyboard. Keep the claims traceable to the brief.",
+      "observed": "Mollick documented a 30-minute experiment spanning market research, copy, graphics and video using several tools and prompts. The time covers his experiment."
+    },
+    "zh": {
+      "title": "拿一份市场简报试着做完整套上线物料",
+      "ask": "根据这款教学游戏的市场资料，选定一类受众和一个核心卖点，沿用这两个决定写出落地页、发布邮件和视频分镜。每项产品主张都要能回到简报核对。",
+      "observed": "作者记录了一次 30 分钟的实验，用多个工具和多轮提示完成市场研究、文案、配图和视频。耗时是这次实验的记录。"
+    }
+  },
+  {
+    "id": "simulator",
+    "group": "ask",
+    "evidence": "template",
+    "author": "Ethan Mollick & Lilach Mollick",
+    "url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Simulator.MD",
+    "en": {
+      "title": "Rehearse a decision that has consequences",
+      "ask": "Play the venue manager for a sold-out event. I am the organizer. Give me a scheduling conflict and respond only as the manager. Let my decision change what happens next. Debrief me after the negotiation.",
+      "observed": "The Mollicks' published simulator prompt specifies a consequential choice after four exchanges, followed by feedback on the learner's performance."
+    },
+    "zh": {
+      "title": "在模拟现场练一次有后果的决策",
+      "ask": "你演一场满座活动的场地方，我当主办方。抛给我一个排期冲突，等我决定后再演下一步，让我的选择改变局面。谈完再复盘。",
+      "observed": "两位作者公开的模拟器提示词约定，四轮互动后安排一次会改变局面的选择，再对学习者的表现给反馈。"
+    }
+  },
+  {
+    "id": "translation-triptych",
+    "group": "explain",
+    "evidence": "template",
+    "author": "李继刚",
+    "url": "https://github.com/lijigang/write-prompt/blob/main/claude-prompt-%E4%BF%A1%E8%BE%BE%E9%9B%85%E7%BF%BB%E8%AF%91.org",
+    "en": {
+      "title": "Keep three translations so the reader can see what changed",
+      "ask": "Translate this line into Chinese three times. First preserve the literal meaning. Then make the same thought sound natural in this conversation. Finally compress it into a literary line. Put all three beside the original.",
+      "observed": "Li's published prompt makes the successive choices in 信、达、雅 visible on one card and includes example lines."
+    },
+    "zh": {
+      "title": "让直译、意译、文学译法同台",
+      "ask": "把这句英文译三遍。先忠实保留字面意思，再让它在这段对话里说得通，最后压成一句有文学感的短句。把三个版本和原文并排。",
+      "observed": "原作者的提示词把「信、达、雅」三层处理放到同一张卡片上，并附有示例句。"
+    },
+    "excerpt": "将用户输入按信达雅三层标准翻译为中文"
+  },
+  {
+    "id": "forty-seven-words",
+    "group": "challenge",
+    "evidence": "artifact",
+    "author": "Ethan Mollick",
+    "url": "https://www.oneusefulthing.org/p/giving-your-ai-a-job-interview",
+    "en": {
+      "title": "Test a writer with a lifetime word budget",
+      "ask": "A character has twelve spoken words left for the rest of her life. Her sister calls after ten years of silence. Write the scene in one paragraph. I will count the dialogue and read it for emotional credibility.",
+      "observed": "Mollick's version gives a parent 47 remaining words and a newborn. He publishes a four-model comparison and points out a counting error in one response."
+    },
+    "zh": {
+      "title": "给角色设置终身词数余额，测试模型的写作",
+      "ask": "主角这辈子只剩十二个词可以说。十年没联系的妹妹打来了电话。用一段话写出这场戏，我会数对白，也会看角色是否真的舍得这样用词。",
+      "observed": "原题是父母抱着新生儿时，还剩 47 个词能说。作者展示了四个模型的结果，并指出其中一个结果的计数错误。"
+    }
+  }
+]
