@@ -2,7 +2,7 @@
 
 **How far can a delusional prompt take you, with state-of-the-art AI?**
 
-[21 cases](#cases) · [Submit a case](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml)
+[23 cases](#cases) · [Submit a case](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml)
 
 <a id="cases"></a>
 
@@ -130,6 +130,18 @@
 
   </details>
 
+- <a id="case-racing-by-feedback"></a><strong>A developer gave Claude 443 pieces of feedback on a racing demo. The result is a playable 15-level game with six cars and 17 music tracks.</strong><br>
+  <a href="https://x.com/Benjaminsen/status/2127404688232550591">@Benjaminsen</a> · 2026-11-30 · <a href="https://video.twimg.com/amplify_video/2127400856030978048/vid/avc1/1468x720/rtltv27D6S3hS3QS.mp4?tag=29">▶ Video (1:00)</a> · <a href="https://compo.tv/w/fast-fable?theater">Play Fast &amp; Fable</a>
+
+  <details>
+  <summary>The author’s feedback count and token totals</summary>
+
+  <p>Benjaminsen reports about 5.4 billion input tokens and 39 million output tokens over the project. The published game lists its compressed size as 503,844 bytes.</p>
+
+  <p><a href="https://x.com/Benjaminsen/status/2127404691327696925">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-three-cities"></a><strong>After 11 hours in Cities: Skylines, Gemini had the largest city (156,500 residents) and Claude the happiest (85%).</strong><br>
   <a href="https://x.com/radshaan/status/2126737836208693490">@radshaan</a> · 2026-11-29 · <a href="https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4">▶ Video (0:37)</a>
 
@@ -146,6 +158,20 @@
   <a href="https://x.com/CKalitin/status/2119937927866380794">@CKalitin</a> · 2026-11-10 · <a href="https://video.twimg.com/amplify_video/2119937858345775104/vid/avc1/720x1280/zDVpVBI4alO_kEJT.mp4?tag=29">▶ Video (0:44)</a>
 
 ### Everyday life
+
+- <a id="case-dash-button-case"></a><strong>A maker asked Claude for a reusable case for an old Amazon Dash Button. The snap-fit replacement took 21 minutes and 8 grams of filament to print.</strong><br>
+  <a href="https://x.com/brainstormity/status/2128157518731862126">@brainstormity</a> · 2026-12-03 · <a href="https://x.com/brainstormity/status/2128157518731862126/photo/3">See the assembled button</a>
+
+  <a href="https://x.com/brainstormity/status/2128157518731862126/photo/2"><img src="https://pbs.twimg.com/media/HYi7-1KXoAAPrRX?format=jpg&amp;name=900x900" alt="The circuit board and disassembled black snap-fit case on a blue work mat" width="400"></a>
+
+  <details>
+  <summary>Original prompt</summary>
+
+  <pre><code>You know the dimensions of the dash button, design a snap fit reusable case I can 3d print</code></pre>
+
+  <p>The original shell was welded shut. The maker photographed the printed halves, the circuit board and the assembled button, and put the filament cost at ten cents.</p>
+
+  </details>
 
 - <a id="case-sheep-gate"></a><strong>Claude uses a camera and feeder to bring sheep in at night. If one wanders back out as the gate closes, it tries again.</strong><br>
   <a href="https://x.com/tlrobinson/status/2123594585503068273">@tlrobinson</a> · 2026-11-20 · <a href="https://x.com/tlrobinson/status/2123594585503068273/photo/1">See the camera log</a>

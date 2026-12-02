@@ -468,5 +468,49 @@
       "video": "https://video.twimg.com/ext_tw_video/2123098918477312000/pu/vid/avc1/1280x720/90IUc0w-PE31PtXf.mp4?tag=12",
       "video_seconds": 26
     }
+  },
+  {
+    "id": "dash-button-case",
+    "group": "make",
+    "task": "life",
+    "author": "@brainstormity",
+    "url": "https://x.com/brainstormity/status/2128157518731862126",
+    "original": "You know the dimensions of the dash button, design a snap fit reusable case I can 3d print",
+    "title": "A maker asked Claude for a reusable case for an old Amazon Dash Button. The snap-fit replacement took 21 minutes and 8 grams of filament to print.",
+    "summary": "The original shell was welded shut. The maker photographed the printed halves, the circuit board and the assembled button, and put the filament cost at ten cents.",
+    "result": {
+      "url": "https://x.com/brainstormity/status/2128157518731862126/photo/3",
+      "label": "See the assembled button",
+      "image": "https://pbs.twimg.com/media/HYi7-1KXoAAPrRX?format=jpg&name=900x900",
+      "image_link": "https://x.com/brainstormity/status/2128157518731862126/photo/2",
+      "alt": "The circuit board and disassembled black snap-fit case on a blue work mat"
+    },
+    "evidence": "artifact",
+    "source_language": "en",
+    "source_date": "2026-12-03",
+    "added_on": "2026-12-03"
+  },
+  {
+    "id": "racing-by-feedback",
+    "group": "make",
+    "task": "build",
+    "author": "@Benjaminsen",
+    "url": "https://x.com/Benjaminsen/status/2127404688232550591",
+    "title": "A developer gave Claude 443 pieces of feedback on a racing demo. The result is a playable 15-level game with six cars and 17 music tracks.",
+    "summary": "Benjaminsen reports about 5.4 billion input tokens and 39 million output tokens over the project. The published game lists its compressed size as 503,844 bytes.",
+    "followup": {
+      "url": "https://x.com/Benjaminsen/status/2127404691327696925",
+      "label": "The author’s feedback count and token totals"
+    },
+    "result": {
+      "url": "https://compo.tv/w/fast-fable?theater",
+      "label": "Play Fast & Fable",
+      "video": "https://video.twimg.com/amplify_video/2127400856030978048/vid/avc1/1468x720/rtltv27D6S3hS3QS.mp4?tag=29",
+      "video_seconds": 60
+    },
+    "evidence": "artifact",
+    "source_language": "en",
+    "source_date": "2026-11-30",
+    "added_on": "2026-12-03"
   }
 ]
