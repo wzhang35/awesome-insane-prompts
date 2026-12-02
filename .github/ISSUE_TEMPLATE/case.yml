@@ -1,30 +1,33 @@
 name: Share a case or a result / 投稿或复用反馈
-description: Share what someone asked AI to do and what actually happened.
+description: Share a new case or tell us what happened when you tried one.
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Use any language. The daily review can link your report from the catalogue and credit your GitHub account.
+        可以直接用原语言填写这份 Issue。每日维护会核对投稿，收录时链接到你的反馈并署名。
   - type: input
     id: source
     attributes:
-      label: Original source / 原始出处
+      label: Case or source link / 试过的案例或新案例出处
       description: Link to the original post, public conversation, artifact or the catalogue entry you tried.
     validations:
       required: true
   - type: input
     id: author
     attributes:
-      label: Original author / 原作者
-    validations:
-      required: true
+      label: Original author, if suggesting a new case / 新案例请注明原作者
   - type: textarea
     id: request
     attributes:
-      label: What was the request? / 具体怎么问的？
-      description: Include the task, any input it needed and what changed in how the person worked with AI.
+      label: What did you ask or change? / 你怎么问的，改了哪里？
+      description: If you used the prompt as published, say so. 如原样使用，写「原样使用」即可。
     validations:
       required: true
   - type: textarea
     id: outcome
     attributes:
       label: What happened? / 结果如何？
-      description: Include a public example, a short output or an account of trying it. Mention which part you could verify.
+      description: Share a short account, original output, screenshot or public link. 失败的尝试也欢迎。引用结果请保留原语言。
     validations:
       required: true
