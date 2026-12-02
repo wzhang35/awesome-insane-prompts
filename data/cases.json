@@ -1,5 +1,25 @@
 [
   {
+    "id": "pelican",
+    "group": "challenge",
+    "evidence": "artifact",
+    "author": "Simon Willison",
+    "url": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+    "task": "build",
+    "source_language": "en",
+    "added_on": "2026-12-02",
+    "source_date": "2024-10-25",
+    "result": {
+      "url": "https://github.com/simonw/pelican-bicycle/blob/main/README.md",
+      "label": "Compare the drawings",
+      "image": "https://static.simonwillison.net/static/2024/pelican-bicycles/claude-3-5-sonnet-20240620.svg",
+      "alt": "Claude 3.5 Sonnet’s pelican with its legs dangling over a bicycle"
+    },
+    "original": "Generate an SVG of a pelican riding a bicycle",
+    "title": "Ask 16 models to draw a pelican riding a bicycle",
+    "summary": "All 16 got the same prompt. Claude drew the bird and both wheels, then left out the pedals."
+  },
+  {
     "id": "hundredfold",
     "group": "challenge",
     "evidence": "exchange",
@@ -10,8 +30,8 @@
     "added_on": "2026-12-02",
     "source_date": "2026-12-01",
     "original": "帮我看看，我们这个客户端，还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法",
-    "title": "让客户端提速 100 倍，内存和安装包同时缩到百分之一",
-    "summary": "提问者同时给速度、内存和安装包设了目标。截图里，模型提到了运行时开销和删减功能的代价。原帖只展示了这段分析。",
+    "title": "速度、内存、安装包，能同时优化 100 倍吗？",
+    "summary": "模型列出了运行时开销和删功能的代价。截图停在方案分析，没有性能实测。",
     "prompt_idea": "拿同一份代码做对照，把「尽量优化」换成三个明确的百倍目标，看模型提出的方案和取舍有没有实质变化。",
     "result": {
       "url": "https://x.com/Khazix0918/status/2127599413153730643/photo/1",
@@ -29,8 +49,8 @@
     "source_language": "en",
     "added_on": "2026-12-02",
     "original": "use this picture as inspiration to create a working game for me.",
-    "title": "Give a painting a playable rule",
-    "summary": "Mollick shared a game in which the player controls the fog covering a city. A reader linked a remix that adds rain."
+    "title": "Turn a painting of a foggy city into a game",
+    "summary": "The player controls the fog over the city. A reader remixed the game to add rain."
   },
   {
     "id": "word-cloud",
@@ -45,11 +65,12 @@
     "result": {
       "url": "https://tools.simonwillison.net/animated-word-cloud",
       "image": "https://static.simonwillison.net/static/2026/animated-word-cloud-demo.gif",
-      "label": "Play the animation"
+      "label": "Play the animation",
+      "alt": "An animated word cloud showing each position tried along a spiral"
     },
     "featured": true,
-    "title": "Make the invisible steps of an algorithm visible",
-    "summary": "Willison links the interactive animation and a recording. The boxes show the algorithm trying positions along a spiral until a word fits.",
+    "title": "Make a word cloud you can step through one frame at a time",
+    "summary": "Each box is a spot the algorithm tried for a word. Pause the animation to see it spiral past occupied spots until the word fits.",
     "prompt_idea": "Ask for a step-through view that shows each rejected placement as well as the final position. Try it on a process where the intermediate decisions are hard to see."
   },
   {
@@ -62,8 +83,8 @@
     "task": "work",
     "source_language": "en",
     "added_on": "2026-12-02",
-    "title": "Make the interviewer resolve decisions in dependency order",
-    "summary": "Pocock's published skill recomputes which questions are ready after each round and has the agent investigate discoverable facts itself."
+    "title": "Have the AI interview you only about design decisions you can make now",
+    "summary": "Pocock’s interview guide has the AI check facts it can look up itself. It groups the decisions you can settle now and saves dependent questions for the next round."
   },
   {
     "id": "word-cards",
@@ -78,11 +99,12 @@
     "result": {
       "url": "https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/10.png",
       "image": "https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/10.png",
-      "label": "看「OpenAI」词卡"
+      "label": "看「OpenAI」词卡",
+      "alt": "「汉语新解」给 OpenAI 写的词卡"
     },
     "featured": true,
-    "title": "给熟词写一条不正经的词典释义",
-    "summary": "李继刚发布的成品把「OpenAI」排成一张词卡，配上中文释义和拼音，用一句讽刺来点出词义与现实的距离。原提示词给出了这套写法。"
+    "title": "给 OpenAI 写一条讽刺词典释义",
+    "summary": "词卡把 OpenAI 写成「一个用闭源代码实现开放理念的科技巫师集会所。」"
   },
   {
     "id": "teach-the-ai",
@@ -93,8 +115,8 @@
     "task": "learn",
     "source_language": "en",
     "added_on": "2026-12-02",
-    "title": "Switch seats and teach the AI",
-    "summary": "The educators describe an AI learner that produces explanations for students to critique. They also document a failure mode where it starts playing both roles.",
+    "title": "Give the lesson yourself and make the AI play the student",
+    "summary": "Students get an explanation to critique. The educators found that the AI sometimes takes the teacher’s turn and critiques its own answer.",
     "prompt_idea": "After assigning the AI the learner role, ask it to stop after its first explanation and wait for your critique. Check whether it still writes the teacher’s part."
   },
   {
@@ -110,8 +132,8 @@
       "url": "https://rupello.github.io/theseus/",
       "label": "Run the maze simulation"
     },
-    "title": "Rebuild a historical machine so you can watch its memory change",
-    "summary": "The author publishes a working simulation with relay and ladder-logic views. The original wiring was unavailable to the author, so historical fidelity remains uncertain."
+    "title": "Rebuild Shannon’s maze-solving mouse and show its relay memory",
+    "summary": "Run the mouse through the maze and watch the relays switch. The author reconstructed the wiring without the original diagram."
   },
   {
     "id": "wiki-ingest",
@@ -123,26 +145,8 @@
     "source_language": "en",
     "added_on": "2026-12-02",
     "source_date": "2026-04-04",
-    "title": "Give every new source an editing job in your wiki",
-    "summary": "Karpathy published a reusable workflow for ingesting sources, querying the resulting wiki and checking it for stale or contradictory claims."
-  },
-  {
-    "id": "pelican",
-    "group": "challenge",
-    "evidence": "artifact",
-    "author": "Simon Willison",
-    "url": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
-    "task": "build",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "source_date": "2024-10-25",
-    "result": {
-      "url": "https://github.com/simonw/pelican-bicycle/blob/main/README.md",
-      "label": "Compare the drawings"
-    },
-    "original": "Generate an SVG of a pelican riding a bicycle",
-    "title": "Give sixteen models the same absurd drawing test",
-    "summary": "Willison ran his original short request across 16 models and published their drawings. The pictures expose different failures of spatial reasoning."
+    "title": "Have each new article update the pages already in your wiki",
+    "summary": "Karpathy’s published workflow tells the model to revise the pages a source affects, link them together and flag contradictions."
   },
   {
     "id": "so-what",
@@ -156,10 +160,12 @@
     "added_on": "2026-12-02",
     "result": {
       "url": "https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/3.png",
-      "label": "看卖点卡片"
+      "label": "看卖点卡片",
+      "image": "https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/3.png",
+      "alt": "衬衫卖点和顾客穿上身的感受，上下排在一张卡上"
     },
-    "title": "替顾客追问卖点到底有什么用",
-    "summary": "作者给出的成品把「核心卖点」和「用户买点」分开写在一张卡上。原提示词里可以看到从功能到使用场景、再到排版的过程。"
+    "title": "让 AI 替买衬衫的人追问一句「所以呢？」",
+    "summary": "作者的卡片把「120支高支数柔软衬衫」改写成「穿上就像被云朵抱住，舒服得想睡觉」。"
   },
   {
     "id": "mystery-pantry",
@@ -171,8 +177,8 @@
     "source_language": "en",
     "added_on": "2026-12-02",
     "source_date": "2024-03-18",
-    "title": "Set a mystery-box cooking challenge with a photo",
-    "summary": "Morrison tried three models with the same photo, including anchovies and canned peaches. One model invented an extra ingredient during identification; the article compares recipe proposals.",
+    "title": "Make dinner from one photo, using everything in it",
+    "summary": "The photo included anchovies and canned peaches. ChatGPT put both on a pizza. Gemini left off the anchovies, and Claude initially counted a sixth ingredient.",
     "prompt_idea": "Have the model list the ingredients it can see for you to confirm before it proposes a recipe. Check whether that extra turn catches ingredients it invented."
   },
   {
@@ -185,8 +191,8 @@
     "source_language": "en",
     "added_on": "2026-12-02",
     "source_date": "2023-03-25",
-    "title": "Turn one market brief into a launch kit",
-    "summary": "Mollick documented a 30-minute experiment spanning market research, copy, graphics and video using several tools and prompts. The time covers his experiment."
+    "title": "Launch an educational game with 30 minutes and several AI tools",
+    "summary": "In half an hour Mollick produced four marketing emails, a website, a logo and a promotional video for his game."
   },
   {
     "id": "simulator",
@@ -197,8 +203,8 @@
     "task": "learn",
     "source_language": "en",
     "added_on": "2026-12-02",
-    "title": "Rehearse a decision that has consequences",
-    "summary": "The Mollicks' published simulator prompt specifies a consequential choice after four exchanges, followed by feedback on the learner's performance."
+    "title": "Role-play a tough decision with AI and ask it to debrief you",
+    "summary": "The published role-play runs in three stages. Four exchanges → one consequential choice → feedback on how the learner handled it."
   },
   {
     "id": "translation-triptych",
@@ -210,8 +216,8 @@
     "task": "create",
     "source_language": "zh",
     "added_on": "2026-12-02",
-    "title": "让直译、意译、文学译法同台",
-    "summary": "原作者的提示词把「信、达、雅」三层处理放到同一张卡片上，并附有示例句。"
+    "title": "把同一句英文译三次，排成一张卡",
+    "summary": "模板让 Claude 按「直译 → 依语境改写 → 用《诗经》风格润色」走三遍。原句和三版中文放在同一张卡上。"
   },
   {
     "id": "forty-seven-words",
@@ -223,8 +229,8 @@
     "source_language": "en",
     "added_on": "2026-12-02",
     "source_date": "2025-11-12",
-    "title": "Test a writer with a lifetime word budget",
-    "summary": "Mollick's version gives a parent 47 remaining words and a newborn. He publishes a four-model comparison and points out a counting error in one response."
+    "title": "Write about a parent holding their newborn with 47 words left in their lifetime",
+    "summary": "Mollick compared four stories. GPT-5 Thinking counted the words correctly. Gemini 2.5 Pro lost count."
   },
   {
     "id": "cold-read",
@@ -242,8 +248,8 @@
       "label": "Read the author’s conversation"
     },
     "featured": true,
-    "title": "Ask a critic to infer your intent before you reveal it",
-    "summary": "Stranger opened with a link to his book, shared pages during the exchange and later discussed his intentions. He published the conversation, including a second reading that asks the model to set his later explanations aside."
+    "title": "Let ChatGPT read your book before you tell it you wrote it",
+    "summary": "ChatGPT spotted how the book splits the author’s voice among fictional editors and narrators. Stranger then revealed he was the author and said the reading matched his intent."
   },
   {
     "id": "peach-blossom-film",
@@ -254,12 +260,14 @@
     "source_language": "zh",
     "source_date": "2026-11-21",
     "url": "https://x.com/abdussamad22940/status/2124081138432131161",
-    "title": "只用代码拍《桃花源记》，把镜头和光色留给导演",
-    "summary": "这份图形学作业给短片定了一个约束：所有画面都从代码渲染。作者让 Claude 写 Python，在 Blender 里搭场景，自己定镜头、灯光和色彩，再要求它返工。原帖放出了成片片段。",
+    "title": "让 Claude 写《桃花源记》的场景代码，人来掌镜",
+    "summary": "短片里，渔船停在倒映着桃花的水面上。Claude 写 Python 搭出 Blender 场景，作者定镜头、灯光和色彩。",
     "prompt_idea": "做一个镜头时，先说清哪部分让模型实现、哪部分由你决定。比如让模型按你的镜头和灯光要求写场景代码，再看返工时能不能只改指定细节。",
     "result": {
       "url": "https://x.com/abdussamad22940/status/2124081138432131161",
-      "label": "看《桃花源记》短片片段"
+      "label": "看《桃花源记》短片片段",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2124080520585998337/img/XMZfs4bKCDDrQvcv?format=jpg&name=small",
+      "alt": "《桃源一梦》短片里的渔船、桃树与倒影"
     },
     "followup": {
       "url": "https://x.com/abdussamad22940/status/2124081895663399413",
@@ -277,11 +285,14 @@
     "source_language": "en",
     "source_date": "2026-03-22",
     "url": "https://x.com/RG_Leachman/status/2035537289812816128",
-    "title": "Turn a real piano into the controller for a practice game",
-    "summary": "Leachman asked Claude to build a tutor that listens to his daughter's keystrokes as she plays. The app shows the score and keyboard, then unlocks a rhythm game once the player passes the sheet-music exercise. The published tutor accepts a USB MIDI keyboard.",
+    "title": "Build a piano game that listens to a real keyboard",
+    "summary": "A child plays the notes on a USB MIDI keyboard. Passing the sheet-music exercise unlocks a rhythm game.",
     "result": {
       "url": "https://ryanleachmaniac.gumroad.com/l/fojktx",
-      "label": "See Little Maestro Piano Tutor"
+      "label": "See Little Maestro Piano Tutor",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2035522646495150080/img/YGZ4Zmfxat6V3Mop?format=jpg&name=small",
+      "alt": "A child at the piano following notes on the laptop above the keys",
+      "image_link": "https://x.com/RG_Leachman/status/2035537289812816128"
     },
     "followup": {
       "url": "https://x.com/RG_Leachman/status/2035699313498783943",
@@ -298,8 +309,8 @@
     "source_language": "en",
     "source_date": "2026-03-10",
     "url": "https://x.com/Sabrina_Ramonov/status/2031229338394243525",
-    "title": "Let the empty résumé decide what the AI asks next",
-    "summary": "Ramonov gives ChatGPT a résumé template and asks it to interview the applicant until it can fill the gaps. She suggests supplying the job description to guide the wording. Her post includes the template and a 35-second video.",
+    "title": "Give ChatGPT a blank résumé and let it interview you",
+    "summary": "Ramonov shares the template and a short demo. The blank sections tell the interviewer what to ask about and when it has enough to write the résumé.",
     "prompt_idea": "Give the model a blank template and ask it to use the empty fields to choose its next question and decide when to stop. Try the same setup with an intake form or a project brief.",
     "original": "interview me one question at a time until you've got enough info to fill this out.",
     "added_on": "2026-12-02"
@@ -313,12 +324,14 @@
     "source_language": "en",
     "source_date": "2026-11-26",
     "url": "https://x.com/karpathy/status/2125779541952246039",
-    "title": "Read the US economy through a Civilization-style game map",
-    "summary": "Karpathy asked Claude to populate a strategy-game map with real US data. On the published map, gold represents GDP. Readers can locate a city, switch map layers and consult an almanac that explains the figures. The map covers the contiguous United States.",
+    "title": "Put US economic data on a Civilization-style map",
+    "summary": "Gold stands for GDP. Pick a city, switch map layers and open the almanac to see what each game statistic measures.",
     "prompt_idea": "Ask the model to map real measures to familiar game rules, such as GDP to gold. Give each mapping a source readers can open and see whether they can trace the numbers back.",
     "result": {
       "url": "https://karpathy.ai/usaciv/",
-      "label": "Explore the map and its almanac"
+      "label": "Explore the map and its almanac",
+      "image": "https://karpathy.ai/usaciv/og-image.png",
+      "alt": "US cities on hexagonal terrain with game icons for economic resources"
     },
     "reuse": [
       {
@@ -339,8 +352,8 @@
     "source_language": "zh",
     "source_date": "2026-05-25",
     "url": "https://x.com/hx831126/status/2058745771986661643",
-    "title": "让 Claude 分派任务、Codex 动手，把读者反馈变成词汇练习",
-    "summary": "虎小象把基础英语手册发到 X 收意见，再让 Claude 审核、分派修改，由 Codex 实现。更新后的手册可以翻卡练习，也可以点一个词比较近义词。原帖列出了这一轮反馈带来的改动。",
+    "title": "把读者对 850 词手册的反馈交给 Claude 分派、Codex 修改",
+    "summary": "更新后的手册能翻卡练习。点一个词，还能比较近义词。",
     "result": {
       "url": "https://ogden.munch.love/",
       "label": "翻看 850 词手册"
@@ -356,8 +369,8 @@
     "source_language": "en",
     "source_date": "2026-12-02",
     "url": "https://x.com/gdrpaul/status/2127824193475797355",
-    "title": "Ask for a live classroom experiment and keep the inconclusive first round",
-    "summary": "A professor asked Claude Code to build and analyze an EEG exercise for a neuroscience class. In the first game, one participant played 20 rounds. The author reported too few losses and crashes to run the planned comparison. The thread then follows a second task in which the participant judged photographs and received feedback.",
+    "title": "Have Claude Code build a game to compare brain activity after wins and losses",
+    "summary": "One student played 20 rounds. There were too few losses and crashes for the planned comparison. The class moved on to a second task using photographs.",
     "prompt_idea": "When asking for an analysis, also ask what data would make the comparison possible and when to report that there is too little. Test it on a small pilot dataset with very few events.",
     "result": {
       "url": "https://x.com/gdrpaul/status/2127824204477411500",

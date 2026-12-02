@@ -96,6 +96,10 @@ def validate(cases):
             checked_text(result["label"])
             if "image" in result:
                 checked_url(result["image"])
+                if "alt" in result:
+                    checked_text(result["alt"])
+                if "image_link" in result:
+                    checked_url(result["image_link"])
             if "quote" in result:
                 checked_text(result["quote"])
         if case.get("featured") and ("result" not in case or case["evidence"] == "template"):
@@ -146,80 +150,86 @@ def tag_index(cases, facet):
     return lines
 
 
-def prompt_block(prompt):
-    # Preserve literal code and paragraph breaks in the text readers copy.
-    longest = max((len(run) for run in re.findall(r"`+", prompt)), default=0)
-    fence = "`" * max(3, longest + 1)
-    return [fence + "text", prompt, fence, ""]
+def html_link(label, url):
+    return f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
 
 
-def featured_lines(cases):
-    selected = [c for c in cases if c.get("featured")][:4]
-    if not selected:
-        return []
-    lines = ['<a id="see-the-results"></a>', "", "## Featured cases", ""]
-    previews = [c for c in selected if c["result"].get("image")]
-    if previews:
-        titles, images, links = [], [], []
-        for case in previews:
-            result = case["result"]
-            label = result["label"].replace("|", "&#124;")
-            photo = f'<img src="{escape(result["image"], quote=True)}" alt="{escape(label, quote=True)}" height="220">'
-            titles.append(case_link(case).replace("|", "&#124;"))
-            images.append(f"[{photo}](#case-{case['id']})")
-            links.append(f"[{label}]({result['url']})")
-        lines += ["| " + " | ".join(row) + " |"
-                  for row in (titles, [":---:"] * len(titles), images, links)]
-        lines.append("")
-    for case in selected:
-        result = case["result"]
-        if not result.get("image"):
-            lines.append(f"- **{case_link(case)}** · [{result['label']}]({result['url']})")
-    return lines + [""]
+def case_row(case):
+    source = html_link(case["author"], case["url"])
+    lines = ["<tr>", '<td valign="top">', f'<a id="case-{case["id"]}"></a>',
+             f'<strong>{escape(case["title"])}</strong>']
+    quote = case.get("original") or case.get("excerpt")
+    if quote:
+        first_line = quote.splitlines()[0]
+        label = "Original prompt" if "original" in case else "Excerpt"
+        if len(first_line) > 160:
+            shortened = re.sub(r"\s+\S*$", "", first_line[:160]).rstrip()
+            first_line = shortened or first_line[:160]
+        if first_line != quote:
+            first_line += "…"
+            label = "Excerpt"
+        lines.append(f'<p><em>{label}</em><br>“{escape(first_line)}”</p>')
+    lines += [f'<p>{source}</p>', '</td>', '<td valign="top">']
+    result = case.get("result", {})
+    if "image" in result:
+        image_url = escape(result["image"], quote=True)
+        alt = escape(result.get("alt", result["label"]), quote=True)
+        target = escape(result.get("image_link", result["url"]), quote=True)
+        lines.append(f'<a href="{target}"><img src="{image_url}" alt="{alt}" height="136"></a>')
+    lines.append(f'<p>{escape(case["summary"])}</p>')
+    if result:
+        lines.append(f'<p>{html_link(result["label"], result["url"])}</p>')
+    notes = []
+    if case.get("reuse"):
+        notes.append("Reader results")
+    if "original" in case:
+        notes.append("Full prompt")
+    if case.get("prompt_idea"):
+        notes.append("What to try")
+    notes.append("Tags")
+    lines.append(f'<details><summary>{" · ".join(notes)}</summary>')
+    if "original" in case:
+        lines += ["<p><strong>Copy the original prompt</strong></p>",
+                  f'<pre><code>{escape(case["original"])}</code></pre>']
+    if "excerpt" in case and first_line != quote:
+        lines.append(f'<p><em>Prompt excerpt</em><br>{escape(quote)}</p>')
+    if result.get("quote"):
+        lines.append(f'<blockquote>{escape(result["quote"])}</blockquote>')
+    if case.get("prompt_idea"):
+        lines.append(f'<p><strong>What to try</strong><br>{escape(case["prompt_idea"])}</p>')
+    if case.get("followup"):
+        followup = case["followup"]
+        lines.append(f'<p>{html_link(followup["label"], followup["url"])}</p>')
+    for report in case.get("reuse", []):
+        credit = html_link(report["author"], report["url"])
+        more = " " + html_link("Open the result", report["result_url"]) if "result_url" in report else ""
+        lines.append(f'<p><strong>Reader result</strong> · {credit}<br>{escape(report["summary"])}{more}</p>')
+    tags = [html_link(labels[tag], "#" + tag_anchor(facet, tag))
+            for facet, labels in FACETS.items() for tag in tags_for(case, facet)]
+    lines += ["<p>" + " · ".join(tags) + "</p>", "</details>", "</td>", "</tr>"]
+    return lines
 
 
 def render(cases):
     submit = ISSUES + "?template=case.yml"
     lines = ["# Awesome Insane Prompts", "",
              "**Unexpected AI requests and what happened when people tried them.**", "",
-             f"[Browse {len(cases)} cases by task](#browse-by-task) · [Browse by tag](#browse-by-tag) · [Submit a case]({submit})", ""]
-    lines += featured_lines(cases)
-    lines += ["## Browse by task", ""] + tag_index(cases, "task")
-    lines += ["## Cases", ""]
+             f"[{len(cases)} cases](#cases) · [Browse by task](#browse-by-task) · [Browse by tag](#browse-by-tag) · [Submit a case]({submit})", "",
+             "## Cases", ""]
     for group, label in GROUPS.items():
         items = [c for c in cases if c["group"] == group]
         if not items:
             continue
-        lines += [f'<a id="group-{group}"></a>', "", "### " + label, ""]
-        for c in items:
-            lines += [f'<a id="case-{c["id"]}"></a>', "", "#### " + c["title"], "", c["summary"], ""]
-            refs = [f"[{c['author']}]({c['url']})"]
-            if c.get("result"):
-                result = c["result"]
-                refs.append(f"[{result['label']}]({result['url']})")
-                if result.get("quote"):
-                    lines += [f'> {result["quote"]}', ""]
-            if c.get("followup"):
-                followup = c["followup"]
-                refs.append(f'[{followup["label"]}]({followup["url"]})')
-            lines += [" · ".join(refs), ""]
-            if c.get("prompt_idea"):
-                lines += [f"**What to try** · {c['prompt_idea']}", ""]
-            if c.get("original"):
-                lines += ["<details><summary>Original prompt</summary>", ""] + prompt_block(c["original"])
-                lines += ["</details>", ""]
-            elif c.get("excerpt"):
-                lines += ["<details><summary>Prompt excerpt</summary>", "",
-                          f'> {c["excerpt"]}', "", "</details>", ""]
-            for report in c.get("reuse", []):
-                line = f"Reuse report · [{report['author']}]({report['url']}) · {report['summary']}"
-                if "result_url" in report:
-                    line += f" [Open the result]({report['result_url']})"
-                lines += [line, ""]
-            tags = [f"[{labels[tag]}](#{tag_anchor(facet, tag)})"
-                    for facet, labels in FACETS.items()
-                    for tag in tags_for(c, facet)]
-            lines += ["*Tags* · " + " · ".join(tags), ""]
+        lines += [f'<a id="group-{group}"></a>', "", "### " + label, "", "<table>",
+                  '<thead><tr><th align="left" width="44%">What they asked</th><th align="left" width="56%">What happened</th></tr></thead>',
+                  "<tbody>"]
+        for case in items:
+            lines += case_row(case)
+        lines += ["</tbody>", "</table>", ""]
+    featured = [case_link(c) for c in cases if c.get("featured")]
+    if featured:
+        lines += ['<a id="see-the-results"></a>', "", "## Featured cases", "", " · ".join(featured), ""]
+    lines += ["## Browse by task", ""] + tag_index(cases, "task")
     lines += ["## Browse by tag", "",
               "[Task](#browse-by-task) · [Prompt pattern](#cases) · [Evidence](#evidence) · [Prompt availability](#prompt-availability)", "",
               "### Evidence", ""] + tag_index(cases, "evidence")
