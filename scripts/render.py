@@ -79,6 +79,8 @@ def validate(cases):
             checked_text(case["excerpt"])
         checked_text(case["title"])
         checked_text(case["summary"])
+        if "prompt_idea" in case:
+            checked_text(case["prompt_idea"])
         if "followup" in case:
             checked_url(case["followup"]["url"])
             checked_text(case["followup"]["label"])
@@ -146,7 +148,7 @@ def featured_lines(cases):
 def render(cases):
     submit = ISSUES + "?template=case.yml"
     lines = ["# Awesome Insane Prompts", "",
-             "A collection of unusual things people have asked AI to do. Each case links to the original author and shows what happened. Prompts and results appear in their original languages.", "",
+             "Real cases of people asking AI to do something unexpected, with original sources and reported outcomes. Selected cases include a prompt idea from the editors for you to test on your own task. Quotes and results stay in their original languages.", "",
              f"[Browse by task](#browse-by-task) · [Share a case or a result / 投稿或反馈]({submit})", ""]
     latest = max((c.get("added_on", "") for c in cases), default="")
     count = f"{len(cases)} cases"
@@ -169,10 +171,6 @@ def render(cases):
             if c.get("source_date"):
                 refs.append(c["source_date"])
             lines += [" · ".join(refs), ""]
-            if c.get("original"):
-                lines += ["**Original prompt**", ""] + prompt_block(c["original"])
-            elif c.get("excerpt"):
-                lines += [f'Original excerpt · “{c["excerpt"]}”', ""]
             if c.get("result"):
                 result = c["result"]
                 if result.get("quote"):
@@ -181,14 +179,22 @@ def render(cases):
             if c.get("followup"):
                 followup = c["followup"]
                 lines += [f'[{followup["label"]}]({followup["url"]})', ""]
+            if c.get("prompt_idea"):
+                label = "问法线索" if c["source_language"].split("-")[0] == "zh" else "Prompt idea"
+                lines += [f"**{label}** · {c['prompt_idea']}", ""]
+            if c.get("original"):
+                lines += ["**Original prompt**", ""] + prompt_block(c["original"])
+            elif c.get("excerpt"):
+                lines += [f'Original excerpt · “{c["excerpt"]}”', ""]
             for report in c.get("reuse", []):
                 line = f"Reuse report · [{report['author']}]({report['url']}) · {report['summary']}"
                 if "result_url" in report:
                     line += f" [Open the result]({report['result_url']})"
                 lines += [line, ""]
     lines += ["## Contribute", "",
-              f"Tried a case? [Open a GitHub issue]({submit}), link the case, say what you asked or changed, and share the outcome in its original language. A short example, screenshot or public link works. Failed attempts are welcome.", "",
-              "The daily review checks submissions against their sources. Selected reader reports are credited and linked under the original case. Use the same form to suggest a new case.", "",
+              "To test a prompt idea, try it on a task you already have. For a comparison, use the same input and model and change one part of the request. Note what changed in the result and where the idea fell short.", "",
+              f"Tried a case? [Open a GitHub issue]({submit}) with the case link, what you asked and what happened. A short excerpt, screenshot or link to your public write-up works. Failed attempts are welcome.", "",
+              "The daily review checks submissions against their sources. Selected reports are credited and linked under the original case. Use the same form to suggest a new case.", "",
               f"[Correct a credit or request removal]({ISSUES}) · [Catalogue data](data/cases.json)"]
     return "\n".join(lines) + "\n"
 

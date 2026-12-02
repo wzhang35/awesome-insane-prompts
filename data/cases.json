@@ -12,6 +12,7 @@
     "original": "帮我看看，我们这个客户端，还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法",
     "title": "让客户端提速 100 倍，内存和安装包同时缩到百分之一",
     "summary": "提问者同时给速度、内存和安装包设了目标。截图里，模型提到了运行时开销和删减功能的代价。原帖只展示了这段分析。",
+    "prompt_idea": "拿同一份代码做对照，把「尽量优化」换成三个明确的百倍目标，看模型提出的方案和取舍有没有实质变化。",
     "result": {
       "url": "https://x.com/Khazix0918/status/2127599413153730643/photo/1",
       "label": "看原帖里的英文分析",
@@ -48,7 +49,8 @@
     },
     "featured": true,
     "title": "Make the invisible steps of an algorithm visible",
-    "summary": "Willison links the interactive animation and a recording. The boxes show the algorithm trying positions along a spiral until a word fits."
+    "summary": "Willison links the interactive animation and a recording. The boxes show the algorithm trying positions along a spiral until a word fits.",
+    "prompt_idea": "Ask for a step-through view that shows each rejected placement as well as the final position. Try it on a process where the intermediate decisions are hard to see."
   },
   {
     "id": "design-tree",
@@ -92,7 +94,8 @@
     "source_language": "en",
     "added_on": "2026-12-02",
     "title": "Switch seats and teach the AI",
-    "summary": "The educators describe an AI learner that produces explanations for students to critique. They also document a failure mode where it starts playing both roles."
+    "summary": "The educators describe an AI learner that produces explanations for students to critique. They also document a failure mode where it starts playing both roles.",
+    "prompt_idea": "After assigning the AI the learner role, ask it to stop after its first explanation and wait for your critique. Check whether it still writes the teacher’s part."
   },
   {
     "id": "relay-mouse",
@@ -169,7 +172,8 @@
     "added_on": "2026-12-02",
     "source_date": "2024-03-18",
     "title": "Set a mystery-box cooking challenge with a photo",
-    "summary": "Morrison tried three models with the same photo, including anchovies and canned peaches. One model invented an extra ingredient during identification; the article compares recipe proposals."
+    "summary": "Morrison tried three models with the same photo, including anchovies and canned peaches. One model invented an extra ingredient during identification; the article compares recipe proposals.",
+    "prompt_idea": "Have the model list the ingredients it can see for you to confirm before it proposes a recipe. Check whether that extra turn catches ingredients it invented."
   },
   {
     "id": "launch-kit",
@@ -252,6 +256,7 @@
     "url": "https://x.com/abdussamad22940/status/2124081138432131161",
     "title": "只用代码拍《桃花源记》，把镜头和光色留给导演",
     "summary": "这份图形学作业给短片定了一个约束：所有画面都从代码渲染。作者让 Claude 写 Python，在 Blender 里搭场景，自己定镜头、灯光和色彩，再要求它返工。原帖放出了成片片段。",
+    "prompt_idea": "做一个镜头时，先说清哪部分让模型实现、哪部分由你决定。比如让模型按你的镜头和灯光要求写场景代码，再看返工时能不能只改指定细节。",
     "result": {
       "url": "https://x.com/abdussamad22940/status/2124081138432131161",
       "label": "看《桃花源记》短片片段"
@@ -295,6 +300,7 @@
     "url": "https://x.com/Sabrina_Ramonov/status/2031229338394243525",
     "title": "Let the empty résumé decide what the AI asks next",
     "summary": "Ramonov gives ChatGPT a résumé template and asks it to interview the applicant until it can fill the gaps. She suggests supplying the job description to guide the wording. Her post includes the template and a 35-second video.",
+    "prompt_idea": "Give the model a blank template and ask it to use the empty fields to choose its next question and decide when to stop. Try the same setup with an intake form or a project brief.",
     "original": "interview me one question at a time until you've got enough info to fill this out.",
     "added_on": "2026-12-02"
   },
@@ -309,6 +315,7 @@
     "url": "https://x.com/karpathy/status/2125779541952246039",
     "title": "Read the US economy through a Civilization-style game map",
     "summary": "Karpathy asked Claude to populate a strategy-game map with real US data. On the published map, gold represents GDP. Readers can locate a city, switch map layers and consult an almanac that explains the figures. The map covers the contiguous United States.",
+    "prompt_idea": "Ask the model to map real measures to familiar game rules, such as GDP to gold. Give each mapping a source readers can open and see whether they can trace the numbers back.",
     "result": {
       "url": "https://karpathy.ai/usaciv/",
       "label": "Explore the map and its almanac"
@@ -351,6 +358,7 @@
     "url": "https://x.com/gdrpaul/status/2127824193475797355",
     "title": "Ask for a live classroom experiment and keep the inconclusive first round",
     "summary": "A professor asked Claude Code to build and analyze an EEG exercise for a neuroscience class. In the first game, one participant played 20 rounds. The author reported too few losses and crashes to run the planned comparison. The thread then follows a second task in which the participant judged photographs and received feedback.",
+    "prompt_idea": "When asking for an analysis, also ask what data would make the comparison possible and when to report that there is too little. Test it on a small pilot dataset with very few events.",
     "result": {
       "url": "https://x.com/gdrpaul/status/2127824204477411500",
       "label": "See the second task's results chart"

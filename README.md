@@ -1,6 +1,6 @@
 # Awesome Insane Prompts
 
-A collection of unusual things people have asked AI to do. Each case links to the original author and shows what happened. Prompts and results appear in their original languages.
+Real cases of people asking AI to do something unexpected, with original sources and reported outcomes. Selected cases include a prompt idea from the editors for you to test on your own task. Quotes and results stay in their original languages.
 
 [Browse by task](#browse-by-task) · [Share a case or a result / 投稿或反馈](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml)
 
@@ -37,15 +37,17 @@ A collection of unusual things people have asked AI to do. Each case links to th
 
 [数字生命卡兹克 (@Khazix0918)](https://x.com/Khazix0918/status/2127599413153730643) · Published conversation · zh · 2026-12-01
 
+> fundamental hardware limitations and runtime overhead prevent gains of that magnitude without completely changing the product definition.
+
+[看原帖里的英文分析](https://x.com/Khazix0918/status/2127599413153730643/photo/1)
+
+**问法线索** · 拿同一份代码做对照，把「尽量优化」换成三个明确的百倍目标，看模型提出的方案和取舍有没有实质变化。
+
 **Original prompt**
 
 ```text
 帮我看看，我们这个客户端，还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法
 ```
-
-> fundamental hardware limitations and runtime overhead prevent gains of that magnitude without completely changing the product definition.
-
-[看原帖里的英文分析](https://x.com/Khazix0918/status/2127599413153730643/photo/1)
 
 <a id="case-pelican"></a>
 
@@ -55,13 +57,13 @@ Willison ran his original short request across 16 models and published their dra
 
 [Simon Willison](https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/) · Published example · en · 2024-10-25
 
+[Compare the drawings](https://github.com/simonw/pelican-bicycle/blob/main/README.md)
+
 **Original prompt**
 
 ```text
 Generate an SVG of a pelican riding a bicycle
 ```
-
-[Compare the drawings](https://github.com/simonw/pelican-bicycle/blob/main/README.md)
 
 <a id="case-mystery-pantry"></a>
 
@@ -70,6 +72,8 @@ Generate an SVG of a pelican riding a bicycle
 Morrison tried three models with the same photo, including anchovies and canned peaches. One model invented an extra ingredient during identification; the article compares recipe proposals.
 
 [Ryan Morrison](https://www.tomsguide.com/ai/i-gave-claude-chatgpt-and-gemini-a-photo-of-some-ingredients-to-see-which-came-up-with-the-best-recipe-heres-the-results) · Author's account · en · 2024-03-18
+
+**Prompt idea** · Have the model list the ingredients it can see for you to confirm before it proposes a recipe. Check whether that extra turn catches ingredients it invented.
 
 <a id="case-forty-seven-words"></a>
 
@@ -103,6 +107,8 @@ Stranger opened with a link to his book, shared pages during the exchange and la
 
 [看作者解释自己和 Claude 怎么分工](https://x.com/abdussamad22940/status/2124081895663399413)
 
+**问法线索** · 做一个镜头时，先说清哪部分让模型实现、哪部分由你决定。比如让模型按你的镜头和灯光要求写场景代码，再看返工时能不能只改指定细节。
+
 <a id="group-make"></a>
 
 ## Ask for a working artifact
@@ -129,9 +135,9 @@ use this picture as inspiration to create a working game for me.
 
 [李继刚](https://github.com/lijigang/write-prompt/blob/main/claude-prompt-%E6%B1%89%E8%AF%AD%E6%96%B0%E8%A7%A3.org) · Published example · zh
 
-Original excerpt · “你会用一个特殊视角来解释一个词汇”
-
 [看「OpenAI」词卡](https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/10.png)
+
+Original excerpt · “你会用一个特殊视角来解释一个词汇”
 
 <a id="case-wiki-ingest"></a>
 
@@ -171,6 +177,8 @@ Karpathy asked Claude to populate a strategy-game map with real US data. On the 
 
 [Explore the map and its almanac](https://karpathy.ai/usaciv/)
 
+**Prompt idea** · Ask the model to map real measures to familiar game rules, such as GDP to gold. Give each mapping a source readers can open and see whether they can trace the numbers back.
+
 Reuse report · [Shankar M (JupiteX)](https://x.com/shankar_aca/status/2126262215124910522) · Shankar credits Karpathy’s map as the inspiration for BHARAT. His team used 21 public datasets to make a 3D map of India and added a time slider to compare districts across years. [Open the result](https://jupitex.ai/bharat/)
 
 <a id="case-ogden-feedback"></a>
@@ -205,6 +213,8 @@ The educators describe an AI learner that produces explanations for students to 
 
 [Ethan Mollick & Lilach Mollick](https://he.hbsp.harvard.edu/2024-01-30-the-faculty-lounge.html) · Published method · en
 
+**Prompt idea** · After assigning the AI the learner role, ask it to stop after its first explanation and wait for your critique. Check whether it still writes the teacher’s part.
+
 <a id="case-so-what"></a>
 
 ### 替顾客追问卖点到底有什么用
@@ -213,9 +223,9 @@ The educators describe an AI learner that produces explanations for students to 
 
 [李继刚](https://github.com/lijigang/write-prompt/blob/main/claude-prompt-so-what.org) · Published example · zh
 
-Original excerpt · “将产品卖点转换为用户买点”
-
 [看卖点卡片](https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/3.png)
+
+Original excerpt · “将产品卖点转换为用户买点”
 
 <a id="case-simulator"></a>
 
@@ -232,6 +242,8 @@ The Mollicks' published simulator prompt specifies a consequential choice after 
 Ramonov gives ChatGPT a résumé template and asks it to interview the applicant until it can fill the gaps. She suggests supplying the job description to guide the wording. Her post includes the template and a 35-second video.
 
 [Sabrina Ramonov](https://x.com/Sabrina_Ramonov/status/2031229338394243525) · Published method · en · 2026-03-10
+
+**Prompt idea** · Give the model a blank template and ask it to use the empty fields to choose its next question and decide when to stop. Try the same setup with an intake form or a project brief.
 
 **Original prompt**
 
@@ -251,9 +263,11 @@ Willison links the interactive animation and a recording. The boxes show the alg
 
 [Simon Willison](https://simonwillison.net/guides/agentic-engineering-patterns/interactive-explanations/) · Published example · en
 
-Original excerpt · “Include a slider for the animation which can be paused and the speed adjusted or even stepped through frame by frame while paused.”
-
 [Play the animation](https://tools.simonwillison.net/animated-word-cloud)
+
+**Prompt idea** · Ask for a step-through view that shows each rejected placement as well as the final position. Try it on a process where the intermediate decisions are hard to see.
+
+Original excerpt · “Include a slider for the animation which can be paused and the speed adjusted or even stepped through frame by frame while paused.”
 
 <a id="case-relay-mouse"></a>
 
@@ -287,10 +301,14 @@ A professor asked Claude Code to build and analyze an EEG exercise for a neurosc
 
 [Read why the author skipped the first comparison](https://x.com/gdrpaul/status/2127824196399186403)
 
+**Prompt idea** · When asking for an analysis, also ask what data would make the comparison possible and when to report that there is too little. Test it on a small pilot dataset with very few events.
+
 ## Contribute
 
-Tried a case? [Open a GitHub issue](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml), link the case, say what you asked or changed, and share the outcome in its original language. A short example, screenshot or public link works. Failed attempts are welcome.
+To test a prompt idea, try it on a task you already have. For a comparison, use the same input and model and change one part of the request. Note what changed in the result and where the idea fell short.
 
-The daily review checks submissions against their sources. Selected reader reports are credited and linked under the original case. Use the same form to suggest a new case.
+Tried a case? [Open a GitHub issue](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml) with the case link, what you asked and what happened. A short excerpt, screenshot or link to your public write-up works. Failed attempts are welcome.
+
+The daily review checks submissions against their sources. Selected reports are credited and linked under the original case. Use the same form to suggest a new case.
 
 [Correct a credit or request removal](https://github.com/wzhang35/awesome-insane-prompts/issues/new) · [Catalogue data](data/cases.json)

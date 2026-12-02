@@ -28,6 +28,6 @@ body:
     id: outcome
     attributes:
       label: What happened? / 结果如何？
-      description: Share a short account, original output, screenshot or public link. 失败的尝试也欢迎。引用结果请保留原语言。
+      description: Share what changed, with an output, screenshot or link to your public write-up. If you compared two prompts, tell us what you kept the same. 可以贴公开实测帖的链接。有对照的话，写一下哪些条件保持一致。失败的尝试也欢迎。
     validations:
       required: true
