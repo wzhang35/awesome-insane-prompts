@@ -6,9 +6,9 @@ Can a painting supply the rules for a video game? What would you see if you coul
 
 Each entry includes a source, what it actually shows, and a prompt to adapt. Blockquotes are our rewrites. Short excerpts labeled as originals retain the source language.
 
-## Explore 15 cases
+## Explore 16 cases
 
-- [Set an unusual constraint](#group-challenge) · [Ask for three impossible improvements at once](#case-hundredfold) / [Give sixteen models the same absurd drawing test](#case-pelican) / [Set a mystery-box cooking challenge with a photo](#case-mystery-pantry) / [Test a writer with a lifetime word budget](#case-forty-seven-words)
+- [Set an unusual constraint](#group-challenge) · [Ask for three impossible improvements at once](#case-hundredfold) / [Give sixteen models the same absurd drawing test](#case-pelican) / [Set a mystery-box cooking challenge with a photo](#case-mystery-pantry) / [Test a writer with a lifetime word budget](#case-forty-seven-words) / [Ask a critic to infer your intent before you reveal it](#case-cold-read)
 - [Ask for a working artifact](#group-make) · [Give a painting a playable rule](#case-fog-game) / [Give a familiar word an unofficial dictionary entry](#case-word-cards) / [Give every new source an editing job in your wiki](#case-wiki-ingest) / [Turn one market brief into a launch kit](#case-launch-kit)
 - [Let the AI take the other seat](#group-ask) · [Make the interviewer resolve decisions in dependency order](#case-design-tree) / [Switch seats and teach the AI](#case-teach-the-ai) / [Make a product feature survive the customer's “so what?”](#case-so-what) / [Rehearse a decision that has consequences](#case-simulator)
 - [Make the process visible](#group-explain) · [Make the invisible steps of an algorithm visible](#case-word-cloud) / [Rebuild a historical machine so you can watch its memory change](#case-relay-mouse) / [Keep three translations so the reader can see what changed](#case-translation-triptych)
@@ -60,6 +60,16 @@ Author's account · [Ryan Morrison](https://www.tomsguide.com/ai/i-gave-claude-c
 Mollick's version gives a parent 47 remaining words and a newborn. He publishes a four-model comparison and points out a counting error in one response.
 
 Published example · [Ethan Mollick](https://www.oneusefulthing.org/p/giving-your-ai-a-job-interview)
+
+<a id="case-cold-read"></a>
+
+### Ask a critic to infer your intent before you reveal it
+
+> Read these pages without my author's note. What do you think the writer believes about memory? Point to three details and offer a competing reading. I'll show you my notes once your reading is on record.
+
+Stranger opened with a link to his book, shared pages during the exchange and later discussed his intentions. He published the conversation, including a second reading that asks the model to set his later explanations aside.
+
+Conversation shown · [Yves-Marie Stranger](https://uthiopia.com/chatgpt-literary-critic/)
 
 <a id="group-make"></a>
 

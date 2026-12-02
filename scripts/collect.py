@@ -59,6 +59,8 @@ def feed_items(url):
 
 def hn_items(query):
     params = {"tags": "story", "query": query, "hitsPerPage": 45}
+    if query.casefold().startswith("i asked "):
+        params["restrictSearchableAttributes"] = "title"
     hits = json.loads(fetch(HN + urlencode(params)))["hits"]
     for hit in hits:
         yield hit.get("url") or f"https://news.ycombinator.com/item?id={hit['objectID']}", hit["title"], hit["created_at"]

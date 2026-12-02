@@ -14,7 +14,7 @@ GROUPS = {
 }
 EVIDENCE = {
     "artifact": ("Published example", "公开作品"),
-    "exchange": ("Conversation shown", "对话截图"),
+    "exchange": ("Conversation shown", "公开对话"),
     "account": ("Author's account", "作者实录"),
     "template": ("Published method", "公开方法"),
 }

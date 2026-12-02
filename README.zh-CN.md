@@ -6,9 +6,9 @@
 
 每条都有原始出处、来源实际展示的结果，以及一段可以改用的问法。框内的提示词是本站改写；标明的原话节选保留原语言。
 
-## 从这 15 个案例开始
+## 从这 16 个案例开始
 
-- [换一个约束](#group-challenge) · [一次把三个指标都提到 100 倍](#case-hundredfold) / [让 16 个模型画同一只骑车的鹈鹕](#case-pelican) / [用一张食材照片出一道厨房盲盒题](#case-mystery-pantry) / [给角色设置终身词数余额，测试模型的写作](#case-forty-seven-words)
+- [换一个约束](#group-challenge) · [一次把三个指标都提到 100 倍](#case-hundredfold) / [让 16 个模型画同一只骑车的鹈鹕](#case-pelican) / [用一张食材照片出一道厨房盲盒题](#case-mystery-pantry) / [给角色设置终身词数余额，测试模型的写作](#case-forty-seven-words) / [让 AI 先猜创作意图，再揭晓作者自述](#case-cold-read)
 - [多要一件成品](#group-make) · [让一幅画长出自己的游戏规则](#case-fog-game) / [给熟词写一条不正经的词典释义](#case-word-cards) / [让每份新资料都去改一遍旧笔记](#case-wiki-ingest) / [拿一份市场简报试着做完整套上线物料](#case-launch-kit)
 - [和 AI 交换角色](#group-ask) · [让 AI 按依赖关系来盘问你](#case-design-tree) / [换个位子，由你给 AI 上课](#case-teach-the-ai) / [替顾客追问卖点到底有什么用](#case-so-what) / [在模拟现场练一次有后果的决策](#case-simulator)
 - [看见中间过程](#group-explain) · [把算法失败的尝试也画出来](#case-word-cloud) / [重建一只机器鼠，看它怎么记住迷宫](#case-relay-mouse) / [让直译、意译、文学译法同台](#case-translation-triptych)
@@ -27,7 +27,7 @@
 
 原帖截图里，提问者同时追问速度、内存和包体积。模型谈到了运行时开销和删功能的代价；帖子展示到这里，没有性能测试数据。
 
-对话截图 · [数字生命卡兹克 (@Khazix0918)](https://x.com/Khazix0918/status/2127599413153730643)
+公开对话 · [数字生命卡兹克 (@Khazix0918)](https://x.com/Khazix0918/status/2127599413153730643)
 
 <a id="case-pelican"></a>
 
@@ -60,6 +60,16 @@ Willison 用同一个简短要求试了 16 个模型，并发布了画作。看�
 原题是父母抱着新生儿时，还剩 47 个词能说。作者展示了四个模型的结果，并指出其中一个结果的计数错误。
 
 公开作品 · [Ethan Mollick](https://www.oneusefulthing.org/p/giving-your-ai-a-job-interview)
+
+<a id="case-cold-read"></a>
+
+### 让 AI 先猜创作意图，再揭晓作者自述
+
+> 先读这几页，暂时别看我的创作手记。你觉得作者怎样看待记忆？找三处细节，再给一种也说得通的读法。等你写完，我再把手记给你。
+
+Stranger 从一本书的链接问起，对话中补充内页，后来才讨论自己的创作意图。他公开了完整对话，还请模型再读一遍，尝试搁置作者后来给的解释。
+
+公开对话 · [Yves-Marie Stranger](https://uthiopia.com/chatgpt-literary-critic/)
 
 <a id="group-make"></a>
 

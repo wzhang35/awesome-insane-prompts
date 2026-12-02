@@ -261,5 +261,22 @@
       "ask": "主角这辈子只剩十二个词可以说。十年没联系的妹妹打来了电话。用一段话写出这场戏，我会数对白，也会看角色是否真的舍得这样用词。",
       "observed": "原题是父母抱着新生儿时，还剩 47 个词能说。作者展示了四个模型的结果，并指出其中一个结果的计数错误。"
     }
+  },
+  {
+    "id": "cold-read",
+    "group": "challenge",
+    "evidence": "exchange",
+    "author": "Yves-Marie Stranger",
+    "url": "https://uthiopia.com/chatgpt-literary-critic/",
+    "en": {
+      "title": "Ask a critic to infer your intent before you reveal it",
+      "ask": "Read these pages without my author's note. What do you think the writer believes about memory? Point to three details and offer a competing reading. I'll show you my notes once your reading is on record.",
+      "observed": "Stranger opened with a link to his book, shared pages during the exchange and later discussed his intentions. He published the conversation, including a second reading that asks the model to set his later explanations aside."
+    },
+    "zh": {
+      "title": "让 AI 先猜创作意图，再揭晓作者自述",
+      "ask": "先读这几页，暂时别看我的创作手记。你觉得作者怎样看待记忆？找三处细节，再给一种也说得通的读法。等你写完，我再把手记给你。",
+      "observed": "Stranger 从一本书的链接问起，对话中补充内页，后来才讨论自己的创作意图。他公开了完整对话，还请模型再读一遍，尝试搁置作者后来给的解释。"
+    }
   }
 ]
