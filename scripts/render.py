@@ -1,4 +1,4 @@
-"""Build the source-language catalogue from data/cases.json."""
+"""Render and browse the case catalogue."""
 import argparse
 import json
 import re
@@ -10,10 +10,10 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 ISSUES = "https://github.com/wzhang35/awesome-insane-prompts/issues/new"
 TASKS = {
-    "create": "Writing & making things",
+    "create": "Writing & creative work",
     "learn": "Learning & teaching",
     "work": "Product & knowledge work",
-    "build": "Software & model evaluation",
+    "build": "Software & evaluation",
     "life": "Everyday life",
 }
 GROUPS = {
@@ -28,6 +28,12 @@ EVIDENCE = {
     "account": "Author's account",
     "template": "Published method",
 }
+PROMPTS = {
+    "original": "Full prompt",
+    "excerpt": "Prompt excerpt",
+    "prompt_idea": "Prompt idea",
+}
+FACETS = {"task": TASKS, "pattern": GROUPS, "evidence": EVIDENCE, "prompt": PROMPTS}
 
 
 def checked_text(value):
@@ -115,6 +121,31 @@ def case_link(case):
     return f"[{case['title']}](#case-{case['id']})"
 
 
+def tags_for(case, facet):
+    if facet == "prompt":
+        return [key for key in PROMPTS if key in case]
+    field = "group" if facet == "pattern" else facet
+    return [case[field]] if field in case else []
+
+
+def tag_anchor(facet, tag):
+    if facet == "pattern":
+        return f"group-{tag}"
+    return f"tag-{facet}-{tag.replace('_', '-')}"
+
+
+def tag_index(cases, facet):
+    lines = []
+    for tag, label in FACETS[facet].items():
+        matches = [case_link(case) for case in cases if tag in tags_for(case, facet)]
+        if matches:
+            lines += [f'<a id="{tag_anchor(facet, tag)}"></a>', "",
+                      f"<details><summary><strong>{escape(label)}</strong> · {len(matches)}</summary>", ""]
+            lines += [f"- {match}" for match in matches]
+            lines += ["", "</details>", ""]
+    return lines
+
+
 def prompt_block(prompt):
     # Preserve literal code and paragraph breaks in the text readers copy.
     longest = max((len(run) for run in re.findall(r"`+", prompt)), default=0)
@@ -123,88 +154,107 @@ def prompt_block(prompt):
 
 
 def featured_lines(cases):
-    selected = [c for c in cases if c.get("featured")]
+    selected = [c for c in cases if c.get("featured")][:4]
     if not selected:
         return []
-    lines = ["## See the results", "",
-             "| Case | From the original work |",
-             "| --- | --- |"]
-    for c in selected:
-        result = c["result"]
-        label = result["label"].replace("|", "&#124;")
-        detail = f"[{label}]({result['url']})"
-        if result.get("image"):
-            picture = f'<img src="{escape(result["image"], quote=True)}" alt="{escape(label, quote=True)}" width="175">'
-            detail = f"[{picture}]({result['url']})<br>" + detail
-        elif result.get("quote"):
-            snippet = result["quote"].replace("|", "&#124;")
-            detail = f"“{snippet}”<br>" + detail
-        title = case_link(c).replace("|", "&#124;")
-        author = c["author"].replace("|", "&#124;")
-        lines.append(f"| {title}<br>{author} | {detail} |")
+    lines = ['<a id="see-the-results"></a>', "", "## Featured cases", ""]
+    previews = [c for c in selected if c["result"].get("image")]
+    if previews:
+        titles, images, links = [], [], []
+        for case in previews:
+            result = case["result"]
+            label = result["label"].replace("|", "&#124;")
+            photo = f'<img src="{escape(result["image"], quote=True)}" alt="{escape(label, quote=True)}" height="220">'
+            titles.append(case_link(case).replace("|", "&#124;"))
+            images.append(f"[{photo}](#case-{case['id']})")
+            links.append(f"[{label}]({result['url']})")
+        lines += ["| " + " | ".join(row) + " |"
+                  for row in (titles, [":---:"] * len(titles), images, links)]
+        lines.append("")
+    for case in selected:
+        result = case["result"]
+        if not result.get("image"):
+            lines.append(f"- **{case_link(case)}** · [{result['label']}]({result['url']})")
     return lines + [""]
 
 
 def render(cases):
     submit = ISSUES + "?template=case.yml"
     lines = ["# Awesome Insane Prompts", "",
-             "Real cases of people asking AI to do something unexpected, with original sources and reported outcomes. Selected cases include a prompt idea from the editors for you to test on your own task. Quotes and results stay in their original languages.", "",
-             f"[Browse by task](#browse-by-task) · [Share a case or a result / 投稿或反馈]({submit})", ""]
-    latest = max((c.get("added_on", "") for c in cases), default="")
-    count = f"{len(cases)} cases"
-    lines += [count + (f" · Latest addition {latest}" if latest else ""), ""] + featured_lines(cases)
-    lines += ["## Browse by task", ""]
-    for task, label in TASKS.items():
-        items = [c for c in cases if c.get("task") == task]
-        if items:
-            lines.append(f"- **{label}** · " + " / ".join(case_link(c) for c in items))
-    lines += ["", " · ".join(f"[{label}](#group-{group})" for group, label in GROUPS.items()
-                             if any(c["group"] == group for c in cases)), ""]
+             "**Unexpected AI requests and what happened when people tried them.**", "",
+             f"[Browse {len(cases)} cases by task](#browse-by-task) · [Browse by tag](#browse-by-tag) · [Submit a case]({submit})", ""]
+    lines += featured_lines(cases)
+    lines += ["## Browse by task", ""] + tag_index(cases, "task")
+    lines += ["## Cases", ""]
     for group, label in GROUPS.items():
         items = [c for c in cases if c["group"] == group]
         if not items:
             continue
-        lines += [f'<a id="group-{group}"></a>', "", "## " + label, ""]
+        lines += [f'<a id="group-{group}"></a>', "", "### " + label, ""]
         for c in items:
-            lines += [f'<a id="case-{c["id"]}"></a>', "", "### " + c["title"], "", c["summary"], ""]
-            refs = [f"[{c['author']}]({c['url']})", EVIDENCE[c["evidence"]], c["source_language"]]
-            if c.get("source_date"):
-                refs.append(c["source_date"])
-            lines += [" · ".join(refs), ""]
+            lines += [f'<a id="case-{c["id"]}"></a>', "", "#### " + c["title"], "", c["summary"], ""]
+            refs = [f"[{c['author']}]({c['url']})"]
             if c.get("result"):
                 result = c["result"]
+                refs.append(f"[{result['label']}]({result['url']})")
                 if result.get("quote"):
                     lines += [f'> {result["quote"]}', ""]
-                lines += [f'[{result["label"]}]({result["url"]})', ""]
             if c.get("followup"):
                 followup = c["followup"]
-                lines += [f'[{followup["label"]}]({followup["url"]})', ""]
+                refs.append(f'[{followup["label"]}]({followup["url"]})')
+            lines += [" · ".join(refs), ""]
             if c.get("prompt_idea"):
-                label = "问法线索" if c["source_language"].split("-")[0] == "zh" else "Prompt idea"
-                lines += [f"**{label}** · {c['prompt_idea']}", ""]
+                lines += [f"**What to try** · {c['prompt_idea']}", ""]
             if c.get("original"):
-                lines += ["**Original prompt**", ""] + prompt_block(c["original"])
+                lines += ["<details><summary>Original prompt</summary>", ""] + prompt_block(c["original"])
+                lines += ["</details>", ""]
             elif c.get("excerpt"):
-                lines += [f'Original excerpt · “{c["excerpt"]}”', ""]
+                lines += ["<details><summary>Prompt excerpt</summary>", "",
+                          f'> {c["excerpt"]}', "", "</details>", ""]
             for report in c.get("reuse", []):
                 line = f"Reuse report · [{report['author']}]({report['url']}) · {report['summary']}"
                 if "result_url" in report:
                     line += f" [Open the result]({report['result_url']})"
                 lines += [line, ""]
+            tags = [f"[{labels[tag]}](#{tag_anchor(facet, tag)})"
+                    for facet, labels in FACETS.items()
+                    for tag in tags_for(c, facet)]
+            lines += ["*Tags* · " + " · ".join(tags), ""]
+    lines += ["## Browse by tag", "",
+              "[Task](#browse-by-task) · [Prompt pattern](#cases) · [Evidence](#evidence) · [Prompt availability](#prompt-availability)", "",
+              "### Evidence", ""] + tag_index(cases, "evidence")
+    lines += ["### Prompt availability", ""] + tag_index(cases, "prompt")
+    lines += ["<details><summary>Combine tags from a local clone</summary>", "",
+              "```shell", "python3 scripts/render.py --filter task=learn --filter prompt=excerpt", "```", "",
+              "</details>", ""]
     lines += ["## Contribute", "",
-              "To test a prompt idea, try it on a task you already have. For a comparison, use the same input and model and change one part of the request. Note what changed in the result and where the idea fell short.", "",
-              f"Tried a case? [Open a GitHub issue]({submit}) with the case link, what you asked and what happened. A short excerpt, screenshot or link to your public write-up works. Failed attempts are welcome.", "",
-              "The daily review checks submissions against their sources. Selected reports are credited and linked under the original case. Use the same form to suggest a new case.", "",
-              f"[Correct a credit or request removal]({ISSUES}) · [Catalogue data](data/cases.json)"]
+              f"[Submit a case or share a test]({submit}). Include what you asked, what happened and a link to the result. If you ran a comparison, include what you kept fixed.", "",
+              f"[Suggest a correction]({ISSUES}) · [Case data](data/cases.json)"]
     return "\n".join(lines) + "\n"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--filter", action="append", default=[], metavar="FACET=TAG",
+                        help="list matching cases in a clone, for example --filter task=learn --filter prompt=excerpt")
     args = parser.parse_args()
     cases = json.loads((ROOT / "data/cases.json").read_text(encoding="utf-8"))
     validate(cases)
+    if args.filter:
+        if args.check:
+            parser.error("--filter cannot be used with --check")
+        filters = []
+        for item in args.filter:
+            facet, _, tag = item.partition("=")
+            if tag not in FACETS.get(facet, {}):
+                choices = ", ".join(f"{name}={value}" for name, values in FACETS.items() for value in values)
+                parser.error(f"unknown filter {item!r}. Choose from {choices}")
+            filters.append((facet, tag))
+        for case in cases:
+            if all(tag in tags_for(case, facet) for facet, tag in filters):
+                print(case["id"], case["title"], case["url"], sep="\t")
+        return
     page = ROOT / "README.md"
     content = render(cases)
     if args.check:

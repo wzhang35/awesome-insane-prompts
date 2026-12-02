@@ -9,7 +9,7 @@ import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
@@ -21,6 +21,7 @@ FEEDS = {
 }
 HN = "https://hn.algolia.com/api/v1/search_by_date?"
 ATOM = "{http://www.w3.org/2005/Atom}"
+X_MINIMUMS = {"likes": 100, "reposts": 20, "comments": 20, "bookmarks": 50}
 
 
 def fetch(url):
@@ -124,6 +125,41 @@ def metrics(db):
     print("Daily traffic rows available:", len(history["views"]))
 
 
+def record_engagement(db, args, parser):
+    url = canonical(args.url)
+    source = canonical(args.source or args.url)
+    post = urlsplit(source)
+    if (post.hostname not in {"x.com", "www.x.com", "twitter.com", "www.twitter.com"}
+            or not re.fullmatch(r"/(?:[\w]+/status|i/web/status)/\d+/?", post.path)):
+        parser.error("the engagement source must be an X post")
+    counts = [getattr(args, name) for name in X_MINIMUMS]
+    if all(value is None for value in counts) or any(value is not None and value < 0 for value in counts):
+        parser.error("provide at least one observed, nonnegative count")
+    if not db.execute("SELECT 1 FROM leads WHERE url=?", (url,)).fetchone():
+        parser.error("lead missing; add its URL first")
+    db.execute("""
+        INSERT INTO x_engagement(url, source, observed_on, likes, reposts, comments, bookmarks)
+        VALUES (?, ?, ?, ?, ?, ?, ?)
+        ON CONFLICT(url) DO UPDATE SET source=excluded.source, observed_on=excluded.observed_on,
+            likes=excluded.likes, reposts=excluded.reposts, comments=excluded.comments, bookmarks=excluded.bookmarks
+        WHERE excluded.observed_on >= x_engagement.observed_on
+    """, (url, source, args.observed_on.isoformat(), *counts))
+
+
+def high_signal_queue(db, route, limit):
+    ratios = ", ".join(f"COALESCE({name}, 0) / {float(minimum)}" for name, minimum in X_MINIMUMS.items())
+    rows = db.execute(f"""
+        SELECT title, leads.url, route, source, observed_on, likes, reposts, comments, bookmarks,
+               MAX({ratios}) AS signal
+        FROM leads JOIN x_engagement USING (url)
+        WHERE leads.status='open' AND (? IS NULL OR route=?) AND MAX({ratios}) >= 1
+        ORDER BY signal DESC, observed_on DESC, leads.url ASC LIMIT ?
+    """, (route, route, limit))
+    columns = ("title", "url", "route", "source", "observed_on", *X_MINIMUMS, "signal")
+    for row in rows:
+        print(json.dumps(dict(zip(columns, row)), ensure_ascii=False))
+
+
 def trend(db):
     """Fixed proxy: explicit how/what/share requests mentioning prompts in Ask HN titles."""
     now = datetime.now(timezone.utc)
@@ -158,6 +194,14 @@ def main():
     queue = commands.add_parser("queue")
     queue.add_argument("--limit", type=int, default=30)
     queue.add_argument("--route")
+    queue.add_argument("--high-signal", action="store_true", help="show open leads meeting at least one X engagement minimum")
+    engagement = commands.add_parser("engagement", help="record observed X engagement for a queued lead")
+    engagement.add_argument("url")
+    engagement.add_argument("--source", help="X post with the observed counts, if different from the lead URL")
+    engagement.add_argument("--observed-on", type=date.fromisoformat,
+                            default=datetime.now(timezone(timedelta(hours=8))).date())
+    for name, minimum in X_MINIMUMS.items():
+        engagement.add_argument("--" + name, type=int, help=f"observed count (qualifies at {minimum})")
     mark = commands.add_parser("mark")
     mark.add_argument("status", choices=["used", "skip", "open"])
     mark.add_argument("url")
@@ -175,6 +219,8 @@ def main():
             CREATE TABLE IF NOT EXISTS trend(week TEXT PRIMARY KEY,total_asks INTEGER,matching_authors INTEGER,ids TEXT);
             CREATE TABLE IF NOT EXISTS audience(day TEXT PRIMARY KEY,stars INTEGER,forks INTEGER);
             CREATE TABLE IF NOT EXISTS visits(day TEXT PRIMARY KEY,views INTEGER,daily_unique INTEGER);
+            CREATE TABLE IF NOT EXISTS x_engagement(url TEXT PRIMARY KEY, source TEXT NOT NULL,
+                observed_on TEXT NOT NULL, likes INTEGER, reposts INTEGER, comments INTEGER, bookmarks INTEGER);
         """)
         if args.command == "scan":
             return scan(db, args.db.parent)
@@ -184,11 +230,16 @@ def main():
             trend(db)
         if args.command == "add":
             print(remember(db, args.route, [(args.url, args.title, "")]), "new")
+        if args.command == "engagement":
+            record_engagement(db, args, parser)
         if args.command == "mark":
             changed = db.execute("UPDATE leads SET status=?,reason=? WHERE url=?", (args.status, args.reason, canonical(args.url))).rowcount
             if not changed:
                 parser.error("lead missing; add its URL first")
         if args.command == "queue":
+            if args.high_signal:
+                high_signal_queue(db, args.route, args.limit)
+                return 0
             rows = db.execute("""SELECT title,url,route FROM (SELECT *, ROW_NUMBER() OVER
                 (PARTITION BY route ORDER BY first_seen DESC,rowid ASC) AS rank FROM leads
                 WHERE status='open' AND (? IS NULL OR route=?)) ORDER BY rank,route LIMIT ?""",
