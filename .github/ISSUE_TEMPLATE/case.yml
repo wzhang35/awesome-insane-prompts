@@ -4,8 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Share the original request and the result. A reply with a screenshot, a failed attempt or a useful comparison is welcome.
-        可以直接用原语言填写这份 Issue。每日维护会核对投稿，收录时链接到你的反馈并署名。
+        New case? Link the author's X post and point us to the result. Tried a case from this list? Link the entry and show what changed, including anything that failed.
   - type: input
     id: source
     attributes:
@@ -13,21 +12,15 @@ body:
       description: For a new case, link the author’s X post from the past two weeks. For a rerun, link the catalogue entry you tried.
     validations:
       required: true
-  - type: input
-    id: author
-    attributes:
-      label: Original author, if suggesting a new case / 新案例请注明原作者
-  - type: textarea
-    id: request
-    attributes:
-      label: What did you ask or change? / 你怎么问的，改了哪里？
-      description: If you used the prompt as published, say so. 如原样使用，写「原样使用」即可。
-    validations:
-      required: true
   - type: textarea
     id: outcome
     attributes:
       label: What happened? / 结果如何？
-      description: Share what changed, with an output, screenshot or link to your public write-up. If you compared two prompts, tell us what you kept the same. 可以贴公开实测帖的链接。有对照的话，写一下哪些条件保持一致。失败的尝试也欢迎。
+      description: A sentence and a demo, screenshot, video or link to the relevant reply are enough.
     validations:
       required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: Prompt or change you tested (optional) / 原问或改动（选填）
+      description: If the author published the wording, quote it as written. For a rerun, tell us what you changed or kept the same.

@@ -105,6 +105,10 @@ def validate(cases, now):
             checked_text(result["label"])
             if "video" in result:
                 checked_url(result["video"])
+            if "video_seconds" in result:
+                seconds = result["video_seconds"]
+                if not result.get("video") or type(seconds) is not int or seconds <= 0:
+                    raise ValueError(f"video_seconds needs a video and a positive whole number: {key}")
             if "image" in result:
                 image = result["image"]
                 if re.fullmatch(r"data/previews/[a-z0-9-]+\.(?:jpg|png|webp)", image):
@@ -166,15 +170,21 @@ def source_credit(record):
 
 def case_item(case):
     title = escape(case["title"])
-    lead = f'- <a id="case-{case["id"]}"></a><strong>{title}</strong> · {source_credit(case)}'
+    lead = f'- <a id="case-{case["id"]}"></a><strong>{title}</strong><br>'
+    links = [source_credit(case), case["source_date"]]
     result = case.get("result", {})
     video = result.get("video")
     if video:
-        lead += " · " + html_link("▶ Video", video)
-        if result["url"] not in {video, case["url"]}:
-            lead += " · " + html_link(result["label"], result["url"])
-    lines = [lead, ""]
-    if not video and "image" in result:
+        label = "▶ Video"
+        if "video_seconds" in result:
+            minutes, seconds = divmod(result["video_seconds"], 60)
+            label += f" ({minutes}:{seconds:02d})"
+        links.append(html_link(label, video))
+    if result and result["url"] not in {video, case["url"]}:
+        links.append(html_link(result["label"], result["url"]))
+    lines = [lead, "  " + " · ".join(links), ""]
+    # A comparison or interactive result can have its own useful image beside a video.
+    if "image" in result and (not video or result.get("image_link")):
         image = escape(result["image"], quote=True)
         alt = escape(result.get("alt", result["label"]), quote=True)
         target = escape(result.get("image_link", result["url"]), quote=True)
@@ -183,19 +193,22 @@ def case_item(case):
         lines += [f'  <blockquote>{escape(result["quote"])}</blockquote>', ""]
     elif not video:
         lines += [f'  <p>{escape(case["summary"])}</p>', ""]
-    if result and not video:
-        lines += ["  " + html_link(result["label"], result["url"]), ""]
-
     details = []
+    disclosure = "Case notes"
+    if case.get("followup"):
+        disclosure = case["followup"]["label"]
     if "original" in case:
-        details += ["<p><strong>Original prompt</strong></p>", f'<pre><code>{escape(case["original"])}</code></pre>']
-    if "excerpt" in case:
-        details.append(f'<p><strong>Prompt excerpt</strong><br>{escape(case["excerpt"])}</p>')
+        disclosure = "Original prompt"
+        details.append(f'<pre><code>{escape(case["original"])}</code></pre>')
+    elif "excerpt" in case:
+        disclosure = "Prompt excerpt"
+        details.append(f'<blockquote>{escape(case["excerpt"])}</blockquote>')
     if "image" in result and result.get("quote"):
         details.append(f'<blockquote>{escape(result["quote"])}</blockquote>')
     if case.get("followup"):
         link = case["followup"]
-        details.append(f'<p>{html_link(link["label"], link["url"])}</p>')
+        link_label = "Read the follow-up" if disclosure == link["label"] else link["label"]
+        details.append(f'<p>{html_link(link_label, link["url"])}</p>')
     for report in case.get("reuse", []):
         credit = source_credit(report)
         more = " · " + html_link(report.get("result_label", "Open result"), report["result_url"]) if "result_url" in report else ""
@@ -206,8 +219,9 @@ def case_item(case):
             details.append(note)
     if details:
         if video or "image" in result or result.get("quote"):
-            details.insert(0, f'<p>{escape(case["summary"])}</p>')
-        lines += ["  <details>", "  <summary>Details</summary>", ""]
+            at = 1 if "original" in case or "excerpt" in case else 0
+            details.insert(at, f'<p>{escape(case["summary"])}</p>')
+        lines += ["  <details>", f"  <summary>{escape(disclosure)}</summary>", ""]
         for block in details:
             lines += ["  " + line if line else "" for line in block.split("\n")]
             lines.append("")
@@ -227,10 +241,10 @@ def render(cases):
         items = [case for case in cases if case.get("task") == task]
         if items:
             lines += ["### " + label, ""]
-            for case in items:
+            for case in sorted(items, key=lambda c: c["source_date"], reverse=True):
                 lines += case_item(case)
     lines += ["## Contribute", "",
-              f"[Submit a case or share a test]({submit}). Start with the author’s X post from the past two weeks. Link the result or the reply that made the idea worth trying. Cases stay in the collection for three months from the original post.", "",
+              f"[Submit a case or share a test]({submit}). For a new case, link the author’s X post from the past two weeks and show what happened. Tried a case here? Link the entry and share your result. Cases stay listed for three months from the original post.", "",
               f"[Suggest a correction]({ISSUES}) · [Case data](data/cases.json)"]
     return "\n".join(lines) + "\n"
 

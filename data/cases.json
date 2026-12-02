@@ -11,7 +11,7 @@
     "source_date": "2026-12-01",
     "original": "帮我看看，我们这个客户端，还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法",
     "title": "When a reader tried the 100× optimization prompt, the model traced the speed limit to an upstream API.",
-    "summary": "The original request targeted speed, memory and package size together. In @twikejin’s screenshot the model turns a 0.3–1.4 second response time into a 3–14 millisecond target and identifies the upstream API as the bottleneck.",
+    "summary": "The request covered speed, memory and package size. In @twikejin’s screenshot, 0.3–1.4 seconds is the starting latency and 3–14 milliseconds is the target. The model points to the wait for an upstream API.",
     "result": {
       "url": "https://x.com/twikejin/status/2127604016431726703/photo/1",
       "label": "@twikejin’s comparison",
@@ -32,14 +32,15 @@
     "source_language": "zh",
     "source_date": "2026-11-21",
     "url": "https://x.com/abdussamad22940/status/2124081138432131161",
-    "title": "Claude built a peach-blossom river scene in code while the filmmaker chose the shots and lighting.",
-    "summary": "The filmmaker asked Claude to write Python for Blender, then directed the framing, lighting and color in the river scene.",
+    "title": "A filmmaker directed Claude to make a 4K short entirely in code and chose the shots and lighting.",
+    "summary": "Claude wrote Python for Blender. The filmmaker directed the framing, color and lighting, and reports that all 4,800 frames were rendered from code.",
     "result": {
       "url": "https://x.com/abdussamad22940/status/2124081138432131161",
       "label": "Watch the film",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2124080520585998337/img/XMZfs4bKCDDrQvcv?format=jpg&name=small",
       "alt": "A fishing boat under peach trees reflected in the river",
-      "video": "https://video.twimg.com/amplify_video/2124080520585998337/vid/avc1/1280x720/fIaviGhCA-GDh40_.mp4?tag=14"
+      "video": "https://video.twimg.com/amplify_video/2124080520585998337/vid/avc1/1280x720/fIaviGhCA-GDh40_.mp4?tag=14",
+      "video_seconds": 100
     },
     "followup": {
       "url": "https://x.com/abdussamad22940/status/2124081895663399413",
@@ -56,12 +57,15 @@
     "source_language": "en",
     "source_date": "2026-11-26",
     "url": "https://x.com/karpathy/status/2125779541952246039",
-    "title": "Explore US economic data on a Civilization-style map where gold stands for GDP.",
+    "title": "Claude turned 31 US datasets into a Civilization-style map where gold represents GDP.",
     "summary": "Gold stands for GDP. Pick a city, switch map layers and open the almanac to see what each game statistic measures.",
     "result": {
       "url": "https://karpathy.ai/usaciv/",
       "label": "Explore the map",
       "image": "https://karpathy.ai/usaciv/og-image.png",
+      "image_link": "https://karpathy.ai/usaciv/",
+      "video": "https://video.twimg.com/amplify_video/2125775560517570561/vid/avc1/1280x720/yACmfVI05_1cfkBl.mp4?tag=29",
+      "video_seconds": 30,
       "alt": "US cities on hexagonal terrain with game icons for economic resources"
     },
     "reuse": [
@@ -80,14 +84,15 @@
     "id": "four-engine-cutaways",
     "group": "challenge",
     "task": "build",
-    "title": "Four models animated the same engine, and one drew just a single piston.",
+    "title": "Given the same engine prompt, three models animated the internal machinery while Grok drew a lone piston.",
     "summary": "Watch the four panels together. Three engines show fuel, gears or moving valves. In the lower right, Grok draws a lone piston bobbing on a rod.",
     "result": {
       "url": "https://x.com/kinderlayer/status/2124465319087308918",
       "label": "Watch all four engines",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2124465251814977536/img/tO4cssVkNf8KfMs4?format=jpg&name=small",
       "alt": "Four labeled engine cutaways with a single piston on a rod in the lower-right panel",
-      "video": "https://video.twimg.com/amplify_video/2124465251814977536/vid/avc1/720x1280/2w9MshOKoc_G4nNf.mp4"
+      "video": "https://video.twimg.com/amplify_video/2124465251814977536/vid/avc1/720x1280/2w9MshOKoc_G4nNf.mp4",
+      "video_seconds": 12
     },
     "evidence": "artifact",
     "author": "@kinderlayer",
@@ -100,14 +105,15 @@
     "id": "rainy-ramen",
     "group": "make",
     "task": "create",
-    "title": "One still image became a ramen stall with a curtain you can brush and puddles you can splash.",
+    "title": "Gemini turned one still image into a ramen stall where you can brush the curtain and splash the puddles.",
     "summary": "Rain falls outside while the counter stays dry. Brush the curtain or splash a puddle, then drag the comparison slider to see the original illustration.",
     "result": {
       "url": "https://ashutoshai.com/showcase/d/shinya-ramen",
       "label": "Try the scene",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2123466356586868736/img/rmwG9F82AnaAJOmM?format=jpg&name=small",
       "alt": "A woman at a warmly lit ramen counter beside a rainy neon alley",
-      "video": "https://video.twimg.com/amplify_video/2123466356586868736/vid/avc1/1280x720/i_HrSFrZ_3_36J5H.mp4"
+      "video": "https://video.twimg.com/amplify_video/2123466356586868736/vid/avc1/1280x720/i_HrSFrZ_3_36J5H.mp4",
+      "video_seconds": 49
     },
     "evidence": "artifact",
     "author": "@ai_for_success",
@@ -120,14 +126,15 @@
     "id": "three-cities",
     "group": "challenge",
     "task": "build",
-    "title": "After 11 hours of city-building, Gemini had 156,500 residents and Claude led on happiness at 85%.",
+    "title": "After 11 hours in Cities: Skylines, Gemini had the largest city (156,500 residents) and Claude the happiest (85%).",
     "summary": "In Cities: Skylines, Gemini Neon built the biggest city with 156,500 residents. Claude’s city had 80,800 people and the highest in-game happiness at 85%.",
     "result": {
       "url": "https://x.com/radshaan/status/2126737836208693490",
       "label": "Watch the city tours",
       "image": "data/previews/three-cities.jpg",
       "alt": "11-hour city scoreboard comparing population, happiness, traffic and transit across three models",
-      "video": "https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4"
+      "video": "https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4",
+      "video_seconds": 37
     },
     "evidence": "artifact",
     "author": "@radshaan",
@@ -146,15 +153,17 @@
     "source_language": "en",
     "source_date": "2026-11-30",
     "added_on": "2026-12-02",
-    "title": "Drag through a push-up to see the elbow straighten and the triceps shorten.",
+    "title": "When AI drew a kneecap for an elbow, the author used a reference image to build a push-up diagram you can scrub through.",
     "summary": "The first drawing put a kneecap at the elbow. With a reference image and a second pose edited from the first, the author made a cutaway you can drag through a push-up.",
+    "excerpt": "The forearm stays still. The elbow smoothly straightens, the triceps contracts and bulges, then the elbow bends back.",
     "result": {
       "url": "https://nyxera-anatomy.vercel.app/push-up",
       "label": "Try the elbow slider",
       "image": "https://pbs.twimg.com/media/HYYPrqJW4AAuEXB?format=jpg&name=medium",
       "alt": "Two attempts at an elbow cutaway, without and with a reference image",
       "image_link": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
-      "video": "https://nyxera-anatomy.vercel.app/triceps.mp4"
+      "video": "https://nyxera-anatomy.vercel.app/triceps.mp4",
+      "video_seconds": 10
     },
     "followup": {
       "url": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
