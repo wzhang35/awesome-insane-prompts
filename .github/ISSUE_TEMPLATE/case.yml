@@ -1,0 +1,30 @@
+name: Share a case or a result / 投稿或复用反馈
+description: Share what someone asked AI to do and what actually happened.
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original source / 原始出处
+      description: Link to the original post, public conversation, artifact or the catalogue entry you tried.
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Original author / 原作者
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What was the request? / 具体怎么问的？
+      description: Include the task, any input it needed and what changed in how the person worked with AI.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened? / 结果如何？
+      description: Include a public example, a short output or an account of trying it. Mention which part you could verify.
+    validations:
+      required: true
