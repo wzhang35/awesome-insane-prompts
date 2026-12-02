@@ -103,6 +103,8 @@ def validate(cases, now):
             result = case["result"]
             checked_url(result["url"])
             checked_text(result["label"])
+            if "video" in result:
+                checked_url(result["video"])
             if "image" in result:
                 image = result["image"]
                 if re.fullmatch(r"data/previews/[a-z0-9-]+\.(?:jpg|png|webp)", image):
@@ -127,6 +129,10 @@ def validate(cases, now):
             checked_text(report["summary"])
             if "result_url" in report:
                 checked_url(report["result_url"])
+            if "result_label" in report:
+                checked_text(report["result_label"])
+            if "highlight" in report and not isinstance(report["highlight"], bool):
+                raise ValueError(f"expected a boolean highlight flag: {key}")
             if report["url"] in reports:
                 raise ValueError(f"duplicate reader report: {key}")
             reports.add(report["url"])
@@ -160,38 +166,47 @@ def source_credit(record):
 
 def case_item(case):
     title = escape(case["title"])
-    lines = [f'- <a id="case-{case["id"]}"></a><strong>{title}</strong> · {source_credit(case)}', ""]
+    lead = f'- <a id="case-{case["id"]}"></a><strong>{title}</strong> · {source_credit(case)}'
     result = case.get("result", {})
-    if "image" in result:
+    video = result.get("video")
+    if video:
+        lead += " · " + html_link("▶ Video", video)
+        if result["url"] not in {video, case["url"]}:
+            lead += " · " + html_link(result["label"], result["url"])
+    lines = [lead, ""]
+    if not video and "image" in result:
         image = escape(result["image"], quote=True)
         alt = escape(result.get("alt", result["label"]), quote=True)
         target = escape(result.get("image_link", result["url"]), quote=True)
-        lines.append(f'  <a href="{target}"><img src="{image}" alt="{alt}" width="400"></a><br>')
-    elif result.get("quote"):
+        lines += [f'  <a href="{target}"><img src="{image}" alt="{alt}" width="400"></a>', ""]
+    elif not video and result.get("quote"):
         lines += [f'  <blockquote>{escape(result["quote"])}</blockquote>', ""]
-    else:
+    elif not video:
         lines += [f'  <p>{escape(case["summary"])}</p>', ""]
-    if result:
+    if result and not video:
         lines += ["  " + html_link(result["label"], result["url"]), ""]
 
     details = []
-    if "image" in result or result.get("quote"):
-        details.append(f'<p>{escape(case["summary"])}</p>')
     if "original" in case:
         details += ["<p><strong>Original prompt</strong></p>", f'<pre><code>{escape(case["original"])}</code></pre>']
     if "excerpt" in case:
         details.append(f'<p><strong>Prompt excerpt</strong><br>{escape(case["excerpt"])}</p>')
     if "image" in result and result.get("quote"):
         details.append(f'<blockquote>{escape(result["quote"])}</blockquote>')
-    if case.get("prompt_idea"):
-        details.append(f'<p><strong>What to try</strong><br>{escape(case["prompt_idea"])}</p>')
     if case.get("followup"):
         link = case["followup"]
         details.append(f'<p>{html_link(link["label"], link["url"])}</p>')
     for report in case.get("reuse", []):
-        more = " " + html_link("Open the result", report["result_url"]) if "result_url" in report else ""
-        details.append(f'<p>{source_credit(report)}<br>{escape(report["summary"])}{more}</p>')
+        credit = source_credit(report)
+        more = " · " + html_link(report.get("result_label", "Open result"), report["result_url"]) if "result_url" in report else ""
+        note = f'<p>{escape(report["summary"])} · {credit}{more}</p>'
+        if report.get("highlight"):
+            lines += ["  " + note, ""]
+        else:
+            details.append(note)
     if details:
+        if video or "image" in result or result.get("quote"):
+            details.insert(0, f'<p>{escape(case["summary"])}</p>')
         lines += ["  <details>", "  <summary>Details</summary>", ""]
         for block in details:
             lines += ["  " + line if line else "" for line in block.split("\n")]

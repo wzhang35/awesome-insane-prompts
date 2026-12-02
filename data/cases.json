@@ -10,18 +10,17 @@
     "added_on": "2026-12-02",
     "source_date": "2026-12-01",
     "original": "帮我看看，我们这个客户端，还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法",
-    "title": "连问三个指标能否优化 100 倍，复试时模型指出接口卡在上游 API。",
-    "summary": "原问同时给速度、内存和安装包设了百倍目标。@twikejin 贴出的回答将接口现状 0.3–1.4 秒换算为目标 3–14 毫秒，并指出上游 API 的延迟限制。",
-    "prompt_idea": "把一个百倍目标换算成绝对值，再让模型指出哪一步由你控制。用实测基线检查它给出的瓶颈。",
+    "title": "When a reader tried the 100× optimization prompt, the model traced the speed limit to an upstream API.",
+    "summary": "The original request targeted speed, memory and package size together. In @twikejin’s screenshot the model turns a 0.3–1.4 second response time into a 3–14 millisecond target and identifies the upstream API as the bottleneck.",
     "result": {
       "url": "https://x.com/twikejin/status/2127604016431726703/photo/1",
-      "label": "看 @twikejin 的指标对照表",
+      "label": "@twikejin’s comparison",
       "image": "https://pbs.twimg.com/media/HYbEe6fa0AAr-jX?format=png&name=small",
-      "alt": "读者截图中并排列出三项指标的现状、百倍目标和模型对可行性的判断"
+      "alt": "A reader’s screenshot comparing the current values, 100× targets and bottlenecks"
     },
     "followup": {
       "url": "https://x.com/poteto/status/2126754224843473374",
-      "label": "看 @poteto 最早列出的四种问法"
+      "label": "The four original suggestions from @poteto"
     }
   },
   {
@@ -33,18 +32,18 @@
     "source_language": "zh",
     "source_date": "2026-11-21",
     "url": "https://x.com/abdussamad22940/status/2124081138432131161",
-    "title": "让 Claude 用代码搭出《桃花源记》的桃林，镜头和灯光由人来定。",
-    "summary": "短片里，渔船停在倒映着桃花的水面上。Claude 写 Python 搭出 Blender 场景，作者定镜头、灯光和色彩。",
-    "prompt_idea": "做一个镜头时，先说清哪部分让模型实现、哪部分由你决定。比如让模型按你的镜头和灯光要求写场景代码，再看返工时能不能只改指定细节。",
+    "title": "Claude built a peach-blossom river scene in code while the filmmaker chose the shots and lighting.",
+    "summary": "The filmmaker asked Claude to write Python for Blender, then directed the framing, lighting and color in the river scene.",
     "result": {
       "url": "https://x.com/abdussamad22940/status/2124081138432131161",
-      "label": "看短片片段",
+      "label": "Watch the film",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2124080520585998337/img/XMZfs4bKCDDrQvcv?format=jpg&name=small",
-      "alt": "《桃源一梦》短片里的渔船、桃树与倒影"
+      "alt": "A fishing boat under peach trees reflected in the river",
+      "video": "https://video.twimg.com/amplify_video/2124080520585998337/vid/avc1/1280x720/fIaviGhCA-GDh40_.mp4?tag=14"
     },
     "followup": {
       "url": "https://x.com/abdussamad22940/status/2124081895663399413",
-      "label": "看作者解释自己和 Claude 怎么分工"
+      "label": "How the filmmaker and Claude divided the work"
     },
     "added_on": "2026-12-02"
   },
@@ -59,7 +58,6 @@
     "url": "https://x.com/karpathy/status/2125779541952246039",
     "title": "Explore US economic data on a Civilization-style map where gold stands for GDP.",
     "summary": "Gold stands for GDP. Pick a city, switch map layers and open the almanac to see what each game statistic measures.",
-    "prompt_idea": "Ask the model to map real measures to familiar game rules, such as GDP to gold. Give each mapping a source readers can open and see whether they can trace the numbers back.",
     "result": {
       "url": "https://karpathy.ai/usaciv/",
       "label": "Explore the map",
@@ -70,8 +68,10 @@
       {
         "author": "@shankar_aca",
         "url": "https://x.com/shankar_aca/status/2126262215124910522",
-        "summary": "Inspired by the US map, the team combined 21 public datasets into a 3D map of India. A time slider lets readers compare districts across years.",
-        "result_url": "https://jupitex.ai/bharat/"
+        "summary": "A team adapted the map to India using 21 public datasets and added a time slider to compare districts.",
+        "result_url": "https://jupitex.ai/bharat/",
+        "highlight": true,
+        "result_label": "Explore the India map"
       }
     ],
     "added_on": "2026-12-02"
@@ -83,10 +83,11 @@
     "title": "Four models animated the same engine, and one drew just a single piston.",
     "summary": "Watch the four panels together. Three engines show fuel, gears or moving valves. In the lower right, Grok draws a lone piston bobbing on a rod.",
     "result": {
-      "url": "https://x.com/kinderlayer/status/2124465319087308918/video/1",
+      "url": "https://x.com/kinderlayer/status/2124465319087308918",
       "label": "Watch all four engines",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2124465251814977536/img/tO4cssVkNf8KfMs4?format=jpg&name=small",
-      "alt": "Four labeled engine cutaways with a single piston on a rod in the lower-right panel"
+      "alt": "Four labeled engine cutaways with a single piston on a rod in the lower-right panel",
+      "video": "https://video.twimg.com/amplify_video/2124465251814977536/vid/avc1/720x1280/2w9MshOKoc_G4nNf.mp4"
     },
     "evidence": "artifact",
     "author": "@kinderlayer",
@@ -99,17 +100,14 @@
     "id": "rainy-ramen",
     "group": "make",
     "task": "create",
-    "title": "A single illustration became a ramen stall where you can brush the curtain and splash the puddles.",
+    "title": "One still image became a ramen stall with a curtain you can brush and puddles you can splash.",
     "summary": "Rain falls outside while the counter stays dry. Brush the curtain or splash a puddle, then drag the comparison slider to see the original illustration.",
-    "followup": {
-      "url": "https://ashutoshai.com/showcase/d/shinya-ramen",
-      "label": "Open the interactive scene and its before-and-after view"
-    },
     "result": {
-      "url": "https://x.com/ai_for_success/status/2123467103110078747/video/1",
-      "label": "Watch the scene",
+      "url": "https://ashutoshai.com/showcase/d/shinya-ramen",
+      "label": "Try the scene",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2123466356586868736/img/rmwG9F82AnaAJOmM?format=jpg&name=small",
-      "alt": "A woman at a warmly lit ramen counter beside a rainy neon alley"
+      "alt": "A woman at a warmly lit ramen counter beside a rainy neon alley",
+      "video": "https://video.twimg.com/amplify_video/2123466356586868736/vid/avc1/1280x720/i_HrSFrZ_3_36J5H.mp4"
     },
     "evidence": "artifact",
     "author": "@ai_for_success",
@@ -122,13 +120,14 @@
     "id": "three-cities",
     "group": "challenge",
     "task": "build",
-    "title": "In an 11-hour city-building contest, Gemini built the biggest city and Claude the happiest.",
+    "title": "After 11 hours of city-building, Gemini had 156,500 residents and Claude led on happiness at 85%.",
     "summary": "In Cities: Skylines, Gemini Neon built the biggest city with 156,500 residents. Claude’s city had 80,800 people and the highest in-game happiness at 85%.",
     "result": {
-      "url": "https://x.com/radshaan/status/2126737836208693490/video/1",
+      "url": "https://x.com/radshaan/status/2126737836208693490",
       "label": "Watch the city tours",
       "image": "data/previews/three-cities.jpg",
-      "alt": "11-hour city scoreboard comparing population, happiness, traffic and transit across three models"
+      "alt": "11-hour city scoreboard comparing population, happiness, traffic and transit across three models",
+      "video": "https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4"
     },
     "evidence": "artifact",
     "author": "@radshaan",
@@ -149,17 +148,17 @@
     "added_on": "2026-12-02",
     "title": "Drag through a push-up to see the elbow straighten and the triceps shorten.",
     "summary": "The first drawing put a kneecap at the elbow. With a reference image and a second pose edited from the first, the author made a cutaway you can drag through a push-up.",
-    "prompt_idea": "For a moving diagram, keep one end of the joint fixed. Ask for the end pose as an edit of the start image, then track the fixed points through the animation.",
     "result": {
-      "url": "https://x.com/Nyxera0x/status/2127409127081087229",
-      "label": "Watch the push-up",
+      "url": "https://nyxera-anatomy.vercel.app/push-up",
+      "label": "Try the elbow slider",
       "image": "https://pbs.twimg.com/media/HYYPrqJW4AAuEXB?format=jpg&name=medium",
       "alt": "Two attempts at an elbow cutaway, without and with a reference image",
-      "image_link": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624"
+      "image_link": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
+      "video": "https://nyxera-anatomy.vercel.app/triceps.mp4"
     },
     "followup": {
-      "url": "https://nyxera-anatomy.vercel.app/",
-      "label": "Try the three movements"
+      "url": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
+      "label": "Compare the first drawing with the corrected elbow"
     }
   }
 ]
