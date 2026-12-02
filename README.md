@@ -1,6 +1,6 @@
 # Awesome Insane Prompts
 
-**How far can a slightly delusional prompt take you?**
+**How far can a delusional prompt take you?**
 
 A curated collection of recent experiments from X. See how people direct the work, what the models produce, and where they fall short.
 

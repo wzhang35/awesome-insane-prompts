@@ -226,7 +226,7 @@ def case_row(case):
 def render(cases):
     submit = ISSUES + "?template=case.yml"
     lines = ["# Awesome Insane Prompts", "",
-             "**How far can a slightly delusional prompt take you?**", "",
+             "**How far can a delusional prompt take you?**", "",
              "A curated collection of recent experiments from X. See how people direct the work, what the models produce, and where they fall short.", "",
              f"[{len(cases)} cases](#cases) · [Browse by task](#browse-by-task) · [Browse by tag](#browse-by-tag) · [Submit a case]({submit})", "",
              "## Cases", ""]
