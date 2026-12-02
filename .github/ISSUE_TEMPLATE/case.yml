@@ -4,13 +4,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use any language. The daily review can link your report from the catalogue and credit your GitHub account.
+        Share the original request and the result. A reply with a screenshot, a failed attempt or a useful comparison is welcome.
         可以直接用原语言填写这份 Issue。每日维护会核对投稿，收录时链接到你的反馈并署名。
   - type: input
     id: source
     attributes:
       label: Case or source link / 试过的案例或新案例出处
-      description: Link to the original post, public conversation, artifact or the catalogue entry you tried.
+      description: For a new case, link the author’s X post from the past two weeks. For a rerun, link the catalogue entry you tried.
     validations:
       required: true
   - type: input

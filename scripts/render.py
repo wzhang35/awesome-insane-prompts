@@ -2,10 +2,13 @@
 import argparse
 import json
 import re
-from datetime import date
+import subprocess
+from datetime import date, datetime
 from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
+
+from collect import SGT, keep_through, post_parts, post_time, recent_post, window_start
 
 ROOT = Path(__file__).resolve().parents[1]
 ISSUES = "https://github.com/wzhang35/awesome-insane-prompts/issues/new"
@@ -54,15 +57,24 @@ def checked_prompt(value):
         raise ValueError("expected nonempty prompt text with LF line endings")
 
 
-def validate(cases):
-    if not isinstance(cases, list) or not cases:
-        raise ValueError("catalogue must contain cases")
+def validate(cases, now):
+    if not isinstance(cases, list):
+        raise ValueError("catalogue must be a list")
     ids, sources, prompts = set(), set(), set()
     for case in cases:
         key = case["id"]
         if not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", key) or key in ids:
             raise ValueError(f"invalid or duplicate ID: {key}")
-        link = checked_url(case["url"])
+        checked_url(case["url"])
+        source = post_parts(case["url"])["id"]
+        published = post_time(int(source))
+        added = date.fromisoformat(case["added_on"])
+        if published > now or published.date().isoformat() != case.get("source_date"):
+            raise ValueError(f"original X post date mismatch: {key}")
+        if not window_start(added) <= published.date() <= added <= now.date():
+            raise ValueError(f"case must be admitted within 14 days of the original: {key}")
+        if now.date() > keep_through(published.date()):
+            raise ValueError(f"expired X post: {key}. Run scripts/render.py --prune")
         checked_text(case["author"])
         if case["group"] not in GROUPS or case["evidence"] not in EVIDENCE:
             raise ValueError(f"invalid category: {key}")
@@ -70,9 +82,6 @@ def validate(cases):
             raise ValueError(f"unknown task: {key}")
         if not re.fullmatch(r"[a-z]{2,3}(?:-[a-zA-Z0-9]{2,8})*", case["source_language"]):
             raise ValueError(f"invalid source language: {key}")
-        for field in ("added_on", "source_date"):
-            if field in case:
-                date.fromisoformat(case[field])
         if "original" in case and "excerpt" in case:
             raise ValueError(f"choose full original or excerpt: {key}")
         if "original" in case:
@@ -109,7 +118,6 @@ def validate(cases):
                 checked_text(result["quote"])
         if case.get("featured") and ("result" not in case or case["evidence"] == "template"):
             raise ValueError(f"featured case needs a visible outcome: {key}")
-        source = (link.hostname.lower(), link.path.rstrip("/"), link.query, link.fragment)
         if source in sources:
             raise ValueError(f"repeated source (extend the existing entry): {key}")
         sources.add(source)
@@ -218,9 +226,12 @@ def case_row(case):
 def render(cases):
     submit = ISSUES + "?template=case.yml"
     lines = ["# Awesome Insane Prompts", "",
-             "**Unexpected AI requests and what happened when people tried them.**", "",
+             "**How far can a slightly delusional prompt take you?**", "",
+             "A curated collection of recent experiments from X. See how people direct the work, what the models produce, and where they fall short.", "",
              f"[{len(cases)} cases](#cases) · [Browse by task](#browse-by-task) · [Browse by tag](#browse-by-tag) · [Submit a case]({submit})", "",
              "## Cases", ""]
+    if not cases:
+        lines += ["No current cases. New experiments are reviewed daily.", ""]
     for group, label in GROUPS.items():
         items = [c for c in cases if c["group"] == group]
         if not items:
@@ -240,22 +251,45 @@ def render(cases):
               "### Evidence", ""] + tag_index(cases, "evidence")
     lines += ["### Prompt availability", ""] + tag_index(cases, "prompt")
     lines += ["<details><summary>Combine tags from a local clone</summary>", "",
-              "```shell", "python3 scripts/render.py --filter task=learn --filter prompt=excerpt", "```", "",
+              "```shell", "python3 scripts/render.py --filter task=learn --filter pattern=explain", "```", "",
               "</details>", ""]
     lines += ["## Contribute", "",
-              f"[Submit a case or share a test]({submit}). Include what you asked, what happened and a link to the result. If you ran a comparison, include what you kept fixed.", "",
+              f"[Submit a case or share a test]({submit}). Start with the author’s X post from the past two weeks. Link the result or the reply that made the idea worth trying. Cases stay in the collection for three months from the original post.", "",
               f"[Suggest a correction]({ISSUES}) · [Case data](data/cases.json)"]
     return "\n".join(lines) + "\n"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true")
+    mode.add_argument("--prune", action="store_true", help="remove cases older than three calendar months and refresh the directory")
+    parser.add_argument("--base", metavar="GIT_REF", help="check newly admitted X posts against the current discovery window")
     parser.add_argument("--filter", action="append", default=[], metavar="FACET=TAG",
-                        help="list matching cases in a clone, for example --filter task=learn --filter prompt=excerpt")
+                        help="list matching cases in a clone, for example --filter task=learn --filter pattern=explain")
     args = parser.parse_args()
-    cases = json.loads((ROOT / "data/cases.json").read_text(encoding="utf-8"))
-    validate(cases)
+    path = ROOT / "data/cases.json"
+    cases = json.loads(path.read_text(encoding="utf-8"))
+    now = datetime.now(SGT)
+    removed = []
+    if args.prune:
+        if args.filter:
+            parser.error("--filter cannot be used with --prune")
+        active = []
+        for case in cases:
+            original_date = post_time(int(post_parts(case["url"])["id"])).date()
+            if now.date() > keep_through(original_date):
+                removed.append(case)
+            else:
+                active.append(case)
+        cases = active
+    validate(cases, now)
+    if args.base:
+        before = json.loads(subprocess.check_output(["git", "show", f"{args.base}:data/cases.json"], cwd=ROOT))
+        originals = {c["id"]: c["url"] for c in before}
+        for case in cases:
+            if originals.get(case["id"]) != case["url"]:
+                recent_post(case["url"], now)
     if args.filter:
         if args.check:
             parser.error("--filter cannot be used with --check")
@@ -277,6 +311,15 @@ def main():
             raise SystemExit("refresh README.md with scripts/render.py")
     else:
         page.write_text(content, encoding="utf-8")
+        if removed:
+            # Remove only the expired cases' own previews. Shared images stay with their remaining cases.
+            referenced = {c.get("result", {}).get("image") for c in cases}
+            for case in removed:
+                image = case.get("result", {}).get("image", "")
+                if image not in referenced and re.fullmatch(r"data/previews/[a-z0-9-]+[.](?:jpg|png|webp)", image):
+                    (ROOT / image).unlink(missing_ok=True)
+                print("Expired:", case["id"])
+            path.write_text(json.dumps(cases, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(cases)} cases")
 
 

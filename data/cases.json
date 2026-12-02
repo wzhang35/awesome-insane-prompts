@@ -1,25 +1,5 @@
 [
   {
-    "id": "pelican",
-    "group": "challenge",
-    "evidence": "artifact",
-    "author": "Simon Willison",
-    "url": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
-    "task": "build",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "source_date": "2024-10-25",
-    "result": {
-      "url": "https://github.com/simonw/pelican-bicycle/blob/main/README.md",
-      "label": "Compare the drawings",
-      "image": "https://static.simonwillison.net/static/2024/pelican-bicycles/claude-3-5-sonnet-20240620.svg",
-      "alt": "Claude 3.5 Sonnet’s pelican with its legs dangling over a bicycle"
-    },
-    "original": "Generate an SVG of a pelican riding a bicycle",
-    "title": "Ask 16 models to draw a pelican riding a bicycle",
-    "summary": "All 16 got the same prompt. Claude drew the bird and both wheels, then left out the pedals."
-  },
-  {
     "id": "hundredfold",
     "group": "challenge",
     "evidence": "exchange",
@@ -30,226 +10,19 @@
     "added_on": "2026-12-02",
     "source_date": "2026-12-01",
     "original": "帮我看看，我们这个客户端，还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法",
-    "title": "速度、内存、安装包，能同时优化 100 倍吗？",
-    "summary": "模型列出了运行时开销和删功能的代价。截图停在方案分析，没有性能实测。",
-    "prompt_idea": "拿同一份代码做对照，把「尽量优化」换成三个明确的百倍目标，看模型提出的方案和取舍有没有实质变化。",
+    "title": "把「提速 100 倍」加到三个指标上，瓶颈会落在哪里？",
+    "summary": "卡兹克同时追问速度、内存和安装包。读者老法师照着试，贴出模型做的对照表：接口从 0.3–1.4 秒缩到 3–14 毫秒，要先解决上游 API 的延迟。截图展示的是瓶颈分析。",
+    "prompt_idea": "把一个百倍目标换算成绝对值，再让模型指出哪一步由你控制。用实测基线检查它给出的瓶颈。",
     "result": {
-      "url": "https://x.com/Khazix0918/status/2127599413153730643/photo/1",
-      "label": "看原帖里的英文分析",
-      "quote": "fundamental hardware limitations and runtime overhead prevent gains of that magnitude without completely changing the product definition."
+      "url": "https://x.com/twikejin/status/2127604016431726703/photo/1",
+      "label": "看老法师贴出的三项指标对照表",
+      "image": "https://pbs.twimg.com/media/HYbEe6fa0AAr-jX?format=png&name=small",
+      "alt": "读者截图中并排列出三项指标的现状、百倍目标和模型对可行性的判断"
+    },
+    "followup": {
+      "url": "https://x.com/poteto/status/2126754224843473374",
+      "label": "看 Lauren（@poteto）的原帖和四个大胆问法"
     }
-  },
-  {
-    "id": "fog-game",
-    "group": "make",
-    "evidence": "artifact",
-    "author": "Ethan Mollick",
-    "url": "https://www.linkedin.com/posts/emollick_interesting-claude-actually-came-up-with-activity-7219052477436866561-cbZe",
-    "task": "create",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "original": "use this picture as inspiration to create a working game for me.",
-    "title": "Turn a painting of a foggy city into a game",
-    "summary": "The player controls the fog over the city. A reader remixed the game to add rain."
-  },
-  {
-    "id": "word-cloud",
-    "group": "explain",
-    "evidence": "artifact",
-    "author": "Simon Willison",
-    "url": "https://simonwillison.net/guides/agentic-engineering-patterns/interactive-explanations/",
-    "excerpt": "Include a slider for the animation which can be paused and the speed adjusted or even stepped through frame by frame while paused.",
-    "task": "learn",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "result": {
-      "url": "https://tools.simonwillison.net/animated-word-cloud",
-      "image": "https://static.simonwillison.net/static/2026/animated-word-cloud-demo.gif",
-      "label": "Play the animation",
-      "alt": "An animated word cloud showing each position tried along a spiral"
-    },
-    "featured": true,
-    "title": "Make a word cloud you can step through one frame at a time",
-    "summary": "Each box is a spot the algorithm tried for a word. Pause the animation to see it spiral past occupied spots until the word fits.",
-    "prompt_idea": "Ask for a step-through view that shows each rejected placement as well as the final position. Try it on a process where the intermediate decisions are hard to see."
-  },
-  {
-    "id": "design-tree",
-    "group": "ask",
-    "evidence": "template",
-    "author": "Matt Pocock",
-    "url": "https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md",
-    "excerpt": "Interview the user relentlessly until you reach a shared understanding.",
-    "task": "work",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "title": "Have the AI interview you only about design decisions you can make now",
-    "summary": "Pocock’s interview guide has the AI check facts it can look up itself. It groups the decisions you can settle now and saves dependent questions for the next round."
-  },
-  {
-    "id": "word-cards",
-    "group": "make",
-    "evidence": "artifact",
-    "author": "李继刚",
-    "url": "https://github.com/lijigang/write-prompt/blob/main/claude-prompt-%E6%B1%89%E8%AF%AD%E6%96%B0%E8%A7%A3.org",
-    "excerpt": "你会用一个特殊视角来解释一个词汇",
-    "task": "create",
-    "source_language": "zh",
-    "added_on": "2026-12-02",
-    "result": {
-      "url": "https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/10.png",
-      "image": "https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/10.png",
-      "label": "看「OpenAI」词卡",
-      "alt": "「汉语新解」给 OpenAI 写的词卡"
-    },
-    "featured": true,
-    "title": "给 OpenAI 写一条讽刺词典释义",
-    "summary": "词卡把 OpenAI 写成「一个用闭源代码实现开放理念的科技巫师集会所。」"
-  },
-  {
-    "id": "teach-the-ai",
-    "group": "ask",
-    "evidence": "template",
-    "author": "Ethan Mollick & Lilach Mollick",
-    "url": "https://he.hbsp.harvard.edu/2024-01-30-the-faculty-lounge.html",
-    "task": "learn",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "title": "Give the lesson yourself and make the AI play the student",
-    "summary": "Students get an explanation to critique. The educators found that the AI sometimes takes the teacher’s turn and critiques its own answer.",
-    "prompt_idea": "After assigning the AI the learner role, ask it to stop after its first explanation and wait for your critique. Check whether it still writes the teacher’s part."
-  },
-  {
-    "id": "relay-mouse",
-    "group": "explain",
-    "evidence": "artifact",
-    "author": "rupello",
-    "url": "https://github.com/rupello/theseus/",
-    "task": "learn",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "result": {
-      "url": "https://rupello.github.io/theseus/",
-      "label": "Run the maze simulation"
-    },
-    "title": "Rebuild Shannon’s maze-solving mouse and show its relay memory",
-    "summary": "Run the mouse through the maze and watch the relays switch. The author reconstructed the wiring without the original diagram."
-  },
-  {
-    "id": "wiki-ingest",
-    "group": "make",
-    "evidence": "template",
-    "author": "Andrej Karpathy",
-    "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
-    "task": "work",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "source_date": "2026-04-04",
-    "title": "Have each new article update the pages already in your wiki",
-    "summary": "Karpathy’s published workflow tells the model to revise the pages a source affects, link them together and flag contradictions."
-  },
-  {
-    "id": "so-what",
-    "group": "ask",
-    "evidence": "artifact",
-    "author": "李继刚",
-    "url": "https://github.com/lijigang/write-prompt/blob/main/claude-prompt-so-what.org",
-    "excerpt": "将产品卖点转换为用户买点",
-    "task": "work",
-    "source_language": "zh",
-    "added_on": "2026-12-02",
-    "result": {
-      "url": "https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/3.png",
-      "label": "看卖点卡片",
-      "image": "https://raw.githubusercontent.com/lijigang/write-prompt/0f253b7f979bc8e6a987aa27da4199a150ba5ae0/images/3.png",
-      "alt": "衬衫卖点和顾客穿上身的感受，上下排在一张卡上"
-    },
-    "title": "让 AI 替买衬衫的人追问一句「所以呢？」",
-    "summary": "作者的卡片把「120支高支数柔软衬衫」改写成「穿上就像被云朵抱住，舒服得想睡觉」。"
-  },
-  {
-    "id": "mystery-pantry",
-    "group": "challenge",
-    "evidence": "account",
-    "author": "Ryan Morrison",
-    "url": "https://www.tomsguide.com/ai/i-gave-claude-chatgpt-and-gemini-a-photo-of-some-ingredients-to-see-which-came-up-with-the-best-recipe-heres-the-results",
-    "task": "life",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "source_date": "2024-03-18",
-    "title": "Make dinner from one photo, using everything in it",
-    "summary": "The photo included anchovies and canned peaches. ChatGPT put both on a pizza. Gemini left off the anchovies, and Claude initially counted a sixth ingredient.",
-    "prompt_idea": "Have the model list the ingredients it can see for you to confirm before it proposes a recipe. Check whether that extra turn catches ingredients it invented."
-  },
-  {
-    "id": "launch-kit",
-    "group": "make",
-    "evidence": "account",
-    "author": "Ethan Mollick",
-    "url": "https://www.oneusefulthing.org/p/superhuman-what-can-ai-do-in-30-minutes",
-    "task": "work",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "source_date": "2023-03-25",
-    "title": "Launch an educational game with 30 minutes and several AI tools",
-    "summary": "In half an hour Mollick produced four marketing emails, a website, a logo and a promotional video for his game."
-  },
-  {
-    "id": "simulator",
-    "group": "ask",
-    "evidence": "template",
-    "author": "Ethan Mollick & Lilach Mollick",
-    "url": "https://github.com/microsoft/prompts-for-edu/blob/main/Students/Prompts/Simulator.MD",
-    "task": "learn",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "title": "Role-play a tough decision with AI and ask it to debrief you",
-    "summary": "The published role-play runs in three stages. Four exchanges → one consequential choice → feedback on how the learner handled it."
-  },
-  {
-    "id": "translation-triptych",
-    "group": "explain",
-    "evidence": "template",
-    "author": "李继刚",
-    "url": "https://github.com/lijigang/write-prompt/blob/main/claude-prompt-%E4%BF%A1%E8%BE%BE%E9%9B%85%E7%BF%BB%E8%AF%91.org",
-    "excerpt": "将用户输入按信达雅三层标准翻译为中文",
-    "task": "create",
-    "source_language": "zh",
-    "added_on": "2026-12-02",
-    "title": "把同一句英文译三次，排成一张卡",
-    "summary": "模板让 Claude 按「直译 → 依语境改写 → 用《诗经》风格润色」走三遍。原句和三版中文放在同一张卡上。"
-  },
-  {
-    "id": "forty-seven-words",
-    "group": "challenge",
-    "evidence": "artifact",
-    "author": "Ethan Mollick",
-    "url": "https://www.oneusefulthing.org/p/giving-your-ai-a-job-interview",
-    "task": "create",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "source_date": "2025-11-12",
-    "title": "Write about a parent holding their newborn with 47 words left in their lifetime",
-    "summary": "Mollick compared four stories. GPT-5 Thinking counted the words correctly. Gemini 2.5 Pro lost count."
-  },
-  {
-    "id": "cold-read",
-    "group": "challenge",
-    "evidence": "exchange",
-    "author": "Yves-Marie Stranger",
-    "url": "https://uthiopia.com/chatgpt-literary-critic/",
-    "task": "create",
-    "source_language": "en",
-    "added_on": "2026-12-02",
-    "source_date": "2026-09-12",
-    "result": {
-      "url": "https://uthiopia.com/chatgpt-literary-critic/",
-      "quote": "What happens if you make the author disappear by multiplying him?",
-      "label": "Read the author’s conversation"
-    },
-    "featured": true,
-    "title": "Let ChatGPT read your book before you tell it you wrote it",
-    "summary": "ChatGPT spotted how the book splits the author’s voice among fictional editors and narrators. Stranger then revealed he was the author and said the reading matched his intent."
   },
   {
     "id": "peach-blossom-film",
@@ -274,45 +47,6 @@
       "label": "看作者解释自己和 Claude 怎么分工"
     },
     "featured": true,
-    "added_on": "2026-12-02"
-  },
-  {
-    "id": "piano-practice",
-    "group": "make",
-    "task": "learn",
-    "evidence": "artifact",
-    "author": "Ryan Leachman",
-    "source_language": "en",
-    "source_date": "2026-03-22",
-    "url": "https://x.com/RG_Leachman/status/2035537289812816128",
-    "title": "Build a piano game that listens to a real keyboard",
-    "summary": "A child plays the notes on a USB MIDI keyboard. Passing the sheet-music exercise unlocks a rhythm game.",
-    "result": {
-      "url": "https://ryanleachmaniac.gumroad.com/l/fojktx",
-      "label": "See Little Maestro Piano Tutor",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2035522646495150080/img/YGZ4Zmfxat6V3Mop?format=jpg&name=small",
-      "alt": "A child at the piano following notes on the laptop above the keys",
-      "image_link": "https://x.com/RG_Leachman/status/2035537289812816128"
-    },
-    "followup": {
-      "url": "https://x.com/RG_Leachman/status/2035699313498783943",
-      "label": "Read the author's explanation of how the game unlocks"
-    },
-    "added_on": "2026-12-02"
-  },
-  {
-    "id": "resume-interview",
-    "group": "ask",
-    "task": "work",
-    "evidence": "template",
-    "author": "Sabrina Ramonov",
-    "source_language": "en",
-    "source_date": "2026-03-10",
-    "url": "https://x.com/Sabrina_Ramonov/status/2031229338394243525",
-    "title": "Give ChatGPT a blank résumé and let it interview you",
-    "summary": "Ramonov shares the template and a short demo. The blank sections tell the interviewer what to ask about and when it has enough to write the résumé.",
-    "prompt_idea": "Give the model a blank template and ask it to use the empty fields to choose its next question and decide when to stop. Try the same setup with an intake form or a project brief.",
-    "original": "interview me one question at a time until you've got enough info to fill this out.",
     "added_on": "2026-12-02"
   },
   {
@@ -344,66 +78,6 @@
     "added_on": "2026-12-02"
   },
   {
-    "id": "ogden-feedback",
-    "group": "make",
-    "task": "learn",
-    "evidence": "artifact",
-    "author": "虎小象",
-    "source_language": "zh",
-    "source_date": "2026-05-25",
-    "url": "https://x.com/hx831126/status/2058745771986661643",
-    "title": "把读者对 850 词手册的反馈交给 Claude 分派、Codex 修改",
-    "summary": "更新后的手册能翻卡练习。点一个词，还能比较近义词。",
-    "result": {
-      "url": "https://ogden.munch.love/",
-      "label": "翻看 850 词手册"
-    },
-    "added_on": "2026-12-02"
-  },
-  {
-    "id": "classroom-eeg",
-    "group": "explain",
-    "task": "learn",
-    "evidence": "account",
-    "author": "REMAZINE (@gdrpaul)",
-    "source_language": "en",
-    "source_date": "2026-12-02",
-    "url": "https://x.com/gdrpaul/status/2127824193475797355",
-    "title": "Have Claude Code build a game to compare brain activity after wins and losses",
-    "summary": "One student played 20 rounds. There were too few losses and crashes for the planned comparison. The class moved on to a second task using photographs.",
-    "prompt_idea": "When asking for an analysis, also ask what data would make the comparison possible and when to report that there is too little. Test it on a small pilot dataset with very few events.",
-    "result": {
-      "url": "https://x.com/gdrpaul/status/2127824204477411500",
-      "label": "See the second task's results chart"
-    },
-    "followup": {
-      "url": "https://x.com/gdrpaul/status/2127824196399186403",
-      "label": "Read why the author skipped the first comparison"
-    },
-    "added_on": "2026-12-02"
-  },
-  {
-    "id": "portrait-edit-notes",
-    "group": "make",
-    "task": "create",
-    "title": "Ask the image model to draw its edit notes on a portrait, then follow them",
-    "excerpt": "Implement these edits. Remove the instructions.",
-    "summary": "One set of doodles gives the sitter a side braid and a denim jacket. Another changes the lighting and adds texture to her sweater. Each finished portrait sits beside its marked-up draft.",
-    "featured": true,
-    "result": {
-      "url": "https://x.com/fofrAI/status/1993674083167269097/photo/1",
-      "label": "See the two before-and-after strips",
-      "image": "https://pbs.twimg.com/media/G6rz9UMWwAAt8zF?format=jpg&name=small",
-      "alt": "Two rows of three portraits, each showing the original, handwritten edits and the finished image"
-    },
-    "evidence": "artifact",
-    "author": "fofr (@fofrAI)",
-    "url": "https://x.com/fofrAI/status/1993674083167269097",
-    "source_language": "en",
-    "source_date": "2025-11-26",
-    "added_on": "2026-12-02"
-  },
-  {
     "id": "four-engine-cutaways",
     "group": "challenge",
     "task": "build",
@@ -420,26 +94,6 @@
     "url": "https://x.com/kinderlayer/status/2124465319087308918",
     "source_language": "en",
     "source_date": "2026-11-22",
-    "added_on": "2026-12-02"
-  },
-  {
-    "id": "annotate-shortlist",
-    "group": "explain",
-    "task": "work",
-    "title": "Mark the models that fit my computer directly on the list I’m browsing",
-    "original": "Please review these models, research which ones would fit on a DGX Spark, then annotate them for me on the page.",
-    "summary": "Hermes boxes entries on the Hugging Face page and labels them by format. The GGUF row gets “BEST · GGUF”, while the MLX row stays unmarked.",
-    "result": {
-      "url": "https://x.com/tonbistudio/status/2091409064458883319/video/1",
-      "label": "Watch the labels appear on the model list",
-      "image": "data/previews/annotate-shortlist.jpg",
-      "alt": "Pink boxes and format labels around selected Hugging Face models, with the MLX row left unmarked"
-    },
-    "evidence": "artifact",
-    "author": "tonbi (@tonbistudio)",
-    "url": "https://x.com/tonbistudio/status/2091409064458883319",
-    "source_language": "en",
-    "source_date": "2026-08-23",
     "added_on": "2026-12-02"
   },
   {
@@ -466,30 +120,6 @@
     "added_on": "2026-12-02"
   },
   {
-    "id": "eye-video-rebuild",
-    "group": "explain",
-    "task": "create",
-    "title": "给 Gemini 一段眼睛动画，让它拆解镜头，再用代码重拍",
-    "excerpt": "随后基于该组提示词，用纯代码（不依赖手动剪辑或外部素材）复刻生成对应视频内容",
-    "summary": "作者贴出 15 秒复刻片段。镜头经过一圈小人和旋转的光圈，最后拉远，露出整只眼睛。引用帖里有可对照的眼睛动画。",
-    "followup": {
-      "url": "https://x.com/chetaslua/status/2110226024395067496",
-      "label": "对照作者引用的眼睛动画"
-    },
-    "result": {
-      "url": "https://x.com/Pluvio9yte/status/2110722261158383982/video/1",
-      "label": "看 15 秒代码复刻片段",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2110721896593620992/img/DpVpCYCcMLP4idY6?format=jpg&name=small",
-      "alt": "眼睛特写，虹膜里套着金色光圈和更小的瞳孔"
-    },
-    "evidence": "artifact",
-    "author": "雪踏乌云 (@Pluvio9yte)",
-    "url": "https://x.com/Pluvio9yte/status/2110722261158383982",
-    "source_language": "zh",
-    "source_date": "2026-10-15",
-    "added_on": "2026-12-02"
-  },
-  {
     "id": "three-cities",
     "group": "challenge",
     "task": "build",
@@ -507,5 +137,30 @@
     "source_language": "en",
     "source_date": "2026-11-29",
     "added_on": "2026-12-02"
+  },
+  {
+    "id": "push-up-cutaway",
+    "group": "explain",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "Nyxera (@Nyxera0x)",
+    "url": "https://x.com/Nyxera0x/status/2127409127081087229",
+    "source_language": "en",
+    "source_date": "2026-11-30",
+    "added_on": "2026-12-02",
+    "title": "Turn a push-up diagram into an elbow you can scrub through",
+    "summary": "The first drawing put a kneecap at the elbow. With a reference image and a second pose edited from the first, the author made a cutaway you can drag through a push-up.",
+    "prompt_idea": "For a moving diagram, keep one end of the joint fixed. Ask for the end pose as an edit of the start image, then track the fixed points through the animation.",
+    "result": {
+      "url": "https://x.com/Nyxera0x/status/2127409127081087229",
+      "label": "Watch the author scrub through the push-up",
+      "image": "https://pbs.twimg.com/media/HYYPrqJW4AAuEXB?format=jpg&name=medium",
+      "alt": "Two attempts at an elbow cutaway, without and with a reference image",
+      "image_link": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624"
+    },
+    "followup": {
+      "url": "https://nyxera-anatomy.vercel.app/",
+      "label": "Try the three movements"
+    }
   }
 ]

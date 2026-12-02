@@ -1,109 +1,82 @@
-"""Discover public leads and keep an incremental local review queue (Python 3.9+)."""
+"""Discover recent X posts and keep an incremental local review queue (Python 3.9+)."""
 import argparse
-import concurrent.futures
 import json
 import re
 import sqlite3
 import subprocess
 import sys
-import time
-import urllib.request
-import xml.etree.ElementTree as ET
-from datetime import date, datetime, timedelta, timezone
+from calendar import monthrange
+from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import urlencode, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-FEEDS = {
-    "Simon Willison": "https://simonwillison.net/atom/everything/",
-    "One Useful Thing": "https://www.oneusefulthing.org/feed",
-    "少数派": "https://sspai.com/feed",
-}
-HN = "https://hn.algolia.com/api/v1/search_by_date?"
-ATOM = "{http://www.w3.org/2005/Atom}"
+SGT = timezone(timedelta(hours=8))
+WINDOW_DAYS = 14
+X_EPOCH_MS = 1288834974657
 X_MINIMUMS = {"likes": 100, "reposts": 20, "comments": 20, "bookmarks": 50}
+X_POST = re.compile(r"https?://(?:www[.])?(?:x|twitter)[.]com/"
+                    r"(?P<handle>[a-zA-Z0-9_]{1,15}|i/web)/status/(?P<id>[1-9][0-9]{0,18})"
+                    r"(?:/(?:photo|video)/[1-9][0-9]*)?/?", re.I)
 
 
-def fetch(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "InsanePrompts/1.0 (public research feeds)"})
-    for attempt in range(2):
-        try:
-            with urllib.request.urlopen(request, timeout=18) as response:
-                return response.read(6_000_000)
-        except OSError:
-            if attempt:
-                raise
-            time.sleep(1)
-
-
-def canonical(url):
+def post_parts(url):
+    # Match the entire origin and path. Share parameters carry no post identity.
     parts = urlsplit(url)
-    if parts.scheme not in ("https", "http") or not parts.hostname or parts.username or parts.password:
-        raise ValueError("expected a public HTTP link")
-    query = [(k, v) for k, v in parse_qsl(parts.query) if not k.startswith("utm_") and k not in ("fbclid", "gclid")]
-    return urlunsplit((parts.scheme, parts.netloc.lower(), parts.path or "/", urlencode(query), ""))
+    match = X_POST.fullmatch(f"{parts.scheme}://{parts.netloc}{parts.path}")
+    if not match or int(match["id"]) > 2**63 - 1:
+        raise ValueError(f"expected an original X post URL: {url}")
+    return match
 
 
-def feed_items(url):
-    root = ET.fromstring(fetch(url))
-    if root.tag == ATOM + "feed":
-        for item in root.findall(ATOM + "entry"):
-            link = next((el.get("href") for el in item.findall(ATOM + "link") if el.get("rel", "alternate") == "alternate"), None)
-            if link:
-                yield link, item.findtext(ATOM + "title", ""), item.findtext(ATOM + "published") or item.findtext(ATOM + "updated", "")
-    elif root.tag == "rss":
-        for item in root.findall("./channel/item"):
-            yield item.findtext("link"), item.findtext("title", ""), item.findtext("pubDate", "")
-    else:
-        raise ValueError("unrecognized feed")
+def post_time(post_id):
+    return datetime.fromtimestamp(((post_id >> 22) + X_EPOCH_MS) / 1000, SGT)
 
 
-def hn_items(query):
-    params = {"tags": "story", "query": query, "hitsPerPage": 45}
-    if query.casefold().startswith("i asked "):
-        params["restrictSearchableAttributes"] = "title"
-    hits = json.loads(fetch(HN + urlencode(params)))["hits"]
-    for hit in hits:
-        yield hit.get("url") or f"https://news.ycombinator.com/item?id={hit['objectID']}", hit["title"], hit["created_at"]
+def window_start(day):
+    return day - timedelta(days=WINDOW_DAYS - 1)
 
 
-def remember(db, route, rows):
-    today = datetime.now(timezone.utc).date().isoformat()
-    count = 0
-    for url, title, stamp in rows:
-        if not url or not title:
-            continue
-        try:
-            link = canonical(url)
-        except ValueError:
-            continue
-        count += db.execute("INSERT OR IGNORE INTO leads(url,title,route,first_seen,published) VALUES(?,?,?,?,?)",
-                            (link, " ".join(title.split())[:350], route, today, stamp)).rowcount
-    return count
+def keep_through(day):
+    month_index = day.year * 12 + day.month - 1 + 3
+    year, month = divmod(month_index, 12)
+    month += 1
+    return date(year, month, min(day.day, monthrange(year, month)[1]))
 
 
-def scan(db, state_dir):
-    work = {name: (feed_items, url) for name, url in FEEDS.items()}
-    config = state_dir / "hn-queries.json"
-    queries = json.loads(config.read_text()) if config.exists() else ["I asked Claude", "I asked ChatGPT", "prompt workflow", "AI use cases"]
-    if not isinstance(queries, list) or len(queries) > 12 or any(not isinstance(q, str) or not q.strip() for q in queries):
-        raise ValueError("hn-queries.json must contain up to twelve nonempty search terms")
-    for query in dict.fromkeys(queries):
-        work["HN / " + query] = (hn_items, query)
-    failed = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        futures = {pool.submit(lambda f, arg: list(f(arg)), *task): route for route, task in work.items()}
-        for future in concurrent.futures.as_completed(futures):
-            route = futures[future]
-            try:
-                rows = future.result()
-                with db:
-                    new = remember(db, route, rows)
-                print(f"{route}: {len(rows)} fetched, {new} new")
-            except (OSError, ValueError, ET.ParseError, KeyError) as error:
-                failed.append(route)
-                print(f"{route}: {error}", file=sys.stderr)
-    return 1 if failed else 0
+def recent_post(url, now):
+    match = post_parts(url)
+    posted = post_time(int(match["id"]))
+    if posted > now or posted.date() < window_start(now.date()):
+        raise ValueError(f"X original is outside the current {WINDOW_DAYS}-day window: {url}")
+    return match
+
+
+def scan(now, terms):
+    # Open these Latest searches in the signed-in X browser. since_time is UTC Unix time.
+    start = datetime.combine(window_start(now.date()), time.min, SGT)
+    print(f"X originals: {start.isoformat()} through {now.isoformat(timespec='seconds')}")
+    for term in terms or ['"I asked" Claude', '"我让" AI', '"same prompt"']:
+        for operator, minimum in [("min_faves", X_MINIMUMS["likes"]), ("min_retweets", X_MINIMUMS["reposts"]),
+                                  ("min_replies", X_MINIMUMS["comments"]), (None, None)]:
+            # Bookmarks have no native minimum operator. Check their count on the original.
+            query = f"{term} -filter:retweets since_time:{int(start.timestamp())} until_time:{int(now.timestamp()) + 1}"
+            if operator:
+                query += f" {operator}:{minimum}"
+            print("https://x.com/search?" + urlencode({"q": query, "f": "live"}))
+
+
+def recent_id(url, now):
+    try:
+        return int(recent_post(url, now)["id"])
+    except (TypeError, ValueError):
+        return None
+
+
+def lead_url(db, match):
+    post_id = int(match["id"])
+    row = db.execute("SELECT url FROM leads WHERE recent_id(url)=?", (post_id,)).fetchone()
+    return row[0] if row else f"https://x.com/{match['handle']}/status/{post_id}"
 
 
 def metrics(db):
@@ -125,13 +98,11 @@ def metrics(db):
     print("Daily traffic rows available:", len(history["views"]))
 
 
-def record_engagement(db, args, parser):
-    url = canonical(args.url)
-    source = canonical(args.source or args.url)
-    post = urlsplit(source)
-    if (post.hostname not in {"x.com", "www.x.com", "twitter.com", "www.twitter.com"}
-            or not re.fullmatch(r"/(?:[\w]+/status|i/web/status)/\d+/?", post.path)):
-        parser.error("the engagement source must be an X post")
+def record_engagement(db, args, parser, now, match, url):
+    if args.source and recent_post(args.source, now)["id"] != match["id"]:
+        parser.error("engagement must come from the same original X post")
+    if not post_time(int(match["id"])).date() <= args.observed_on <= now.date():
+        parser.error("engagement date must be between publication and today")
     counts = [getattr(args, name) for name in X_MINIMUMS]
     if all(value is None for value in counts) or any(value is not None and value < 0 for value in counts):
         parser.error("provide at least one observed, nonnegative count")
@@ -143,7 +114,7 @@ def record_engagement(db, args, parser):
         ON CONFLICT(url) DO UPDATE SET source=excluded.source, observed_on=excluded.observed_on,
             likes=excluded.likes, reposts=excluded.reposts, comments=excluded.comments, bookmarks=excluded.bookmarks
         WHERE excluded.observed_on >= x_engagement.observed_on
-    """, (url, source, args.observed_on.isoformat(), *counts))
+    """, (url, url, args.observed_on.isoformat(), *counts))
 
 
 def high_signal_queue(db, route, limit):
@@ -152,7 +123,8 @@ def high_signal_queue(db, route, limit):
         SELECT title, leads.url, route, source, observed_on, likes, reposts, comments, bookmarks,
                MAX({ratios}) AS signal
         FROM leads JOIN x_engagement USING (url)
-        WHERE leads.status='open' AND (? IS NULL OR route=?) AND MAX({ratios}) >= 1
+        WHERE leads.status='open' AND recent_id(leads.url)=recent_id(source)
+          AND (? IS NULL OR route=?) AND MAX({ratios}) >= 1
         ORDER BY signal DESC, observed_on DESC, leads.url ASC LIMIT ?
     """, (route, route, limit))
     columns = ("title", "url", "route", "source", "observed_on", *X_MINIMUMS, "signal")
@@ -160,36 +132,13 @@ def high_signal_queue(db, route, limit):
         print(json.dumps(dict(zip(columns, row)), ensure_ascii=False))
 
 
-def trend(db):
-    """Fixed proxy: explicit how/what/share requests mentioning prompts in Ask HN titles."""
-    now = datetime.now(timezone.utc)
-    monday = (now - timedelta(days=now.weekday())).replace(hour=0, minute=0, second=0, microsecond=0)
-    for n in range(8, 0, -1):
-        start = monday - timedelta(weeks=n)
-        week = start.date().isoformat()
-        if not db.execute("SELECT 1 FROM trend WHERE week=?", (week,)).fetchone():
-            span = f"created_at_i>={int(start.timestamp())},created_at_i<{int((start+timedelta(weeks=1)).timestamp())}"
-            params = {"numericFilters": span, "tags": "ask_hn", "hitsPerPage": 0}
-            total = json.loads(fetch(HN + urlencode(params)))["nbHits"]
-            params.update(query="prompt", restrictSearchableAttributes="title", hitsPerPage=100)
-            result = json.loads(fetch(HN + urlencode(params)))
-            hits = result["hits"]
-            if len(hits) != result["nbHits"]:
-                raise ValueError(f"incomplete Ask HN sample for {week}")
-            if not total:
-                raise ValueError(f"missing Ask HN denominator for {week}")
-            asks = [h for h in hits if re.search(r"\bprompts?(?:ing)?\b", h["title"], re.I)
-                    and re.search(r"\b(how|what|which|share|anyone|any tips|where|best|favorite)\b", h["title"], re.I)]
-            with db:
-                db.execute("INSERT INTO trend VALUES(?,?,?,?)", (week, total, len({h["author"] for h in asks}), json.dumps([h["objectID"] for h in asks])))
-        print(*db.execute("SELECT week,total_asks,matching_authors,ids FROM trend WHERE week=?", (week,)).fetchone(), sep="\t")
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--db", type=Path, default=ROOT / "state" / "discovery.sqlite3")
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("scan", "stats", "trend", "metrics"):
+    scan_args = commands.add_parser("scan", help="print bounded X Latest searches to browse")
+    scan_args.add_argument("terms", nargs="*", help="optional search phrases")
+    for name in ("stats", "metrics"):
         commands.add_parser(name)
     queue = commands.add_parser("queue")
     queue.add_argument("--limit", type=int, default=30)
@@ -197,9 +146,9 @@ def main():
     queue.add_argument("--high-signal", action="store_true", help="show open leads meeting at least one X engagement minimum")
     engagement = commands.add_parser("engagement", help="record observed X engagement for a queued lead")
     engagement.add_argument("url")
-    engagement.add_argument("--source", help="X post with the observed counts, if different from the lead URL")
+    engagement.add_argument("--source", help="optional permalink to the same original X post")
     engagement.add_argument("--observed-on", type=date.fromisoformat,
-                            default=datetime.now(timezone(timedelta(hours=8))).date())
+                            default=datetime.now(SGT).date())
     for name, minimum in X_MINIMUMS.items():
         engagement.add_argument("--" + name, type=int, help=f"observed count (qualifies at {minimum})")
     mark = commands.add_parser("mark")
@@ -211,43 +160,53 @@ def main():
     add.add_argument("url")
     add.add_argument("title")
     args = parser.parse_args()
+    now = datetime.now(SGT)
+    if args.command == "scan":
+        scan(now, args.terms)
+        return 0
     args.db.parent.mkdir(parents=True, exist_ok=True)
     with sqlite3.connect(args.db, timeout=30) as db:
+        db.create_function("recent_id", 1, lambda url: recent_id(url, now), deterministic=True)
         db.executescript("""
             CREATE TABLE IF NOT EXISTS leads(url TEXT PRIMARY KEY, title TEXT NOT NULL, route TEXT NOT NULL,
                 first_seen TEXT NOT NULL, published TEXT, status TEXT NOT NULL DEFAULT 'open', reason TEXT);
-            CREATE TABLE IF NOT EXISTS trend(week TEXT PRIMARY KEY,total_asks INTEGER,matching_authors INTEGER,ids TEXT);
             CREATE TABLE IF NOT EXISTS audience(day TEXT PRIMARY KEY,stars INTEGER,forks INTEGER);
             CREATE TABLE IF NOT EXISTS visits(day TEXT PRIMARY KEY,views INTEGER,daily_unique INTEGER);
             CREATE TABLE IF NOT EXISTS x_engagement(url TEXT PRIMARY KEY, source TEXT NOT NULL,
                 observed_on TEXT NOT NULL, likes INTEGER, reposts INTEGER, comments INTEGER, bookmarks INTEGER);
         """)
-        if args.command == "scan":
-            return scan(db, args.db.parent)
         if args.command == "metrics":
             metrics(db)
-        if args.command == "trend":
-            trend(db)
-        if args.command == "add":
-            print(remember(db, args.route, [(args.url, args.title, "")]), "new")
-        if args.command == "engagement":
-            record_engagement(db, args, parser)
-        if args.command == "mark":
-            changed = db.execute("UPDATE leads SET status=?,reason=? WHERE url=?", (args.status, args.reason, canonical(args.url))).rowcount
-            if not changed:
-                parser.error("lead missing; add its URL first")
+        if args.command in ("add", "engagement", "mark"):
+            try:
+                match = recent_post(args.url, now)
+                url = lead_url(db, match)
+                if args.command == "add":
+                    changed = db.execute("INSERT OR IGNORE INTO leads(url,title,route,first_seen,published) VALUES(?,?,?,?,?)",
+                                         (url, args.title.strip(), args.route, now.date().isoformat(),
+                                          post_time(int(match["id"])).date().isoformat())).rowcount
+                    print(changed, "new")
+                if args.command == "engagement":
+                    record_engagement(db, args, parser, now, match, url)
+                if args.command == "mark":
+                    changed = db.execute("UPDATE leads SET status=?,reason=? WHERE url=?",
+                                         (args.status, args.reason, url)).rowcount
+                    if not changed:
+                        parser.error("lead missing; add its URL first")
+            except ValueError as error:
+                parser.error(str(error))
         if args.command == "queue":
             if args.high_signal:
                 high_signal_queue(db, args.route, args.limit)
                 return 0
             rows = db.execute("""SELECT title,url,route FROM (SELECT *, ROW_NUMBER() OVER
                 (PARTITION BY route ORDER BY first_seen DESC,rowid ASC) AS rank FROM leads
-                WHERE status='open' AND (? IS NULL OR route=?)) ORDER BY rank,route LIMIT ?""",
+                WHERE status='open' AND recent_id(url) IS NOT NULL AND (? IS NULL OR route=?)) ORDER BY rank,route LIMIT ?""",
                               (args.route, args.route, args.limit))
             for title, url, route in rows:
                 print(json.dumps(dict(title=title, url=url, route=route), ensure_ascii=False))
         if args.command == "stats":
-            for row in db.execute("SELECT route,status,COUNT(*) FROM leads GROUP BY route,status ORDER BY route,status"):
+            for row in db.execute("SELECT route,status,COUNT(*) FROM leads WHERE recent_id(url) IS NOT NULL GROUP BY route,status ORDER BY route,status"):
                 print(*row, sep="\t")
     return 0
 
