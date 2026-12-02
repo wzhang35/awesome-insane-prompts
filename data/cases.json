@@ -381,5 +381,131 @@
       "label": "Read why the author skipped the first comparison"
     },
     "added_on": "2026-12-02"
+  },
+  {
+    "id": "portrait-edit-notes",
+    "group": "make",
+    "task": "create",
+    "title": "Ask the image model to draw its edit notes on a portrait, then follow them",
+    "excerpt": "Implement these edits. Remove the instructions.",
+    "summary": "One set of doodles gives the sitter a side braid and a denim jacket. Another changes the lighting and adds texture to her sweater. Each finished portrait sits beside its marked-up draft.",
+    "featured": true,
+    "result": {
+      "url": "https://x.com/fofrAI/status/1993674083167269097/photo/1",
+      "label": "See the two before-and-after strips",
+      "image": "https://pbs.twimg.com/media/G6rz9UMWwAAt8zF?format=jpg&name=small",
+      "alt": "Two rows of three portraits, each showing the original, handwritten edits and the finished image"
+    },
+    "evidence": "artifact",
+    "author": "fofr (@fofrAI)",
+    "url": "https://x.com/fofrAI/status/1993674083167269097",
+    "source_language": "en",
+    "source_date": "2025-11-26",
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "four-engine-cutaways",
+    "group": "challenge",
+    "task": "build",
+    "title": "Ask four models to animate the same engine firing in cross-section",
+    "summary": "Watch the four panels together. Three engines show fuel, gears or moving valves. In the lower right, Grok draws a lone piston bobbing on a rod.",
+    "result": {
+      "url": "https://x.com/kinderlayer/status/2124465319087308918/video/1",
+      "label": "Watch the four engines side by side",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2124465251814977536/img/tO4cssVkNf8KfMs4?format=jpg&name=small",
+      "alt": "Four labeled engine cutaways with a single piston on a rod in the lower-right panel"
+    },
+    "evidence": "artifact",
+    "author": "Kinder (@kinderlayer)",
+    "url": "https://x.com/kinderlayer/status/2124465319087308918",
+    "source_language": "en",
+    "source_date": "2026-11-22",
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "annotate-shortlist",
+    "group": "explain",
+    "task": "work",
+    "title": "Mark the models that fit my computer directly on the list I’m browsing",
+    "original": "Please review these models, research which ones would fit on a DGX Spark, then annotate them for me on the page.",
+    "summary": "Hermes boxes entries on the Hugging Face page and labels them by format. The GGUF row gets “BEST · GGUF”, while the MLX row stays unmarked.",
+    "result": {
+      "url": "https://x.com/tonbistudio/status/2091409064458883319/video/1",
+      "label": "Watch the labels appear on the model list",
+      "image": "data/previews/annotate-shortlist.jpg",
+      "alt": "Pink boxes and format labels around selected Hugging Face models, with the MLX row left unmarked"
+    },
+    "evidence": "artifact",
+    "author": "tonbi (@tonbistudio)",
+    "url": "https://x.com/tonbistudio/status/2091409064458883319",
+    "source_language": "en",
+    "source_date": "2026-08-23",
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "rainy-ramen",
+    "group": "make",
+    "task": "create",
+    "title": "Turn one still image of a ramen stall into a scene you can touch",
+    "summary": "Rain falls outside while the counter stays dry. Brush the curtain or splash a puddle, then drag the comparison slider to see the original illustration.",
+    "followup": {
+      "url": "https://ashutoshai.com/showcase/d/shinya-ramen",
+      "label": "Open the interactive scene and its before-and-after view"
+    },
+    "result": {
+      "url": "https://x.com/ai_for_success/status/2123467103110078747/video/1",
+      "label": "Watch the ramen stall come to life",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2123466356586868736/img/rmwG9F82AnaAJOmM?format=jpg&name=small",
+      "alt": "A woman at a warmly lit ramen counter beside a rainy neon alley"
+    },
+    "evidence": "artifact",
+    "author": "AshutoshShrivastava (@ai_for_success)",
+    "url": "https://x.com/ai_for_success/status/2123467103110078747",
+    "source_language": "en",
+    "source_date": "2026-11-20",
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "eye-video-rebuild",
+    "group": "explain",
+    "task": "create",
+    "title": "给 Gemini 一段眼睛动画，让它拆解镜头，再用代码重拍",
+    "excerpt": "随后基于该组提示词，用纯代码（不依赖手动剪辑或外部素材）复刻生成对应视频内容",
+    "summary": "作者贴出 15 秒复刻片段。镜头经过一圈小人和旋转的光圈，最后拉远，露出整只眼睛。引用帖里有可对照的眼睛动画。",
+    "followup": {
+      "url": "https://x.com/chetaslua/status/2110226024395067496",
+      "label": "对照作者引用的眼睛动画"
+    },
+    "result": {
+      "url": "https://x.com/Pluvio9yte/status/2110722261158383982/video/1",
+      "label": "看 15 秒代码复刻片段",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2110721896593620992/img/DpVpCYCcMLP4idY6?format=jpg&name=small",
+      "alt": "眼睛特写，虹膜里套着金色光圈和更小的瞳孔"
+    },
+    "evidence": "artifact",
+    "author": "雪踏乌云 (@Pluvio9yte)",
+    "url": "https://x.com/Pluvio9yte/status/2110722261158383982",
+    "source_language": "zh",
+    "source_date": "2026-10-15",
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "three-cities",
+    "group": "challenge",
+    "task": "build",
+    "title": "Give three AIs the same city-building map and 11 hours to play",
+    "summary": "In Cities: Skylines, Gemini Neon built the biggest city with 156,500 residents. Claude’s city had 80,800 people and the highest in-game happiness at 85%.",
+    "result": {
+      "url": "https://x.com/radshaan/status/2126737836208693490/video/1",
+      "label": "Watch the city tours and compare the scoreboard",
+      "image": "data/previews/three-cities.jpg",
+      "alt": "11-hour city scoreboard comparing population, happiness, traffic and transit across three models"
+    },
+    "evidence": "artifact",
+    "author": "Ishan (@radshaan)",
+    "url": "https://x.com/radshaan/status/2126737836208693490",
+    "source_language": "en",
+    "source_date": "2026-11-29",
+    "added_on": "2026-12-02"
   }
 ]

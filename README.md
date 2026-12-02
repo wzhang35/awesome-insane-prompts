@@ -2,7 +2,7 @@
 
 **Unexpected AI requests and what happened when people tried them.**
 
-[22 cases](#cases) · [Browse by task](#browse-by-task) · [Browse by tag](#browse-by-tag) · [Submit a case](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml)
+[28 cases](#cases) · [Browse by task](#browse-by-task) · [Browse by tag](#browse-by-tag) · [Submit a case](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml)
 
 ## Cases
 
@@ -106,6 +106,36 @@
 <p><strong>What to try</strong><br>做一个镜头时，先说清哪部分让模型实现、哪部分由你决定。比如让模型按你的镜头和灯光要求写场景代码，再看返工时能不能只改指定细节。</p>
 <p><a href="https://x.com/abdussamad22940/status/2124081895663399413">看作者解释自己和 Claude 怎么分工</a></p>
 <p><a href="#tag-task-create">Writing &amp; creative work</a> · <a href="#group-challenge">Set an unusual constraint</a> · <a href="#tag-evidence-artifact">Published example</a> · <a href="#tag-prompt-prompt-idea">Prompt idea</a></p>
+</details>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a id="case-four-engine-cutaways"></a>
+<strong>Ask four models to animate the same engine firing in cross-section</strong>
+<p><a href="https://x.com/kinderlayer/status/2124465319087308918">Kinder (@kinderlayer)</a></p>
+</td>
+<td valign="top">
+<a href="https://x.com/kinderlayer/status/2124465319087308918/video/1"><img src="https://pbs.twimg.com/amplify_video_thumb/2124465251814977536/img/tO4cssVkNf8KfMs4?format=jpg&amp;name=small" alt="Four labeled engine cutaways with a single piston on a rod in the lower-right panel" height="136"></a>
+<p>Watch the four panels together. Three engines show fuel, gears or moving valves. In the lower right, Grok draws a lone piston bobbing on a rod.</p>
+<p><a href="https://x.com/kinderlayer/status/2124465319087308918/video/1">Watch the four engines side by side</a></p>
+<details><summary>Tags</summary>
+<p><a href="#tag-task-build">Software &amp; evaluation</a> · <a href="#group-challenge">Set an unusual constraint</a> · <a href="#tag-evidence-artifact">Published example</a></p>
+</details>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a id="case-three-cities"></a>
+<strong>Give three AIs the same city-building map and 11 hours to play</strong>
+<p><a href="https://x.com/radshaan/status/2126737836208693490">Ishan (@radshaan)</a></p>
+</td>
+<td valign="top">
+<a href="https://x.com/radshaan/status/2126737836208693490/video/1"><img src="data/previews/three-cities.jpg" alt="11-hour city scoreboard comparing population, happiness, traffic and transit across three models" height="136"></a>
+<p>In Cities: Skylines, Gemini Neon built the biggest city with 156,500 residents. Claude’s city had 80,800 people and the highest in-game happiness at 85%.</p>
+<p><a href="https://x.com/radshaan/status/2126737836208693490/video/1">Watch the city tours and compare the scoreboard</a></p>
+<details><summary>Tags</summary>
+<p><a href="#tag-task-build">Software &amp; evaluation</a> · <a href="#group-challenge">Set an unusual constraint</a> · <a href="#tag-evidence-artifact">Published example</a></p>
 </details>
 </td>
 </tr>
@@ -221,6 +251,38 @@
 <p><a href="https://ogden.munch.love/">翻看 850 词手册</a></p>
 <details><summary>Tags</summary>
 <p><a href="#tag-task-learn">Learning &amp; teaching</a> · <a href="#group-make">Ask for a working artifact</a> · <a href="#tag-evidence-artifact">Published example</a></p>
+</details>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a id="case-portrait-edit-notes"></a>
+<strong>Ask the image model to draw its edit notes on a portrait, then follow them</strong>
+<p><em>Excerpt</em><br>“Implement these edits. Remove the instructions.”</p>
+<p><a href="https://x.com/fofrAI/status/1993674083167269097">fofr (@fofrAI)</a></p>
+</td>
+<td valign="top">
+<a href="https://x.com/fofrAI/status/1993674083167269097/photo/1"><img src="https://pbs.twimg.com/media/G6rz9UMWwAAt8zF?format=jpg&amp;name=small" alt="Two rows of three portraits, each showing the original, handwritten edits and the finished image" height="136"></a>
+<p>One set of doodles gives the sitter a side braid and a denim jacket. Another changes the lighting and adds texture to her sweater. Each finished portrait sits beside its marked-up draft.</p>
+<p><a href="https://x.com/fofrAI/status/1993674083167269097/photo/1">See the two before-and-after strips</a></p>
+<details><summary>Tags</summary>
+<p><a href="#tag-task-create">Writing &amp; creative work</a> · <a href="#group-make">Ask for a working artifact</a> · <a href="#tag-evidence-artifact">Published example</a> · <a href="#tag-prompt-excerpt">Prompt excerpt</a></p>
+</details>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a id="case-rainy-ramen"></a>
+<strong>Turn one still image of a ramen stall into a scene you can touch</strong>
+<p><a href="https://x.com/ai_for_success/status/2123467103110078747">AshutoshShrivastava (@ai_for_success)</a></p>
+</td>
+<td valign="top">
+<a href="https://x.com/ai_for_success/status/2123467103110078747/video/1"><img src="https://pbs.twimg.com/amplify_video_thumb/2123466356586868736/img/rmwG9F82AnaAJOmM?format=jpg&amp;name=small" alt="A woman at a warmly lit ramen counter beside a rainy neon alley" height="136"></a>
+<p>Rain falls outside while the counter stays dry. Brush the curtain or splash a puddle, then drag the comparison slider to see the original illustration.</p>
+<p><a href="https://x.com/ai_for_success/status/2123467103110078747/video/1">Watch the ramen stall come to life</a></p>
+<details><summary>Tags</summary>
+<p><a href="https://ashutoshai.com/showcase/d/shinya-ramen">Open the interactive scene and its before-and-after view</a></p>
+<p><a href="#tag-task-create">Writing &amp; creative work</a> · <a href="#group-make">Ask for a working artifact</a> · <a href="#tag-evidence-artifact">Published example</a></p>
 </details>
 </td>
 </tr>
@@ -379,6 +441,41 @@
 </details>
 </td>
 </tr>
+<tr>
+<td valign="top">
+<a id="case-annotate-shortlist"></a>
+<strong>Mark the models that fit my computer directly on the list I’m browsing</strong>
+<p><em>Original prompt</em><br>“Please review these models, research which ones would fit on a DGX Spark, then annotate them for me on the page.”</p>
+<p><a href="https://x.com/tonbistudio/status/2091409064458883319">tonbi (@tonbistudio)</a></p>
+</td>
+<td valign="top">
+<a href="https://x.com/tonbistudio/status/2091409064458883319/video/1"><img src="data/previews/annotate-shortlist.jpg" alt="Pink boxes and format labels around selected Hugging Face models, with the MLX row left unmarked" height="136"></a>
+<p>Hermes boxes entries on the Hugging Face page and labels them by format. The GGUF row gets “BEST · GGUF”, while the MLX row stays unmarked.</p>
+<p><a href="https://x.com/tonbistudio/status/2091409064458883319/video/1">Watch the labels appear on the model list</a></p>
+<details><summary>Full prompt · Tags</summary>
+<p><strong>Copy the original prompt</strong></p>
+<pre><code>Please review these models, research which ones would fit on a DGX Spark, then annotate them for me on the page.</code></pre>
+<p><a href="#tag-task-work">Product &amp; knowledge work</a> · <a href="#group-explain">Make the process visible</a> · <a href="#tag-evidence-artifact">Published example</a> · <a href="#tag-prompt-original">Full prompt</a></p>
+</details>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a id="case-eye-video-rebuild"></a>
+<strong>给 Gemini 一段眼睛动画，让它拆解镜头，再用代码重拍</strong>
+<p><em>Excerpt</em><br>“随后基于该组提示词，用纯代码（不依赖手动剪辑或外部素材）复刻生成对应视频内容”</p>
+<p><a href="https://x.com/Pluvio9yte/status/2110722261158383982">雪踏乌云 (@Pluvio9yte)</a></p>
+</td>
+<td valign="top">
+<a href="https://x.com/Pluvio9yte/status/2110722261158383982/video/1"><img src="https://pbs.twimg.com/amplify_video_thumb/2110721896593620992/img/DpVpCYCcMLP4idY6?format=jpg&amp;name=small" alt="眼睛特写，虹膜里套着金色光圈和更小的瞳孔" height="136"></a>
+<p>作者贴出 15 秒复刻片段。镜头经过一圈小人和旋转的光圈，最后拉远，露出整只眼睛。引用帖里有可对照的眼睛动画。</p>
+<p><a href="https://x.com/Pluvio9yte/status/2110722261158383982/video/1">看 15 秒代码复刻片段</a></p>
+<details><summary>Tags</summary>
+<p><a href="https://x.com/chetaslua/status/2110226024395067496">对照作者引用的眼睛动画</a></p>
+<p><a href="#tag-task-create">Writing &amp; creative work</a> · <a href="#group-explain">Make the process visible</a> · <a href="#tag-evidence-artifact">Published example</a> · <a href="#tag-prompt-excerpt">Prompt excerpt</a></p>
+</details>
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -386,13 +483,13 @@
 
 ## Featured cases
 
-[Make a word cloud you can step through one frame at a time](#case-word-cloud) · [给 OpenAI 写一条讽刺词典释义](#case-word-cards) · [Let ChatGPT read your book before you tell it you wrote it](#case-cold-read) · [让 Claude 写《桃花源记》的场景代码，人来掌镜](#case-peach-blossom-film)
+[Make a word cloud you can step through one frame at a time](#case-word-cloud) · [给 OpenAI 写一条讽刺词典释义](#case-word-cards) · [Let ChatGPT read your book before you tell it you wrote it](#case-cold-read) · [让 Claude 写《桃花源记》的场景代码，人来掌镜](#case-peach-blossom-film) · [Ask the image model to draw its edit notes on a portrait, then follow them](#case-portrait-edit-notes)
 
 ## Browse by task
 
 <a id="tag-task-create"></a>
 
-<details><summary><strong>Writing &amp; creative work</strong> · 6</summary>
+<details><summary><strong>Writing &amp; creative work</strong> · 9</summary>
 
 - [Turn a painting of a foggy city into a game](#case-fog-game)
 - [给 OpenAI 写一条讽刺词典释义](#case-word-cards)
@@ -400,6 +497,9 @@
 - [Write about a parent holding their newborn with 47 words left in their lifetime](#case-forty-seven-words)
 - [Let ChatGPT read your book before you tell it you wrote it](#case-cold-read)
 - [让 Claude 写《桃花源记》的场景代码，人来掌镜](#case-peach-blossom-film)
+- [Ask the image model to draw its edit notes on a portrait, then follow them](#case-portrait-edit-notes)
+- [Turn one still image of a ramen stall into a scene you can touch](#case-rainy-ramen)
+- [给 Gemini 一段眼睛动画，让它拆解镜头，再用代码重拍](#case-eye-video-rebuild)
 
 </details>
 
@@ -419,7 +519,7 @@
 
 <a id="tag-task-work"></a>
 
-<details><summary><strong>Product &amp; knowledge work</strong> · 6</summary>
+<details><summary><strong>Product &amp; knowledge work</strong> · 7</summary>
 
 - [Have the AI interview you only about design decisions you can make now](#case-design-tree)
 - [Have each new article update the pages already in your wiki](#case-wiki-ingest)
@@ -427,15 +527,18 @@
 - [Launch an educational game with 30 minutes and several AI tools](#case-launch-kit)
 - [Give ChatGPT a blank résumé and let it interview you](#case-resume-interview)
 - [Put US economic data on a Civilization-style map](#case-census-game-map)
+- [Mark the models that fit my computer directly on the list I’m browsing](#case-annotate-shortlist)
 
 </details>
 
 <a id="tag-task-build"></a>
 
-<details><summary><strong>Software &amp; evaluation</strong> · 2</summary>
+<details><summary><strong>Software &amp; evaluation</strong> · 4</summary>
 
 - [Ask 16 models to draw a pelican riding a bicycle](#case-pelican)
 - [速度、内存、安装包，能同时优化 100 倍吗？](#case-hundredfold)
+- [Ask four models to animate the same engine firing in cross-section](#case-four-engine-cutaways)
+- [Give three AIs the same city-building map and 11 hours to play](#case-three-cities)
 
 </details>
 
@@ -455,7 +558,7 @@
 
 <a id="tag-evidence-artifact"></a>
 
-<details><summary><strong>Published example</strong> · 11</summary>
+<details><summary><strong>Published example</strong> · 17</summary>
 
 - [Ask 16 models to draw a pelican riding a bicycle](#case-pelican)
 - [Turn a painting of a foggy city into a game](#case-fog-game)
@@ -468,6 +571,12 @@
 - [Build a piano game that listens to a real keyboard](#case-piano-practice)
 - [Put US economic data on a Civilization-style map](#case-census-game-map)
 - [把读者对 850 词手册的反馈交给 Claude 分派、Codex 修改](#case-ogden-feedback)
+- [Ask the image model to draw its edit notes on a portrait, then follow them](#case-portrait-edit-notes)
+- [Ask four models to animate the same engine firing in cross-section](#case-four-engine-cutaways)
+- [Mark the models that fit my computer directly on the list I’m browsing](#case-annotate-shortlist)
+- [Turn one still image of a ramen stall into a scene you can touch](#case-rainy-ramen)
+- [给 Gemini 一段眼睛动画，让它拆解镜头，再用代码重拍](#case-eye-video-rebuild)
+- [Give three AIs the same city-building map and 11 hours to play](#case-three-cities)
 
 </details>
 
@@ -507,24 +616,27 @@
 
 <a id="tag-prompt-original"></a>
 
-<details><summary><strong>Full prompt</strong> · 4</summary>
+<details><summary><strong>Full prompt</strong> · 5</summary>
 
 - [Ask 16 models to draw a pelican riding a bicycle](#case-pelican)
 - [速度、内存、安装包，能同时优化 100 倍吗？](#case-hundredfold)
 - [Turn a painting of a foggy city into a game](#case-fog-game)
 - [Give ChatGPT a blank résumé and let it interview you](#case-resume-interview)
+- [Mark the models that fit my computer directly on the list I’m browsing](#case-annotate-shortlist)
 
 </details>
 
 <a id="tag-prompt-excerpt"></a>
 
-<details><summary><strong>Prompt excerpt</strong> · 5</summary>
+<details><summary><strong>Prompt excerpt</strong> · 7</summary>
 
 - [Make a word cloud you can step through one frame at a time](#case-word-cloud)
 - [Have the AI interview you only about design decisions you can make now](#case-design-tree)
 - [给 OpenAI 写一条讽刺词典释义](#case-word-cards)
 - [让 AI 替买衬衫的人追问一句「所以呢？」](#case-so-what)
 - [把同一句英文译三次，排成一张卡](#case-translation-triptych)
+- [Ask the image model to draw its edit notes on a portrait, then follow them](#case-portrait-edit-notes)
+- [给 Gemini 一段眼睛动画，让它拆解镜头，再用代码重拍](#case-eye-video-rebuild)
 
 </details>
 

@@ -95,7 +95,12 @@ def validate(cases):
             checked_url(result["url"])
             checked_text(result["label"])
             if "image" in result:
-                checked_url(result["image"])
+                image = result["image"]
+                if re.fullmatch(r"data/previews/[a-z0-9-]+\.(?:jpg|png|webp)", image):
+                    if not (ROOT / image).is_file():
+                        raise ValueError(f"missing case preview: {image}")
+                else:
+                    checked_url(image)
                 if "alt" in result:
                     checked_text(result["alt"])
                 if "image_link" in result:
