@@ -102,6 +102,8 @@ def validate(cases):
             checked_url(report["url"])
             checked_text(report["author"])
             checked_text(report["summary"])
+            if "result_url" in report:
+                checked_url(report["result_url"])
             if report["url"] in reports:
                 raise ValueError(f"duplicate reader report: {key}")
             reports.add(report["url"])
@@ -180,7 +182,10 @@ def render(cases):
                 followup = c["followup"]
                 lines += [f'[{followup["label"]}]({followup["url"]})', ""]
             for report in c.get("reuse", []):
-                lines += [f"Reader report · [{report['author']}]({report['url']}) · {report['summary']}", ""]
+                line = f"Reuse report · [{report['author']}]({report['url']}) · {report['summary']}"
+                if "result_url" in report:
+                    line += f" [Open the result]({report['result_url']})"
+                lines += [line, ""]
     lines += ["## Contribute", "",
               f"Tried a case? [Open a GitHub issue]({submit}), link the case, say what you asked or changed, and share the outcome in its original language. A short example, screenshot or public link works. Failed attempts are welcome.", "",
               "The daily review checks submissions against their sources. Selected reader reports are credited and linked under the original case. Use the same form to suggest a new case.", "",

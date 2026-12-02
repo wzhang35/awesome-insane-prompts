@@ -313,6 +313,14 @@
       "url": "https://karpathy.ai/usaciv/",
       "label": "Explore the map and its almanac"
     },
+    "reuse": [
+      {
+        "author": "Shankar M (JupiteX)",
+        "url": "https://x.com/shankar_aca/status/2126262215124910522",
+        "summary": "Shankar credits Karpathy’s map as the inspiration for BHARAT. His team used 21 public datasets to make a 3D map of India and added a time slider to compare districts across years.",
+        "result_url": "https://jupitex.ai/bharat/"
+      }
+    ],
     "added_on": "2026-12-02"
   },
   {

@@ -171,6 +171,8 @@ Karpathy asked Claude to populate a strategy-game map with real US data. On the 
 
 [Explore the map and its almanac](https://karpathy.ai/usaciv/)
 
+Reuse report · [Shankar M (JupiteX)](https://x.com/shankar_aca/status/2126262215124910522) · Shankar credits Karpathy’s map as the inspiration for BHARAT. His team used 21 public datasets to make a 3D map of India and added a time slider to compare districts across years. [Open the result](https://jupitex.ai/bharat/)
+
 <a id="case-ogden-feedback"></a>
 
 ### 让 Claude 分派任务、Codex 动手，把读者反馈变成词汇练习
