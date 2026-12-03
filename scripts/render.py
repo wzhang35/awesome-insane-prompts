@@ -102,6 +102,8 @@ def validate(cases, now):
             checked_text(case["excerpt"])
         checked_text(case["title"])
         checked_text(case["summary"])
+        if "significance" in case:
+            checked_text(case["significance"])
         if "prompt_idea" in case:
             checked_text(case["prompt_idea"])
         if "followup" in case:
@@ -183,30 +185,29 @@ def source_credit(record):
 def video_preview_path(case_id):
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", case_id):
         raise ValueError(f"invalid case ID: {case_id}")
-    return f"data/previews/{case_id}-clip.webp"
+    return f"data/previews/{case_id}-poster.jpg"
 
 
 def case_item(case):
     title = escape(case["title"])
-    lead = f'- <a id="case-{case["id"]}"></a><strong>{title}</strong> · {source_credit(case)}<br>'
-    links = [case["source_date"]]
+    lead = (f'- <a id="case-{case["id"]}"></a><strong>{title}</strong>'
+            f' · {case["source_date"]} · {source_credit(case)}<br>')
+    significance = case.get("significance", case["summary"])
     result = case.get("result", {})
     video = result.get("video")
-    if video:
-        label = "Full video"
-        if "video_seconds" in result:
-            minutes, seconds = divmod(result["video_seconds"], 60)
-            label += f" ({minutes}:{seconds:02d})"
-        links.append(html_link(label, video))
-    if result and result["url"] not in {video, case["url"]}:
-        links.append(html_link(result["label"], result["url"]))
-    lines = [lead, "  " + " · ".join(links), ""]
+    lines = [lead + escape(significance), ""]
     if video:
         preview = video_preview_path(case["id"])
         if (ROOT / preview).is_file():
             target = escape(video, quote=True)
-            alt = escape(f'Play the original video by {case["author"]}', quote=True)
+            alt = f'Play the original video by {case["author"]}'
+            if "video_seconds" in result:
+                minutes, seconds = divmod(result["video_seconds"], 60)
+                alt += f" ({minutes}:{seconds:02d})"
+            alt = escape(alt, quote=True)
             lines += [f'  <a href="{target}"><img src="{preview}" alt="{alt}"></a>', ""]
+        else:
+            lines += ["  " + html_link("Watch the original video", video), ""]
     elif "image" in result:
         image = escape(result["image"], quote=True)
         alt = escape(result.get("alt", result["label"]), quote=True)
@@ -215,8 +216,9 @@ def case_item(case):
         lines += [f'  <a href="{target}"><img src="{image}" alt="{alt}" width="{width}"></a>', ""]
     elif result.get("quote"):
         lines += [f'  <blockquote>{escape(result["quote"])}</blockquote>', ""]
-    else:
-        lines += [f'  <p>{escape(case["summary"])}</p>', ""]
+    preview_target = video or (result.get("image_link", result.get("url")) if "image" in result else None)
+    if result and result["url"] not in {preview_target, case["url"]}:
+        lines += ["  " + html_link(result["label"], result["url"]), ""]
     details = []
     disclosure = "Case notes"
     if case.get("followup"):
@@ -242,7 +244,7 @@ def case_item(case):
         else:
             details.append(note)
     if details:
-        if video or "image" in result or result.get("quote"):
+        if case["summary"] != significance:
             at = 1 if "original" in case or "excerpt" in case else 0
             details.insert(at, f'<p>{escape(case["summary"])}</p>')
         lines += ["  <details>", f"  <summary>{escape(disclosure)}</summary>", ""]
@@ -256,8 +258,7 @@ def case_item(case):
 def render(cases):
     submit = ISSUES + "?template=case.yml"
     lines = ["# Awesome Insane Prompts", "",
-             "**How far can a delusional prompt take you, with state-of-the-art AI?**", "",
-             f"[{len(cases)} cases](#cases) · [Submit a case]({submit})", "",
+             f"**How far can a delusional prompt take you, with state-of-the-art AI?** · [Submit a case]({submit})", "",
              '<a id="cases"></a>', ""]
     if not cases:
         lines += ["No current cases. New experiments are reviewed daily.", ""]

@@ -1,4 +1,4 @@
-"""Make a three-second README preview from a case's original video."""
+"""Make a click-to-play poster from a frame of the case's original video."""
 import argparse
 import json
 import math
@@ -12,7 +12,7 @@ from render import ROOT, checked_url, video_preview_path
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("case_id")
-    parser.add_argument("start", type=float, help="start of the demonstration in seconds")
+    parser.add_argument("start", type=float, help="timestamp of the representative frame in seconds")
     parser.add_argument("--source-file", type=Path, help="use a local copy of the original video")
     args = parser.parse_args()
     cases = json.loads((ROOT / "data/cases.json").read_text(encoding="utf-8"))
@@ -35,22 +35,17 @@ def main():
             source = work / "source"
             subprocess.run(["curl", "-fsSL", "--proto", "=https", "--proto-redir", "=https",
                             "--max-time", "120", "-o", str(source), url], check=True)
+        poster = work / "poster.jpg"
         subprocess.run([
             "ffmpeg", "-nostdin", "-loglevel", "error", "-protocol_whitelist", "file",
-            "-ss", str(args.start), "-i", str(source.resolve()), "-t", "3", "-an",
-            "-vf", "fps=10,scale=448:288:force_original_aspect_ratio=decrease:force_divisible_by=2",
-            str(work / "%03d.png"),
+            "-ss", str(args.start), "-i", str(source.resolve()), "-i", str(ROOT / "scripts/play.png"),
+            "-filter_complex", "[0:v]scale=448:288:force_original_aspect_ratio=decrease:"
+            "force_divisible_by=2[frame];[frame][1:v]overlay=x=8:y=H-h-8",
+            "-frames:v", "1", "-q:v", "2", str(poster),
         ], check=True)
-        frames = sorted(work.glob("*.png"))
-        if len(frames) < 2:
-            parser.error("choose a start time with at least two frames left in the video")
-        preview = work / "clip.webp"
-        subprocess.run(["img2webp", "-loop", "0", "-lossy", "-q", "65",
-                        "-d", "100", *(str(frame) for frame in frames), "-o", str(preview)], check=True)
-        with preview.open("rb") as file:
-            if b"ANIM" not in file.read(64):
-                parser.error("no motion in this excerpt; choose another start time")
-        preview.replace(destination)
+        if not poster.is_file() or not poster.stat().st_size:
+            parser.error("choose a timestamp within the video")
+        poster.replace(destination)
     print(destination.relative_to(ROOT))
 
 
