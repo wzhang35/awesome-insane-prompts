@@ -52,6 +52,12 @@ def checked_url(value):
     return link
 
 
+def checked_attachment(url):
+    if not re.fullmatch(r"https://github\.com/user-attachments/assets/[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}", url):
+        raise ValueError("expected a permanent GitHub attachment URL")
+    return url
+
+
 def checked_prompt(value):
     if not isinstance(value, str) or not value.strip() or "\r" in value or "\x00" in value:
         raise ValueError("expected nonempty prompt text with LF line endings")
@@ -115,6 +121,10 @@ def validate(cases, now):
             checked_text(result["label"])
             if "video" in result:
                 checked_url(result["video"])
+            if "github_video" in result:
+                if not result.get("video"):
+                    raise ValueError(f"missing original video source: {key}")
+                checked_attachment(result["github_video"])
             if "video_seconds" in result:
                 seconds = result["video_seconds"]
                 if not result.get("video") or type(seconds) is not int or seconds <= 0:
@@ -182,12 +192,6 @@ def source_credit(record):
     return html_link(author, url)
 
 
-def video_preview_path(case_id):
-    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", case_id):
-        raise ValueError(f"invalid case ID: {case_id}")
-    return f"data/previews/{case_id}-poster.jpg"
-
-
 def case_item(case):
     title = escape(case["title"])
     lead = (f'- <a id="case-{case["id"]}"></a><strong>{title}</strong>'
@@ -196,18 +200,11 @@ def case_item(case):
     result = case.get("result", {})
     video = result.get("video")
     lines = [lead + escape(significance), ""]
-    if video:
-        preview = video_preview_path(case["id"])
-        if (ROOT / preview).is_file():
-            target = escape(video, quote=True)
-            alt = f'Play the original video by {case["author"]}'
-            if "video_seconds" in result:
-                minutes, seconds = divmod(result["video_seconds"], 60)
-                alt += f" ({minutes}:{seconds:02d})"
-            alt = escape(alt, quote=True)
-            lines += [f'  <a href="{target}"><img src="{preview}" alt="{alt}"></a>', ""]
-        else:
-            lines += ["  " + html_link("Watch the original video", video), ""]
+    if result.get("github_video"):
+        # GitHub turns an attachment URL in its own paragraph into a video player.
+        lines += ["  " + result["github_video"], ""]
+    elif video:
+        lines += ["  " + html_link("Watch the original video", video), ""]
     elif "image" in result:
         image = escape(result["image"], quote=True)
         alt = escape(result.get("alt", result["label"]), quote=True)
@@ -329,12 +326,10 @@ def main():
         if removed:
             # Remove only the expired cases' own previews. Shared images stay with their remaining cases.
             referenced = {c.get("result", {}).get("image") for c in cases}
-            referenced.update(video_preview_path(c["id"]) for c in cases)
             for case in removed:
                 image = case.get("result", {}).get("image", "")
-                for asset in (image, video_preview_path(case["id"])):
-                    if asset not in referenced and re.fullmatch(r"data/previews/[a-z0-9-]+[.](?:jpg|png|webp)", asset):
-                        (ROOT / asset).unlink(missing_ok=True)
+                if image not in referenced and re.fullmatch(r"data/previews/[a-z0-9-]+[.](?:jpg|png|webp)", image):
+                    (ROOT / image).unlink(missing_ok=True)
                 print("Expired:", case["id"])
             path.write_text(json.dumps(cases, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(cases)} cases")

@@ -11,7 +11,7 @@
     "source_date": "2026-12-01",
     "original": "帮我看看，我们这个客户端，还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法",
     "title": "A developer asked whether speed, memory use and package size could all improve 100×.",
-    "significance": "In a reader’s trial, the model identified the wait for an upstream API as the speed bottleneck.",
+    "significance": "The 100× target exposed an upstream bottleneck.",
     "summary": "The request covered speed, memory and package size. In @twikejin’s screenshot, 0.3–1.4 seconds is the starting latency and 3–14 milliseconds is the target. The model points to the wait for an upstream API.",
     "result": {
       "url": "https://x.com/twikejin/status/2127604016431726703/photo/1",
@@ -34,7 +34,7 @@
     "source_date": "2026-11-21",
     "url": "https://x.com/abdussamad22940/status/2124081138432131161",
     "title": "A filmmaker directed Claude to make a 4K short in Blender.",
-    "significance": "The filmmaker chose the shots and lighting while Claude wrote the Python that drew each frame.",
+    "significance": "All 4,800 frames came from code.",
     "summary": "Claude wrote Python for Blender. The filmmaker directed the framing, color and lighting, and reports that all 4,800 frames were rendered from code.",
     "result": {
       "url": "https://x.com/abdussamad22940/status/2124081138432131161",
@@ -42,7 +42,8 @@
       "image": "https://pbs.twimg.com/amplify_video_thumb/2124080520585998337/img/XMZfs4bKCDDrQvcv?format=jpg&name=small",
       "alt": "A fishing boat under peach trees reflected in the river",
       "video": "https://video.twimg.com/amplify_video/2124080520585998337/vid/avc1/1280x720/fIaviGhCA-GDh40_.mp4?tag=14",
-      "video_seconds": 100
+      "video_seconds": 100,
+      "github_video": "https://github.com/user-attachments/assets/b3251b0a-bdd5-4279-a713-f6ac2800a88a"
     },
     "followup": {
       "url": "https://x.com/abdussamad22940/status/2124081895663399413",
@@ -60,7 +61,7 @@
     "source_date": "2026-11-26",
     "url": "https://x.com/karpathy/status/2125779541952246039",
     "title": "Claude turned 31 US datasets into a Civilization-style map.",
-    "significance": "Gold represents GDP, and the map’s almanac explains what each game statistic measures.",
+    "significance": "Gold on the map represents real GDP.",
     "summary": "Gold stands for GDP. Pick a city, switch map layers and open the almanac to see what each game statistic measures.",
     "result": {
       "url": "https://karpathy.ai/usaciv/",
@@ -69,7 +70,8 @@
       "image_link": "https://karpathy.ai/usaciv/",
       "video": "https://video.twimg.com/amplify_video/2125775560517570561/vid/avc1/1280x720/yACmfVI05_1cfkBl.mp4?tag=29",
       "video_seconds": 30,
-      "alt": "US cities on hexagonal terrain with game icons for economic resources"
+      "alt": "US cities on hexagonal terrain with game icons for economic resources",
+      "github_video": "https://github.com/user-attachments/assets/b4501703-af6f-43c7-b902-aafefa78fb73"
     },
     "reuse": [
       {
@@ -88,7 +90,7 @@
     "group": "challenge",
     "task": "build",
     "title": "Four models animated the same engine in cross-section.",
-    "significance": "Three showed the machinery around the piston, while Grok left the piston moving on its own.",
+    "significance": "Same prompt, four engines. One was just a piston.",
     "summary": "Watch the four panels together. Three engines show fuel, gears or moving valves. In the lower right, Grok draws a lone piston bobbing on a rod.",
     "result": {
       "url": "https://x.com/kinderlayer/status/2124465319087308918",
@@ -96,7 +98,8 @@
       "image": "https://pbs.twimg.com/amplify_video_thumb/2124465251814977536/img/tO4cssVkNf8KfMs4?format=jpg&name=small",
       "alt": "Four labeled engine cutaways with a single piston on a rod in the lower-right panel",
       "video": "https://video.twimg.com/amplify_video/2124465251814977536/vid/avc1/720x1280/2w9MshOKoc_G4nNf.mp4",
-      "video_seconds": 12
+      "video_seconds": 12,
+      "github_video": "https://github.com/user-attachments/assets/9834e08e-97e7-4b07-8976-8adc854be8ca"
     },
     "evidence": "artifact",
     "author": "@kinderlayer",
@@ -110,7 +113,7 @@
     "group": "make",
     "task": "create",
     "title": "Gemini turned a still illustration into an interactive ramen stall.",
-    "significance": "You can brush the curtain or splash a puddle, then slide back to the original drawing.",
+    "significance": "Brush the curtain or splash a puddle in the drawing.",
     "summary": "Rain falls outside while the counter stays dry. Brush the curtain or splash a puddle, then drag the comparison slider to see the original illustration.",
     "result": {
       "url": "https://ashutoshai.com/showcase/d/shinya-ramen",
@@ -118,7 +121,8 @@
       "image": "https://pbs.twimg.com/amplify_video_thumb/2123466356586868736/img/rmwG9F82AnaAJOmM?format=jpg&name=small",
       "alt": "A woman at a warmly lit ramen counter beside a rainy neon alley",
       "video": "https://video.twimg.com/amplify_video/2123466356586868736/vid/avc1/1280x720/i_HrSFrZ_3_36J5H.mp4",
-      "video_seconds": 49
+      "video_seconds": 49,
+      "github_video": "https://github.com/user-attachments/assets/2606b325-29a9-4c4c-b29d-da1ba80e90ed"
     },
     "evidence": "artifact",
     "author": "@ai_for_success",
@@ -131,8 +135,8 @@
     "id": "three-cities",
     "group": "challenge",
     "task": "build",
-    "title": "Three AIs ran the same city-building map for 11 hours.",
-    "significance": "Gemini won on population with 156,500 residents, while Claude won on happiness at 85%.",
+    "title": "Three AIs played mayor on the same Cities: Skylines map.",
+    "significance": "After 11 hours, the biggest city wasn’t the happiest.",
     "summary": "In Cities: Skylines, Gemini Neon built the biggest city with 156,500 residents. Claude’s city had 80,800 people and the highest in-game happiness at 85%.",
     "result": {
       "url": "https://x.com/radshaan/status/2126737836208693490",
@@ -140,7 +144,8 @@
       "image": "data/previews/three-cities.jpg",
       "alt": "11-hour city scoreboard comparing population, happiness, traffic and transit across three models",
       "video": "https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4",
-      "video_seconds": 37
+      "video_seconds": 37,
+      "github_video": "https://github.com/user-attachments/assets/53252265-9e52-47db-8d00-da4918f27173"
     },
     "evidence": "artifact",
     "author": "@radshaan",
@@ -160,7 +165,7 @@
     "source_date": "2026-11-30",
     "added_on": "2026-12-02",
     "title": "An author built a push-up diagram you can scrub through.",
-    "significance": "The first drawing put a kneecap at the elbow, and a reference image helped correct the joint.",
+    "significance": "A reference image fixed a kneecap drawn as an elbow.",
     "summary": "The first drawing put a kneecap at the elbow. With a reference image and a second pose edited from the first, the author made a cutaway you can drag through a push-up.",
     "excerpt": "The forearm stays still. The elbow smoothly straightens, the triceps contracts and bulges, then the elbow bends back.",
     "result": {
@@ -170,7 +175,8 @@
       "alt": "Two attempts at an elbow cutaway, without and with a reference image",
       "image_link": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
       "video": "https://nyxera-anatomy.vercel.app/triceps.mp4",
-      "video_seconds": 10
+      "video_seconds": 10,
+      "github_video": "https://github.com/user-attachments/assets/52fadda7-bec5-4940-88fc-2b339e8a01a2"
     },
     "followup": {
       "url": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
@@ -199,13 +205,14 @@
     "collection": "initial-2026-12-03",
     "url": "https://x.com/dhvanil/status/2118756173721575767",
     "title": "Claude painted an autumn tree with a robot arm.",
-    "significance": "When it needed a new shade, it mixed paint on a second palette and checked the color with a camera.",
+    "significance": "303 brushstrokes over 4½ hours.",
     "summary": "A camera let Claude check each new shade against the paint it had already mixed. The author counted 303 marks over about four and a half hours.",
     "result": {
       "url": "https://x.com/dhvanil/status/2118756173721575767",
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/amplify_video/2118756049909882880/vid/avc1/810x720/bOkfDazLbJp04OkG.mp4?tag=29",
-      "video_seconds": 24
+      "video_seconds": 24,
+      "github_video": "https://github.com/user-attachments/assets/f5ca6b1d-5493-4451-843c-82d93a7e64fd"
     }
   },
   {
@@ -220,13 +227,14 @@
     "collection": "initial-2026-12-03",
     "url": "https://x.com/imjustnewatai/status/2119919644836347926",
     "title": "Claude wrote a Beethoven-style sonata movement in LilyPond.",
-    "significance": "You can follow the notes Claude wrote on the score and hear each one as it plays.",
+    "significance": "Every note you hear comes from the generated score.",
     "summary": "The author says every note in the video comes from the LilyPond file Claude wrote. The recording plays alongside the score and keyboard.",
     "result": {
       "url": "https://x.com/imjustnewatai/status/2119919644836347926",
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/amplify_video/2119919333140840449/vid/avc1/1280x720/GIknIxNelGC3j8_M.mp4?tag=29",
-      "video_seconds": 171
+      "video_seconds": 171,
+      "github_video": "https://github.com/user-attachments/assets/d4e43ed4-d694-4aa2-a466-cbf4895d05e9"
     }
   },
   {
@@ -240,13 +248,14 @@
     "added_on": "2026-12-03",
     "url": "https://x.com/leaf_sanren/status/2127723096878748133",
     "title": "Gemini recut a talking-head video to match a reference clip.",
-    "significance": "It reviewed its own cut, spotted a graphic covering the speaker’s eyes and moved it.",
+    "significance": "Caught and fixed its own editing mistake.",
     "summary": "The author supplied the raw footage and a magazine-style reference. Gemini sampled frames from its first edit, spotted the misplaced red stamp and rendered the 18-second cut again.",
     "result": {
       "url": "https://x.com/leaf_sanren/status/2127723096878748133",
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/amplify_video/2127721723898605568/vid/avc1/720x1280/lb-AIvt38dxc3p7s.mp4?tag=29",
-      "video_seconds": 18
+      "video_seconds": 18,
+      "github_video": "https://github.com/user-attachments/assets/b16a6720-bbd6-41f5-8c4b-dbbe9f8f61e8"
     }
   },
   {
@@ -261,13 +270,14 @@
     "collection": "initial-2026-12-03",
     "url": "https://x.com/linxiaobei888/status/2120050837347258451",
     "title": "A parent made an English cartoon to practice food words with his child.",
-    "significance": "The characters pause after each question so the child gets a turn to speak.",
+    "significance": "The cartoon pauses for the child to answer.",
     "summary": "The demo teaches food words. The quoted request is the author’s example for a different episode about jumping, with crayon drawings and a toy march.",
     "result": {
       "url": "https://github.com/lwmxiaobei/xiaobei-skills/tree/main/kids-english-video",
       "label": "Get the lesson maker",
       "video": "https://video.twimg.com/amplify_video/2120047220783558656/vid/avc1/1280x720/AbHlI8G-ECYAq6Cl.mp4?tag=29",
-      "video_seconds": 139
+      "video_seconds": 139,
+      "github_video": "https://github.com/user-attachments/assets/bcbb517a-43de-47d9-a495-4ca2aa62881c"
     },
     "excerpt": "做一集 Can you jump? 蜡笔风，玩具进行曲",
     "followup": {
@@ -287,13 +297,14 @@
     "collection": "initial-2026-12-03",
     "url": "https://x.com/lxfater/status/2122615741568733237",
     "title": "An uncle turned four Chinese poems into a pop-up book with Qwen.",
-    "significance": "He had Qwen record its page turns and compare them with examples to improve how each landscape folded.",
+    "significance": "Qwen filmed its own page turns to improve the folds.",
     "summary": "The hardest part was folding each landscape back into its page. The author asked Qwen to record its page turns and compare them with examples, then chose the visuals and sounds.",
     "result": {
       "url": "https://x.com/lxfater/status/2122615741568733237",
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/amplify_video/2122599576855355393/vid/avc1/1248x720/1mDKFnGzVArlC5gt.mp4?tag=29",
-      "video_seconds": 147
+      "video_seconds": 147,
+      "github_video": "https://github.com/user-attachments/assets/4c1f8e71-3586-47e4-acb7-5baf9c5a72c2"
     },
     "excerpt": "去网上参考一些项目，读代码、学原理，再录视频对照着改，做到至少有别人八分顺畅为止。"
   },
@@ -309,7 +320,7 @@
     "collection": "initial-2026-12-03",
     "url": "https://x.com/fofrAI/status/2122745728359403942",
     "title": "Gemini matched a 1466 Milanese letter to a surviving cipher key.",
-    "significance": "Readers can check each proposed word against the symbols in the manuscript and the key.",
+    "significance": "All 18 lines can be checked symbol by symbol.",
     "summary": "The author reports a reading of 18 encrypted lines. The viewer puts the manuscript, key and proposed Italian words side by side.",
     "result": {
       "url": "https://www.fofr.ai/bianco-1466-cipher/inspect",
@@ -332,14 +343,15 @@
     "source_date": "2026-11-26",
     "added_on": "2026-12-03",
     "url": "https://x.com/chrissotraidis/status/2125907797653209488",
-    "title": "An archaeology agent found 67 of 105 known features in a blind lidar test.",
-    "significance": "Small, low mounds were easy to miss even after the agent stripped away the tree cover.",
+    "title": "An archaeology agent searched lidar scans for traces of ancient earthworks.",
+    "significance": "Found 67 of 105 known features in a blind test.",
     "summary": "The developer tested Dighouse blind on 13 known sites. It strips away the tree cover and checks the ground in cross-section. The reported score counts previously documented features.",
     "result": {
       "url": "https://x.com/chrissotraidis/status/2125907797653209488",
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/amplify_video/2125907186266365952/vid/avc1/1280x720/HP9rbCGSWCgDwP6s.mp4?tag=29",
-      "video_seconds": 65
+      "video_seconds": 65,
+      "github_video": "https://github.com/user-attachments/assets/f8b5f4c7-20c2-447f-b83e-1262d0b7b838"
     }
   },
   {
@@ -353,8 +365,8 @@
     "added_on": "2026-12-03",
     "collection": "initial-2026-12-03",
     "url": "https://x.com/karpathy/status/2119114537442189652",
-    "title": "Claude turned a ranked list of YouTube channels into a 47,000-video library.",
-    "significance": "TV mode lets you lean back and watch a lineup picked from Tristan Hume’s favorite channels.",
+    "title": "Claude turned a YouTube channel ranking into a personal TV station.",
+    "significance": "One prompt, three minutes, 47,000 videos to browse.",
     "summary": "The source was Tristan Hume’s personal channel ranking. Karpathy reports building the viewer in three minutes and later described his request from memory.",
     "result": {
       "url": "https://karpathy.ai/tristan-tube/",
@@ -378,7 +390,7 @@
     "added_on": "2026-12-03",
     "url": "https://x.com/tlrobinson/status/2123594585503068273",
     "title": "Claude used a camera and feeder to bring sheep in for the night.",
-    "significance": "When a sheep wandered back out during closing, Claude could see it and try again.",
+    "significance": "Retried when a sheep slipped back outside.",
     "summary": "The owner gave Claude control of the feeder and enclosure door. His screenshot pairs the camera views with Claude’s account of the evening check.",
     "result": {
       "url": "https://x.com/tlrobinson/status/2123594585503068273/photo/1",
@@ -402,14 +414,15 @@
     "source_date": "2026-11-27",
     "added_on": "2026-12-03",
     "url": "https://x.com/kevin_t_ngo/status/2125982976483975534",
-    "title": "Fable built a playable space dungeon in one 164 kB HTML file.",
-    "significance": "The code generates every texture, model and sound, so the whole game travels in one file.",
+    "title": "Fable built a playable space dungeon in a single HTML file.",
+    "significance": "Textures, models and sound fit in 164 kB.",
     "summary": "The author asked Fable for a space dungeon crawler and published the game as a single file. The same HTML opens directly in a browser.",
     "result": {
       "url": "https://kevintngo.github.io/voidlight/",
       "label": "Play the game",
       "video": "https://video.twimg.com/amplify_video/2125982823983267840/vid/avc1/720x720/z98oYc008gTINmDb.mp4?tag=29",
-      "video_seconds": 46
+      "video_seconds": 46,
+      "github_video": "https://github.com/user-attachments/assets/aba8a761-97ed-4610-bdc6-7b9cb82c679b"
     }
   },
   {
@@ -422,14 +435,15 @@
     "source_date": "2026-11-21",
     "added_on": "2026-12-03",
     "url": "https://x.com/KinGao476942/status/2123967104601014521",
-    "title": "A builder turned Shenzhen’s street map into a game with 83,182 buildings.",
-    "significance": "You can fly over the city, land and drive the same streets mapped in OpenStreetMap.",
+    "title": "A builder turned Shenzhen’s street map into a driving game.",
+    "significance": "83,182 mapped buildings in one drivable city.",
     "summary": "The author credits OpenStreetMap for the city data and Claude and Tripo for building the game. The demo drops from an aerial view to a drive on the expressway.",
     "result": {
       "url": "https://gtashenzhen.com/",
       "label": "Explore Shenzhen",
       "video": "https://video.twimg.com/amplify_video/2123966636378206208/vid/avc1/1280x720/6dBnu2c5AjWKztwT.mp4?tag=29",
-      "video_seconds": 43
+      "video_seconds": 43,
+      "github_video": "https://github.com/user-attachments/assets/a40c37b8-74ba-4813-bbe5-87f64eae53ee"
     }
   },
   {
@@ -444,13 +458,14 @@
     "collection": "initial-2026-12-03",
     "url": "https://x.com/CKalitin/status/2119937927866380794",
     "title": "An engineer had Claude build a live oscilloscope for a rotary encoder.",
-    "significance": "Five minutes later, he could turn the knob on his bench and watch its signal on screen.",
+    "significance": "Five minutes from a turning knob to a live trace.",
     "summary": "The author’s bench recording shows the encoder beside the custom debugging interface.",
     "result": {
       "url": "https://x.com/CKalitin/status/2119937927866380794",
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/amplify_video/2119937858345775104/vid/avc1/720x1280/zDVpVBI4alO_kEJT.mp4?tag=29",
-      "video_seconds": 44
+      "video_seconds": 44,
+      "github_video": "https://github.com/user-attachments/assets/7ff3e1bc-f35b-4ce6-be2b-85dd76c42f1f"
     }
   },
   {
@@ -465,13 +480,14 @@
     "collection": "initial-2026-12-03",
     "url": "https://x.com/DrJoyee/status/2121802576572420351",
     "title": "Claude wrote code for a robot arm to assemble a metal fixture.",
-    "significance": "The recording shows where the arm struggled to seat the connector before it could close the lid.",
+    "significance": "Three assembly steps with no human at the controls.",
     "summary": "The video follows the same assembly through all three steps and shows the failed attempts to seat the connector. The team reports that the arm ran without teleoperation.",
     "result": {
       "url": "https://x.com/DrJoyee/status/2121802576572420351",
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/amplify_video/2121802465737850881/vid/avc1/1280x720/5Iq_-kw-KN3zoojP.mp4?tag=29",
-      "video_seconds": 90
+      "video_seconds": 90,
+      "github_video": "https://github.com/user-attachments/assets/4e1ab2cd-b6e2-4c56-8671-5e7eb6695254"
     }
   },
   {
@@ -486,13 +502,14 @@
     "collection": "initial-2026-12-03",
     "url": "https://x.com/SidraMiconi/status/2123098987817497062",
     "title": "Four corrections turned a black-hole rendering into a testable size comparison.",
-    "significance": "The viewer can check the ring size against telescope measurements while the disk colors remain a simulation.",
+    "significance": "The ring size can be checked against telescope measurements.",
     "summary": "The author separates the measured ring around Sagittarius A* from the simulated disk colors. The video labels the measurements and lets the viewer compare the predicted and observed sizes.",
     "result": {
       "url": "https://x.com/SidraMiconi/status/2123098987817497062",
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/ext_tw_video/2123098918477312000/pu/vid/avc1/1280x720/90IUc0w-PE31PtXf.mp4?tag=12",
-      "video_seconds": 26
+      "video_seconds": 26,
+      "github_video": "https://github.com/user-attachments/assets/baf61de7-8144-4bec-8ab3-6dd87f8b8acb"
     }
   },
   {
@@ -503,7 +520,7 @@
     "url": "https://x.com/brainstormity/status/2128157518731862126",
     "original": "You know the dimensions of the dash button, design a snap fit reusable case I can 3d print",
     "title": "A maker asked Claude for a snap-fit shell for an old Amazon Dash Button.",
-    "significance": "Eight grams of filament replaced the welded shell with one the owner could open again.",
+    "significance": "A reusable shell printed in 21 minutes for ten cents.",
     "summary": "The original shell was welded shut. The maker photographed the printed halves, the circuit board and the assembled button, and put the filament cost at ten cents.",
     "result": {
       "url": "https://x.com/brainstormity/status/2128157518731862126/photo/3",
@@ -524,8 +541,8 @@
     "task": "build",
     "author": "@Benjaminsen",
     "url": "https://x.com/Benjaminsen/status/2127404688232550591",
-    "title": "A developer gave Claude 443 pieces of feedback on a racing demo.",
-    "significance": "The finished game packs 15 levels, six cars and 17 music tracks into about half a megabyte.",
+    "title": "A developer turned a Claude racing demo into a 15-level game.",
+    "significance": "443 pieces of feedback for a half-megabyte game.",
     "summary": "Benjaminsen reports about 5.4 billion input tokens and 39 million output tokens over the project. The published game lists its compressed size as 503,844 bytes.",
     "followup": {
       "url": "https://x.com/Benjaminsen/status/2127404691327696925",
@@ -535,7 +552,8 @@
       "url": "https://compo.tv/w/fast-fable?theater",
       "label": "Play Fast & Fable",
       "video": "https://video.twimg.com/amplify_video/2127400856030978048/vid/avc1/1468x720/rtltv27D6S3hS3QS.mp4?tag=29",
-      "video_seconds": 60
+      "video_seconds": 60,
+      "github_video": "https://github.com/user-attachments/assets/a11c2a5b-bcb7-4701-9ff5-42019f5268f2"
     },
     "evidence": "artifact",
     "source_language": "en",
