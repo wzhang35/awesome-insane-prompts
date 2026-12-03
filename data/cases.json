@@ -1,5 +1,30 @@
 [
   {
+    "id": "classroom-feedback",
+    "group": "make",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "@gdrpaul",
+    "source_language": "en",
+    "source_date": "2026-12-02",
+    "added_on": "2026-12-04",
+    "url": "https://x.com/gdrpaul/status/2127824193475797355",
+    "title": "Claude Code synced a classroom quiz with a student’s EEG.",
+    "significance": "The class used the instant feedback appeared as time zero to compare brain activity across 27 correct guesses and 12 mistakes.",
+    "summary": "The professor says Claude Code built both tasks and marked events on the EEG clock. The driving game produced just one crash in 20 rounds. In a separate photo quiz, the student guessed whether each image was real or AI-generated. The graph groups trials by the feedback the student saw at time zero. This was one session with one student. Confidence and response time also differed between groups.",
+    "result": {
+      "url": "https://hsmu-quiz.vercel.app/chicken",
+      "label": "Play the first task, a game of chicken (Korean)",
+      "image": "https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&name=medium",
+      "image_link": "https://x.com/gdrpaul/status/2127824209812611525/photo/1",
+      "alt": "EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared."
+    },
+    "followup": {
+      "url": "https://x.com/gdrpaul/status/2127824225323086085",
+      "label": "How the two tasks differed"
+    }
+  },
+  {
     "id": "hundredfold",
     "group": "challenge",
     "evidence": "exchange",

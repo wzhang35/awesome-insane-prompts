@@ -35,6 +35,21 @@
 
 ## Learning & teaching
 
+- <a id="case-classroom-feedback"></a><strong>Claude Code synced a classroom quiz with a student’s EEG.</strong> · 2026-12-02 · <a href="https://x.com/gdrpaul/status/2127824193475797355">@gdrpaul</a><br>The class used the instant feedback appeared as time zero to compare brain activity across 27 correct guesses and 12 mistakes.
+
+  <a href="https://x.com/gdrpaul/status/2127824209812611525/photo/1"><img src="https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&amp;name=medium" alt="EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared." width="448"></a>
+
+  <a href="https://hsmu-quiz.vercel.app/chicken">Play the first task, a game of chicken (Korean)</a>
+
+  <details>
+  <summary>How the two tasks differed</summary>
+
+  <p>The professor says Claude Code built both tasks and marked events on the EEG clock. The driving game produced just one crash in 20 rounds. In a separate photo quiz, the student guessed whether each image was real or AI-generated. The graph groups trials by the feedback the student saw at time zero. This was one session with one student. Confidence and response time also differed between groups.</p>
+
+  <p><a href="https://x.com/gdrpaul/status/2127824225323086085">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-push-up-cutaway"></a><strong>Drag through a push-up to see how the elbow moves under the skin.</strong> · 2026-11-30 · <a href="https://x.com/Nyxera0x/status/2127409127081087229">@Nyxera0x</a><br>A reference image fixed an elbow drawn as a kneecap.
 
   https://github.com/user-attachments/assets/52fadda7-bec5-4940-88fc-2b339e8a01a2
