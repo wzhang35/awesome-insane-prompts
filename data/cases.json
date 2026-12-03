@@ -343,7 +343,9 @@
     "summary": "The source was Tristan Hume’s personal channel ranking. Karpathy reports building the viewer in three minutes and later described his request from memory.",
     "result": {
       "url": "https://karpathy.ai/tristan-tube/",
-      "label": "Open TristanTube"
+      "label": "Open TristanTube",
+      "image": "data/previews/tristan-tube.webp",
+      "alt": "TristanTube’s 47,339-video search, channel rankings and two playable videos"
     },
     "followup": {
       "url": "https://x.com/karpathy/status/2119130029699547594",
@@ -364,7 +366,10 @@
     "summary": "The owner gave Claude control of the feeder and enclosure door. His screenshot pairs the camera views with Claude’s account of the evening check.",
     "result": {
       "url": "https://x.com/tlrobinson/status/2123594585503068273/photo/1",
-      "label": "See the camera log"
+      "label": "See the camera log",
+      "image": "https://pbs.twimg.com/media/HXiFUWLa4AALoS-.jpg?name=medium",
+      "alt": "The owner’s camera log showing sheep at the enclosure and Claude’s checks on the gate",
+      "image_width": 240
     },
     "followup": {
       "url": "https://x.com/tlrobinson/status/2123680194305352188",
@@ -483,7 +488,8 @@
       "label": "See the assembled button",
       "image": "https://pbs.twimg.com/media/HYi7-1KXoAAPrRX?format=jpg&name=900x900",
       "image_link": "https://x.com/brainstormity/status/2128157518731862126/photo/2",
-      "alt": "The circuit board and disassembled black snap-fit case on a blue work mat"
+      "alt": "The circuit board and disassembled black snap-fit case on a blue work mat",
+      "image_width": 260
     },
     "evidence": "artifact",
     "source_language": "en",

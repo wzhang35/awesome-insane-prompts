@@ -128,6 +128,10 @@ def validate(cases, now):
                     checked_text(result["alt"])
                 if "image_link" in result:
                     checked_url(result["image_link"])
+                if "image_width" in result:
+                    width = result["image_width"]
+                    if type(width) is not int or width < 1:
+                        raise ValueError(f"expected a positive image width: {key}")
             if "quote" in result:
                 checked_text(result["quote"])
         if source in sources:
@@ -176,14 +180,20 @@ def source_credit(record):
     return html_link(author, url)
 
 
+def video_preview_path(case_id):
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", case_id):
+        raise ValueError(f"invalid case ID: {case_id}")
+    return f"data/previews/{case_id}-clip.webp"
+
+
 def case_item(case):
     title = escape(case["title"])
-    lead = f'- <a id="case-{case["id"]}"></a><strong>{title}</strong><br>'
-    links = [source_credit(case), case["source_date"]]
+    lead = f'- <a id="case-{case["id"]}"></a><strong>{title}</strong> · {source_credit(case)}<br>'
+    links = [case["source_date"]]
     result = case.get("result", {})
     video = result.get("video")
     if video:
-        label = "▶ Video"
+        label = "Full video"
         if "video_seconds" in result:
             minutes, seconds = divmod(result["video_seconds"], 60)
             label += f" ({minutes}:{seconds:02d})"
@@ -191,15 +201,21 @@ def case_item(case):
     if result and result["url"] not in {video, case["url"]}:
         links.append(html_link(result["label"], result["url"]))
     lines = [lead, "  " + " · ".join(links), ""]
-    # A comparison or interactive result can have its own useful image beside a video.
-    if "image" in result and (not video or result.get("image_link")):
+    if video:
+        preview = video_preview_path(case["id"])
+        if (ROOT / preview).is_file():
+            target = escape(video, quote=True)
+            alt = escape(f'Play the original video by {case["author"]}', quote=True)
+            lines += [f'  <a href="{target}"><img src="{preview}" alt="{alt}"></a>', ""]
+    elif "image" in result:
         image = escape(result["image"], quote=True)
         alt = escape(result.get("alt", result["label"]), quote=True)
         target = escape(result.get("image_link", result["url"]), quote=True)
-        lines += [f'  <a href="{target}"><img src="{image}" alt="{alt}" width="400"></a>', ""]
-    elif not video and result.get("quote"):
+        width = result.get("image_width", 448)
+        lines += [f'  <a href="{target}"><img src="{image}" alt="{alt}" width="{width}"></a>', ""]
+    elif result.get("quote"):
         lines += [f'  <blockquote>{escape(result["quote"])}</blockquote>', ""]
-    elif not video:
+    else:
         lines += [f'  <p>{escape(case["summary"])}</p>', ""]
     details = []
     disclosure = "Case notes"
@@ -242,13 +258,13 @@ def render(cases):
     lines = ["# Awesome Insane Prompts", "",
              "**How far can a delusional prompt take you, with state-of-the-art AI?**", "",
              f"[{len(cases)} cases](#cases) · [Submit a case]({submit})", "",
-             '<a id="cases"></a>', "", "## Insane prompts and their use-cases", ""]
+             '<a id="cases"></a>', ""]
     if not cases:
         lines += ["No current cases. New experiments are reviewed daily.", ""]
     for task, label in [*TASKS.items(), (None, "Other tasks")]:
         items = [case for case in cases if case.get("task") == task]
         if items:
-            lines += ["### " + label, ""]
+            lines += ["## " + label, ""]
             for case in sorted(items, key=lambda c: c["source_date"], reverse=True):
                 lines += case_item(case)
     lines += ["## Contribute", "",
@@ -312,10 +328,12 @@ def main():
         if removed:
             # Remove only the expired cases' own previews. Shared images stay with their remaining cases.
             referenced = {c.get("result", {}).get("image") for c in cases}
+            referenced.update(video_preview_path(c["id"]) for c in cases)
             for case in removed:
                 image = case.get("result", {}).get("image", "")
-                if image not in referenced and re.fullmatch(r"data/previews/[a-z0-9-]+[.](?:jpg|png|webp)", image):
-                    (ROOT / image).unlink(missing_ok=True)
+                for asset in (image, video_preview_path(case["id"])):
+                    if asset not in referenced and re.fullmatch(r"data/previews/[a-z0-9-]+[.](?:jpg|png|webp)", asset):
+                        (ROOT / asset).unlink(missing_ok=True)
                 print("Expired:", case["id"])
             path.write_text(json.dumps(cases, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(cases)} cases")
