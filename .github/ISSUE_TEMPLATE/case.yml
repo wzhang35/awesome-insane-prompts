@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        New case? Link the author's X post and point us to the result. Tried a case from this list? Link the entry and show what changed, including anything that failed.
+        New case? Tell us what made the idea worth trying and point to the moment it worked or broke. Tried a case from this list? Show what changed in your version.
   - type: input
     id: source
     attributes:
