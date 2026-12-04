@@ -10,7 +10,7 @@
 
   https://github.com/user-attachments/assets/b16a6720-bbd6-41f5-8c4b-dbbe9f8f61e8
 
-- <a id="case-peach-blossom-film"></a><strong>Make a 4K short film entirely in code</strong> · 2026-11-21 · <a href="https://x.com/abdussamad22940/status/2124081138432131161">@abdussamad22940</a><br>Claude built the Blender scenes in Python. The director chose the shots, lighting and color.
+- <a id="case-peach-blossom-film"></a><strong>Make a 4K short film entirely in code</strong> · 2026-11-21 · <a href="https://x.com/abdussamad22940/status/2124081138432131161">@abdussamad22940</a><br>Claude built the Blender scenes in Python from scratch. The director chose the shots, lighting and color.
 
   https://github.com/user-attachments/assets/b3251b0a-bdd5-4279-a713-f6ac2800a88a
 
@@ -23,7 +23,7 @@
 
   </details>
 
-- <a id="case-rainy-ramen"></a><strong>Turn one drawing of a ramen stall into a scene you can touch</strong> · 2026-11-20 · <a href="https://x.com/ai_for_success/status/2123467103110078747">@ai_for_success</a><br>Gemini split the illustration into layers. You can brush the curtains and splash puddles outside.
+- <a id="case-rainy-ramen"></a><strong>Turn one drawing of a ramen stall into a scene you can touch</strong> · 2026-11-20 · <a href="https://x.com/ai_for_success/status/2123467103110078747">@ai_for_success</a><br>Gemini split the drawing into depth layers and used masks to keep the rain outside.
 
   https://github.com/user-attachments/assets/2606b325-29a9-4c4c-b29d-da1ba80e90ed
 
@@ -115,41 +115,30 @@
 
 ## Software & evaluation
 
-- <a id="case-hundredfold"></a><strong>Ask for a 100× faster app at 1% of the memory and install size</strong> · 2026-12-01 · <a href="https://x.com/Khazix0918/status/2127599413153730643">@Khazix0918</a><br>In a reader’s follow-up, the model pointed to a bottleneck outside the app: the upstream API.
-
-  <a href="https://x.com/twikejin/status/2127604016431726703/photo/1"><img src="https://pbs.twimg.com/media/HYbEe6fa0AAr-jX?format=png&amp;name=small" alt="A reader’s screenshot comparing the current values, 100× targets and bottlenecks" width="448"></a>
-
-  <details>
-  <summary>Original prompt</summary>
-
-  <pre><code>帮我看看，我们这个客户端，还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法</code></pre>
-
-  <p>The original post shows the model reasoning about the three targets. In @twikejin’s follow-up, the model flags an upstream API call taking 0.3–1.4 seconds. The suggested 3–14 milliseconds is a target.</p>
-
-  <p><a href="https://x.com/poteto/status/2126754224843473374">The four original suggestions from @poteto</a></p>
-
-  </details>
-
-- <a id="case-racing-by-feedback"></a><strong>Turn a racing demo into a 15-level game through playtest feedback</strong> · 2026-11-30 · <a href="https://x.com/Benjaminsen/status/2127404688232550591">@Benjaminsen</a><br>The author sent 443 pieces of feedback. Claude generated the 3D models and music in code.
+- <a id="case-racing-by-feedback"></a><strong>Fit a 15-level racing game into a single 492 KiB file</strong> · 2026-11-30 · <a href="https://x.com/Benjaminsen/status/2127404688232550591">@Benjaminsen</a><br>The brief capped the game at 1 MB. Claude generated the 3D models and music in code.
 
   https://github.com/user-attachments/assets/a11c2a5b-bcb7-4701-9ff5-42019f5268f2
 
   <a href="https://compo.tv/w/fast-fable?theater">Play Fast &amp; Fable</a>
 
   <details>
-  <summary>Feedback, token counts and game size</summary>
+  <summary>Prompt excerpt</summary>
+
+  <blockquote>flesh it out to a full racing game with all the features still staying below the 1mb limit of compo.tv</blockquote>
 
   <p>Benjaminsen describes giving Claude 443 comments as the demo grew. The finished game has six cars and 15 levels, with procedurally generated models and music. The compressed download is 503,844 bytes.</p>
 
-  <p><a href="https://x.com/Benjaminsen/status/2127404691327696925">Read the follow-up</a></p>
+  <p><a href="https://x.com/Benjaminsen/status/2127404691327696925">Feedback, token counts and game size</a></p>
 
   </details>
 
-- <a id="case-three-cities"></a><strong>Give three AIs the same map and 11 hours to build a city</strong> · 2026-11-29 · <a href="https://x.com/radshaan/status/2126737836208693490">@radshaan</a><br>Gemini built the largest city. Claude’s smaller city scored highest on happiness.
+- <a id="case-three-cities"></a><strong>Show an AI where a bridge will land before it builds it</strong> · 2026-11-29 · <a href="https://x.com/radshaan/status/2126737836208693490">@radshaan</a><br>A coordinate grid on the city map let agents preview bridges before building them.
 
   https://github.com/user-attachments/assets/53252265-9e52-47db-8d00-da4918f27173
 
-- <a id="case-robot-fixture"></a><strong>Ask Claude to program a robot arm to assemble a part</strong> · 2026-11-15 · <a href="https://x.com/DrJoyee/status/2121802576572420351">@DrJoyee</a><br>The video shows the arm seating a plate, plugging in a connector and closing the lid. The team reports no live demonstrations or remote steering.
+  <a href="https://ishanr.ai/writing/cities-skylines-ai/">See the bridge preview and how the agents used it</a>
+
+- <a id="case-robot-fixture"></a><strong>Give Claude a factory assembly job and a robot arm</strong> · 2026-11-15 · <a href="https://x.com/DrJoyee/status/2121802576572420351">@DrJoyee</a><br>The team says Claude wrote the arm’s program without a task demonstration. The video shows it plugging in the connector and closing the lid.
 
   https://github.com/user-attachments/assets/4e1ab2cd-b6e2-4c56-8671-5e7eb6695254
 

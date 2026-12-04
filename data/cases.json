@@ -25,31 +25,6 @@
     }
   },
   {
-    "id": "hundredfold",
-    "group": "challenge",
-    "evidence": "exchange",
-    "author": "@Khazix0918",
-    "url": "https://x.com/Khazix0918/status/2127599413153730643",
-    "task": "build",
-    "source_language": "zh",
-    "added_on": "2026-12-02",
-    "source_date": "2026-12-01",
-    "original": "帮我看看，我们这个客户端，还有没有提速100倍，占用内存缩小100倍，安装包小100倍的办法",
-    "title": "Ask for a 100× faster app at 1% of the memory and install size",
-    "significance": "In a reader’s follow-up, the model pointed to a bottleneck outside the app: the upstream API.",
-    "summary": "The original post shows the model reasoning about the three targets. In @twikejin’s follow-up, the model flags an upstream API call taking 0.3–1.4 seconds. The suggested 3–14 milliseconds is a target.",
-    "result": {
-      "url": "https://x.com/twikejin/status/2127604016431726703/photo/1",
-      "label": "@twikejin’s comparison",
-      "image": "https://pbs.twimg.com/media/HYbEe6fa0AAr-jX?format=png&name=small",
-      "alt": "A reader’s screenshot comparing the current values, 100× targets and bottlenecks"
-    },
-    "followup": {
-      "url": "https://x.com/poteto/status/2126754224843473374",
-      "label": "The four original suggestions from @poteto"
-    }
-  },
-  {
     "id": "peach-blossom-film",
     "group": "challenge",
     "task": "create",
@@ -59,7 +34,7 @@
     "source_date": "2026-11-21",
     "url": "https://x.com/abdussamad22940/status/2124081138432131161",
     "title": "Make a 4K short film entirely in code",
-    "significance": "Claude built the Blender scenes in Python. The director chose the shots, lighting and color.",
+    "significance": "Claude built the Blender scenes in Python from scratch. The director chose the shots, lighting and color.",
     "summary": "Claude wrote Python to build the sets in Blender. The director chose the framing, color and lighting for this adaptation of The Peach Blossom Spring.",
     "result": {
       "url": "https://x.com/abdussamad22940/status/2124081138432131161",
@@ -115,7 +90,7 @@
     "group": "make",
     "task": "create",
     "title": "Turn one drawing of a ramen stall into a scene you can touch",
-    "significance": "Gemini split the illustration into layers. You can brush the curtains and splash puddles outside.",
+    "significance": "Gemini split the drawing into depth layers and used masks to keep the rain outside.",
     "summary": "Asked to animate one illustration in Three.js, Gemini ran a depth model locally to separate the layers. Brush the curtain or splash a puddle, then drag the slider back to the original illustration.",
     "result": {
       "url": "https://ashutoshai.com/showcase/d/shinya-ramen",
@@ -137,12 +112,12 @@
     "id": "three-cities",
     "group": "challenge",
     "task": "build",
-    "title": "Give three AIs the same map and 11 hours to build a city",
-    "significance": "Gemini built the largest city. Claude’s smaller city scored highest on happiness.",
-    "summary": "In Cities: Skylines, Gemini Neon built the biggest city with 156,500 residents. Claude’s city had 80,800 people and the highest in-game happiness at 85%.",
+    "title": "Show an AI where a bridge will land before it builds it",
+    "significance": "A coordinate grid on the city map let agents preview bridges before building them.",
+    "summary": "Three agents built different cities from the same coastline over 11 hours. The author found that the game masked some mistakes. For example, it removes vehicles that stay stuck in traffic.",
     "result": {
-      "url": "https://x.com/radshaan/status/2126737836208693490",
-      "label": "Watch the city tours",
+      "url": "https://ishanr.ai/writing/cities-skylines-ai/",
+      "label": "See the bridge preview and how the agents used it",
       "image": "data/previews/three-cities.jpg",
       "alt": "11-hour city scoreboard comparing population, happiness, traffic and transit across three models",
       "video": "https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4",
@@ -343,8 +318,8 @@
     "added_on": "2026-12-03",
     "collection": "initial-2026-12-03",
     "url": "https://x.com/DrJoyee/status/2121802576572420351",
-    "title": "Ask Claude to program a robot arm to assemble a part",
-    "significance": "The video shows the arm seating a plate, plugging in a connector and closing the lid. The team reports no live demonstrations or remote steering.",
+    "title": "Give Claude a factory assembly job and a robot arm",
+    "significance": "The team says Claude wrote the arm’s program without a task demonstration. The video shows it plugging in the connector and closing the lid.",
     "summary": "The arm seated a plate, plugged in a connector and closed the lid. The team reports that Claude wrote the program without demonstrations, task-specific training or remote steering.",
     "result": {
       "url": "https://x.com/DrJoyee/status/2121802576572420351",
@@ -382,8 +357,8 @@
     "task": "build",
     "author": "@Benjaminsen",
     "url": "https://x.com/Benjaminsen/status/2127404688232550591",
-    "title": "Turn a racing demo into a 15-level game through playtest feedback",
-    "significance": "The author sent 443 pieces of feedback. Claude generated the 3D models and music in code.",
+    "title": "Fit a 15-level racing game into a single 492 KiB file",
+    "significance": "The brief capped the game at 1 MB. Claude generated the 3D models and music in code.",
     "summary": "Benjaminsen describes giving Claude 443 comments as the demo grew. The finished game has six cars and 15 levels, with procedurally generated models and music. The compressed download is 503,844 bytes.",
     "followup": {
       "url": "https://x.com/Benjaminsen/status/2127404691327696925",
@@ -399,6 +374,7 @@
     "evidence": "artifact",
     "source_language": "en",
     "source_date": "2026-11-30",
-    "added_on": "2026-12-03"
+    "added_on": "2026-12-03",
+    "excerpt": "flesh it out to a full racing game with all the features still staying below the 1mb limit of compo.tv"
   }
 ]
