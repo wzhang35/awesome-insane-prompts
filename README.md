@@ -10,6 +10,14 @@
 
   https://github.com/user-attachments/assets/b16a6720-bbd6-41f5-8c4b-dbbe9f8f61e8
 
+- <a id="case-game-map-palette"></a><strong>Redraw your city in the colors of GTA VI</strong> · 2026-11-29 · <a href="https://x.com/juliusgehrig/status/2127043937592611280">@juliusgehrig</a><br>Gehrig asked Claude to sample a game map screenshot and apply its colors to OpenStreetMap data. His chart assigns 13 colors to features such as streets, rooftops and deep water.
+
+  <a href="https://x.com/juliusgehrig/status/2127043937592611280/photo/1"><img src="https://pbs.twimg.com/media/HYTHLqSW4AAFFEA?format=jpg&amp;name=900x900" alt="A map of central Berlin with turquoise water, green parks and blue rooftops" width="448"></a>
+
+  <a href="https://x.com/juliusgehrig/status/2127072265699262902/photo/1">See the 13 colors and their hex codes</a>
+
+  <p>A second mapmaker took the idea to Vancouver. · <a href="https://x.com/tokifyi/status/2127953577507529040">@tokifyi</a> · <a href="https://x.com/tokifyi/status/2127953239836626977">See Vancouver</a></p>
+
 - <a id="case-peach-blossom-film"></a><strong>Make a 4K short film entirely in code</strong> · 2026-11-21 · <a href="https://x.com/abdussamad22940/status/2124081138432131161">@abdussamad22940</a><br>Claude built the Blender scenes in Python from scratch. The director chose the shots, lighting and color.
 
   https://github.com/user-attachments/assets/b3251b0a-bdd5-4279-a713-f6ac2800a88a
@@ -114,6 +122,21 @@
   </details>
 
 ## Software & evaluation
+
+- <a id="case-brick-builder"></a><strong>Have Claude write a 3D brick editor, then build with it</strong> · 2026-12-05 · <a href="https://x.com/maxiujun/status/2128977075709390999">@maxiujun</a><br>Ma says he gave Claude Code its own editor to use. The desktop app tells the agent why a brick won’t fit and lets it inspect the model from different angles.
+
+  <a href="https://x.com/maxiujun/status/2128977075709390999/photo/1"><img src="https://pbs.twimg.com/media/HYulXCNboAAUj-v?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="448"></a>
+
+  <a href="https://app.brickbench.app/">Try the brick editor</a>
+
+  <details>
+  <summary>How the desktop agent checks its work</summary>
+
+  <p>The screenshot shows a flower market in BrickBench. You can try the editor in a browser. The author documents the agent controls in the desktop app.</p>
+
+  <p><a href="https://brickbench.app/agents/">Read the follow-up</a></p>
+
+  </details>
 
 - <a id="case-racing-by-feedback"></a><strong>Fit a 15-level racing game into a single 492 KiB file</strong> · 2026-11-30 · <a href="https://x.com/Benjaminsen/status/2127404688232550591">@Benjaminsen</a><br>The brief capped the game at 1 MB. Claude generated the 3D models and music in code.
 

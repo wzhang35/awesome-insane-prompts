@@ -1,5 +1,61 @@
 [
   {
+    "id": "brick-builder",
+    "group": "make",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@maxiujun",
+    "source_language": "en",
+    "source_date": "2026-12-05",
+    "added_on": "2026-12-05",
+    "url": "https://x.com/maxiujun/status/2128977075709390999",
+    "title": "Have Claude write a 3D brick editor, then build with it",
+    "significance": "Ma says he gave Claude Code its own editor to use. The desktop app tells the agent why a brick won’t fit and lets it inspect the model from different angles.",
+    "summary": "The screenshot shows a flower market in BrickBench. You can try the editor in a browser. The author documents the agent controls in the desktop app.",
+    "result": {
+      "url": "https://app.brickbench.app/",
+      "label": "Try the brick editor",
+      "image": "https://pbs.twimg.com/media/HYulXCNboAAUj-v?format=jpg&name=medium",
+      "image_link": "https://x.com/maxiujun/status/2128977075709390999/photo/1",
+      "alt": "BrickBench showing a flower market beside the parts used in the model"
+    },
+    "followup": {
+      "url": "https://brickbench.app/agents/",
+      "label": "How the desktop agent checks its work"
+    }
+  },
+  {
+    "id": "game-map-palette",
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@juliusgehrig",
+    "source_language": "en",
+    "source_date": "2026-11-29",
+    "added_on": "2026-12-05",
+    "url": "https://x.com/juliusgehrig/status/2127043937592611280",
+    "title": "Redraw your city in the colors of GTA VI",
+    "significance": "Gehrig asked Claude to sample a game map screenshot and apply its colors to OpenStreetMap data. His chart assigns 13 colors to features such as streets, rooftops and deep water.",
+    "summary": "Gehrig matched colors to map features so the same palette could travel across cities.",
+    "result": {
+      "url": "https://x.com/juliusgehrig/status/2127072265699262902/photo/1",
+      "label": "See the 13 colors and their hex codes",
+      "image": "https://pbs.twimg.com/media/HYTHLqSW4AAFFEA?format=jpg&name=900x900",
+      "image_link": "https://x.com/juliusgehrig/status/2127043937592611280/photo/1",
+      "alt": "A map of central Berlin with turquoise water, green parks and blue rooftops"
+    },
+    "reuse": [
+      {
+        "author": "@tokifyi",
+        "url": "https://x.com/tokifyi/status/2127953577507529040",
+        "summary": "A second mapmaker took the idea to Vancouver.",
+        "result_url": "https://x.com/tokifyi/status/2127953239836626977",
+        "result_label": "See Vancouver",
+        "highlight": true
+      }
+    ]
+  },
+  {
     "id": "classroom-feedback",
     "group": "make",
     "task": "learn",
