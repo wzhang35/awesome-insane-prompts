@@ -266,7 +266,7 @@ def render(cases):
             for case in sorted(items, key=lambda c: c["source_date"], reverse=True):
                 lines += case_item(case)
     lines += ["## Contribute", "",
-              f"Tried a brave new idea with AI? [Share the case]({submit}). Link the author’s X post from the past two weeks, tell us what was unusual about the approach, and show where it worked or broke. For a rerun, link the entry and show what changed. Cases stay listed for three months from the original post.", "",
+              f"Seen an experiment that made you think, “I could use AI for that”? [Share the case]({submit}). Link the author’s X post from the past two weeks and show what worked or broke. For a rerun, link the entry and show what changed. Cases stay listed for three months from the original post.", "",
               f"[Suggest a correction]({ISSUES}) · [Case data](data/cases.json)"]
     return "\n".join(lines) + "\n"
 
