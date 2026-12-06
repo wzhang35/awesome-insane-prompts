@@ -6,6 +6,21 @@
 
 ## Creative work
 
+- <a id="case-style-json"></a><strong>Carry an image style to a new subject with a written spec</strong> · 2026-12-06 · <a href="https://x.com/kajaykumarr_/status/2129497321083974062">@kajaykumarr_</a><br>In AKR’s 48-image Seedream 5.5 test, the JSON style spec passed 12/12 on the author’s rubric. The reference image passed 9/12, combining the two passed 11/12, and a one-line description passed 0/12.
+
+  <a href="https://x.com/kajaykumarr_/status/2129497321083974062/photo/1"><img src="https://pbs.twimg.com/media/HY1-dd0akAAI75A?format=jpg&amp;name=medium" alt="A halftone temple reference and a generated lighthouse beside the pass counts for four methods" width="448"></a>
+
+  <a href="https://x.com/kajaykumarr_/status/2129498219315143079">See the four prompts and one full comparison grid</a>
+
+  <details>
+  <summary>See the style extraction tip that prompted the test</summary>
+
+  <p>The spec gave the model a palette, layout rules and features to preserve or avoid. AKR reports shuffling the outputs and grading them without labels using rules set in advance. The test covered two styles on one model. It also changed the amount of detail in the instructions, leaving the effect of JSON syntax itself unmeasured.</p>
+
+  <p><a href="https://x.com/EXM7777/status/2127039133256478962">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-video-edit-by-example"></a><strong>Cut a talking-head video using one reference clip</strong> · 2026-12-01 · <a href="https://x.com/leaf_sanren/status/2127723096878748133">@leaf_sanren</a><br>Gemini matched the reference’s rhythm. In its own cut, it spotted a stamp covering the speaker’s eyes and moved it.
 
   https://github.com/user-attachments/assets/b16a6720-bbd6-41f5-8c4b-dbbe9f8f61e8
@@ -77,6 +92,21 @@
 
   </details>
 
+- <a id="case-paper-sentence-mining"></a><strong>Mine vocabulary from a paper book without losing the sentence</strong> · 2026-11-24 · <a href="https://x.com/loomnoo/status/2125115911166148776">@loomnoo</a><br>A Claude-built phone prototype turns a photographed Japanese page into a vocabulary card with the word, the sentence it came from and a crop of the page.
+
+  <a href="https://x.com/loomnoo/status/2125115911166148776/photo/2"><img src="https://pbs.twimg.com/media/HX3s01NXMAAV_-y?format=jpg&amp;name=medium" alt="A saved vocabulary card containing a photo crop, a Japanese sentence and a definition" width="288"></a>
+
+  <a href="https://x.com/loomnoo/status/2125115911166148776/photo/1">See the photographed page and lookup</a>
+
+  <details>
+  <summary>See what broke with furigana</summary>
+
+  <p>The screenshots show the selection on a vertical Japanese page, the saved card and a TSV export button. The author later found that furigana broke sentence formatting. The saved card was still marked as pending Anki import.</p>
+
+  <p><a href="https://x.com/loomnoo/status/2125123433671647583">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-black-hole-ring"></a><strong>Make a black-hole visualization you can check against telescope data</strong> · 2026-11-19 · <a href="https://x.com/SidraMiconi/status/2123098987817497062">@SidraMiconi</a><br>The visualization separates the telescope’s measured ring from simulated features such as the disk’s colors.
 
   https://github.com/user-attachments/assets/baf61de7-8144-4bec-8ab3-6dd87f8b8acb
@@ -123,16 +153,22 @@
 
 ## Software & evaluation
 
-- <a id="case-brick-builder"></a><strong>Have Claude write a 3D brick editor, then build with it</strong> · 2026-12-05 · <a href="https://x.com/maxiujun/status/2128977075709390999">@maxiujun</a><br>Ma says he gave Claude Code its own editor to use. In the Garden cottage demo, Claude uses the user’s selection and camera view to repaint 23 roof bricks dark blue.
+- <a id="case-preview-scenarios"></a><strong>Use the same app scenario in Xcode Canvas and Swift Testing</strong> · 2026-12-07 · <a href="https://x.com/LeviLeiDev/status/2129718843320774709">@LeviLeiDev</a><br>Lei had an agent create isolated fixtures for 40 app scenarios. A screenshot exposed a rendering bug, and running the same scenarios as tests exposed a keyboard focus regression in the fix.
 
-  <a href="https://x.com/maxiujun/status/2128977075709390999/photo/1"><img src="https://pbs.twimg.com/media/HYulXCNboAAUj-v?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="448"></a>
+  <a href="https://levi-blog.pages.dev/images/structured-previews-scenario-passed.png"><img src="https://levi-blog.pages.dev/images/structured-previews-scenario-passed.png" alt="A live editor preview beside a panel reporting five passing assertions" width="448"></a>
+
+  <a href="https://levi-blog.pages.dev/blog/structured-previews-unit-tests-en/">See the Swift code and preview layouts</a>
+
+- <a id="case-brick-builder"></a><strong>Have Claude write a 3D brick editor, then build with it</strong> · 2026-12-05 · <a href="https://x.com/maxiujun/status/2128977075709390999">@maxiujun</a><br>Ma says he gave Claude Code its own brick editor and asked it to design a digital flower market from four copies of the same LEGO set. The pictured model is the result he shared.
+
+  <a href="https://x.com/maxiujun/status/2122027197066285526"><img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="448"></a>
 
   <a href="https://app.brickbench.app/">Try the brick editor</a>
 
   <details>
   <summary>See Claude edit Garden cottage</summary>
 
-  <p>The original post shows a flower market. The separate desktop demo shows Claude checking the cottage roof from the user’s view before and after repainting it. The editor’s placement tool also reports why a brick won’t fit.</p>
+  <p>Ma’s earlier build post identifies the set as Creative Flower Shop (42693) and reports about an hour of work. A separate Garden cottage demo shows Claude using the user’s selection and camera view before and after repainting 23 roof bricks. The placement tool reports why a brick won’t fit.</p>
 
   <p><a href="https://brickbench.app/agents/">Read the follow-up</a></p>
 

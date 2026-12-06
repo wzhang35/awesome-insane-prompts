@@ -1,5 +1,77 @@
 [
   {
+    "id": "preview-scenarios",
+    "group": "make",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@LeviLeiDev",
+    "source_language": "en",
+    "source_date": "2026-12-07",
+    "added_on": "2026-12-07",
+    "url": "https://x.com/LeviLeiDev/status/2129718843320774709",
+    "title": "Use the same app scenario in Xcode Canvas and Swift Testing",
+    "significance": "Lei had an agent create isolated fixtures for 40 app scenarios. A screenshot exposed a rendering bug, and running the same scenarios as tests exposed a keyboard focus regression in the fix.",
+    "summary": "Each scenario pairs the real view with scripted assertions. The same scenario list feeds parameterized tests, so a failure identifies the exact preview to open. The author reports both bugs and publishes the fixture and test pattern.",
+    "result": {
+      "url": "https://levi-blog.pages.dev/blog/structured-previews-unit-tests-en/",
+      "label": "See the Swift code and preview layouts",
+      "image": "https://levi-blog.pages.dev/images/structured-previews-scenario-passed.png",
+      "image_link": "https://levi-blog.pages.dev/images/structured-previews-scenario-passed.png",
+      "alt": "A live editor preview beside a panel reporting five passing assertions"
+    }
+  },
+  {
+    "id": "style-json",
+    "group": "challenge",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@kajaykumarr_",
+    "source_language": "en",
+    "source_date": "2026-12-06",
+    "added_on": "2026-12-07",
+    "url": "https://x.com/kajaykumarr_/status/2129497321083974062",
+    "title": "Carry an image style to a new subject with a written spec",
+    "significance": "In AKR’s 48-image Seedream 5.5 test, the JSON style spec passed 12/12 on the author’s rubric. The reference image passed 9/12, combining the two passed 11/12, and a one-line description passed 0/12.",
+    "summary": "The spec gave the model a palette, layout rules and features to preserve or avoid. AKR reports shuffling the outputs and grading them without labels using rules set in advance. The test covered two styles on one model. It also changed the amount of detail in the instructions, leaving the effect of JSON syntax itself unmeasured.",
+    "result": {
+      "url": "https://x.com/kajaykumarr_/status/2129498219315143079",
+      "label": "See the four prompts and one full comparison grid",
+      "image": "https://pbs.twimg.com/media/HY1-dd0akAAI75A?format=jpg&name=medium",
+      "image_link": "https://x.com/kajaykumarr_/status/2129497321083974062/photo/1",
+      "alt": "A halftone temple reference and a generated lighthouse beside the pass counts for four methods"
+    },
+    "followup": {
+      "url": "https://x.com/EXM7777/status/2127039133256478962",
+      "label": "See the style extraction tip that prompted the test"
+    }
+  },
+  {
+    "id": "paper-sentence-mining",
+    "group": "make",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "@loomnoo",
+    "source_language": "en",
+    "source_date": "2026-11-24",
+    "added_on": "2026-12-07",
+    "url": "https://x.com/loomnoo/status/2125115911166148776",
+    "title": "Mine vocabulary from a paper book without losing the sentence",
+    "significance": "A Claude-built phone prototype turns a photographed Japanese page into a vocabulary card with the word, the sentence it came from and a crop of the page.",
+    "summary": "The screenshots show the selection on a vertical Japanese page, the saved card and a TSV export button. The author later found that furigana broke sentence formatting. The saved card was still marked as pending Anki import.",
+    "result": {
+      "url": "https://x.com/loomnoo/status/2125115911166148776/photo/1",
+      "label": "See the photographed page and lookup",
+      "image": "https://pbs.twimg.com/media/HX3s01NXMAAV_-y?format=jpg&name=medium",
+      "image_link": "https://x.com/loomnoo/status/2125115911166148776/photo/2",
+      "image_width": 288,
+      "alt": "A saved vocabulary card containing a photo crop, a Japanese sentence and a definition"
+    },
+    "followup": {
+      "url": "https://x.com/loomnoo/status/2125123433671647583",
+      "label": "See what broke with furigana"
+    }
+  },
+  {
     "id": "brick-builder",
     "group": "make",
     "task": "build",
@@ -10,13 +82,13 @@
     "added_on": "2026-12-05",
     "url": "https://x.com/maxiujun/status/2128977075709390999",
     "title": "Have Claude write a 3D brick editor, then build with it",
-    "significance": "Ma says he gave Claude Code its own editor to use. In the Garden cottage demo, Claude uses the user’s selection and camera view to repaint 23 roof bricks dark blue.",
-    "summary": "The original post shows a flower market. The separate desktop demo shows Claude checking the cottage roof from the user’s view before and after repainting it. The editor’s placement tool also reports why a brick won’t fit.",
+    "significance": "Ma says he gave Claude Code its own brick editor and asked it to design a digital flower market from four copies of the same LEGO set. The pictured model is the result he shared.",
+    "summary": "Ma’s earlier build post identifies the set as Creative Flower Shop (42693) and reports about an hour of work. A separate Garden cottage demo shows Claude using the user’s selection and camera view before and after repainting 23 roof bricks. The placement tool reports why a brick won’t fit.",
     "result": {
       "url": "https://app.brickbench.app/",
       "label": "Try the brick editor",
-      "image": "https://pbs.twimg.com/media/HYulXCNboAAUj-v?format=jpg&name=medium",
-      "image_link": "https://x.com/maxiujun/status/2128977075709390999/photo/1",
+      "image": "https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&name=medium",
+      "image_link": "https://x.com/maxiujun/status/2122027197066285526",
       "alt": "BrickBench showing a flower market beside the parts used in the model"
     },
     "followup": {
