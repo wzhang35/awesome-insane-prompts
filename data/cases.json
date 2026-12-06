@@ -10,8 +10,8 @@
     "added_on": "2026-12-05",
     "url": "https://x.com/maxiujun/status/2128977075709390999",
     "title": "Have Claude write a 3D brick editor, then build with it",
-    "significance": "Ma says he gave Claude Code its own editor to use. The desktop app tells the agent why a brick won’t fit and lets it inspect the model from different angles.",
-    "summary": "The screenshot shows a flower market in BrickBench. You can try the editor in a browser. The author documents the agent controls in the desktop app.",
+    "significance": "Ma says he gave Claude Code its own editor to use. In the Garden cottage demo, Claude uses the user’s selection and camera view to repaint 23 roof bricks dark blue.",
+    "summary": "The original post shows a flower market. The separate desktop demo shows Claude checking the cottage roof from the user’s view before and after repainting it. The editor’s placement tool also reports why a brick won’t fit.",
     "result": {
       "url": "https://app.brickbench.app/",
       "label": "Try the brick editor",
@@ -21,7 +21,7 @@
     },
     "followup": {
       "url": "https://brickbench.app/agents/",
-      "label": "How the desktop agent checks its work"
+      "label": "See Claude edit Garden cottage"
     }
   },
   {

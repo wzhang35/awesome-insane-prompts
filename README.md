@@ -123,16 +123,16 @@
 
 ## Software & evaluation
 
-- <a id="case-brick-builder"></a><strong>Have Claude write a 3D brick editor, then build with it</strong> · 2026-12-05 · <a href="https://x.com/maxiujun/status/2128977075709390999">@maxiujun</a><br>Ma says he gave Claude Code its own editor to use. The desktop app tells the agent why a brick won’t fit and lets it inspect the model from different angles.
+- <a id="case-brick-builder"></a><strong>Have Claude write a 3D brick editor, then build with it</strong> · 2026-12-05 · <a href="https://x.com/maxiujun/status/2128977075709390999">@maxiujun</a><br>Ma says he gave Claude Code its own editor to use. In the Garden cottage demo, Claude uses the user’s selection and camera view to repaint 23 roof bricks dark blue.
 
   <a href="https://x.com/maxiujun/status/2128977075709390999/photo/1"><img src="https://pbs.twimg.com/media/HYulXCNboAAUj-v?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="448"></a>
 
   <a href="https://app.brickbench.app/">Try the brick editor</a>
 
   <details>
-  <summary>How the desktop agent checks its work</summary>
+  <summary>See Claude edit Garden cottage</summary>
 
-  <p>The screenshot shows a flower market in BrickBench. You can try the editor in a browser. The author documents the agent controls in the desktop app.</p>
+  <p>The original post shows a flower market. The separate desktop demo shows Claude checking the cottage roof from the user’s view before and after repainting it. The editor’s placement tool also reports why a brick won’t fit.</p>
 
   <p><a href="https://brickbench.app/agents/">Read the follow-up</a></p>
 
