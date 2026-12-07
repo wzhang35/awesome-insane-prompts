@@ -1,5 +1,49 @@
 [
   {
+    "id": "creature-geometry-spec",
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@MinLiBuilds",
+    "source_language": "zh",
+    "source_date": "2026-12-06",
+    "added_on": "2026-12-08",
+    "url": "https://x.com/MinLiBuilds/status/2129599511073116492",
+    "title": "Turn a reference creature into a spec for a moving 3D model",
+    "significance": "Li had Claude break a jellyfish reference video into geometry rules for a pulsing bell, ruffles and branching tentacles. Two models turned the shared spec into visibly different Three.js animations.",
+    "summary": "The published spec attaches details to coordinates on one moving surface so they can follow the bell as it contracts. The video shows a dark, dotted bell with thin dangling strands on one side and a translucent bell with broad ruffles on the other. The runs shown used different model setups.",
+    "result": {
+      "url": "https://x.com/MinLiBuilds/status/2129599511073116492",
+      "label": "See the two jellyfish animations",
+      "video": "https://video.twimg.com/amplify_video/2129598674145832960/vid/avc1/1920x1080/UBac6FCbzhoZi5Sw.mp4",
+      "video_seconds": 8,
+      "github_video": "https://github.com/user-attachments/assets/731eb706-fa39-4729-9a57-5c044786577a"
+    },
+    "followup": {
+      "url": "https://x.com/MinLiBuilds/status/2129966661851824261",
+      "label": "Read the geometry and animation spec"
+    }
+  },
+  {
+    "id": "cross-model-memory-audit",
+    "group": "ask",
+    "task": "work",
+    "evidence": "account",
+    "author": "@kebura_P",
+    "source_language": "ja",
+    "source_date": "2026-11-25",
+    "added_on": "2026-12-08",
+    "url": "https://x.com/kebura_P/status/2125583448651997387",
+    "title": "Have Gemini audit contradictions in Claude’s memory",
+    "significance": "Kajiyama reports that a Gemini audit of 167 Claude memory files found a CSS rule that recommended the same setting a project had already banned after a Chrome black-screen bug.",
+    "summary": "The author shares an iPhone Shortcut that merges the Markdown files and describes three cleanup passes, covering shared rules, duplicated project guidance and stale logs. The post gives examples of conflicts but provides no before-and-after behavior test.",
+    "result": {
+      "url": "https://www.icloud.com/shortcuts/e0f4a39926ff4a33891de188a63c0bdf",
+      "label": "See the iPhone Shortcut that merges Markdown files",
+      "quote": "Project側で決めた最新方針を、通常側の古い記憶が上書きする状態。"
+    }
+  },
+  {
     "id": "preview-scenarios",
     "group": "make",
     "task": "build",

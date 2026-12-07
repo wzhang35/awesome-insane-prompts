@@ -6,6 +6,19 @@
 
 ## Creative work
 
+- <a id="case-creature-geometry-spec"></a><strong>Turn a reference creature into a spec for a moving 3D model</strong> · 2026-12-06 · <a href="https://x.com/MinLiBuilds/status/2129599511073116492">@MinLiBuilds</a><br>Li had Claude break a jellyfish reference video into geometry rules for a pulsing bell, ruffles and branching tentacles. Two models turned the shared spec into visibly different Three.js animations.
+
+  https://github.com/user-attachments/assets/731eb706-fa39-4729-9a57-5c044786577a
+
+  <details>
+  <summary>Read the geometry and animation spec</summary>
+
+  <p>The published spec attaches details to coordinates on one moving surface so they can follow the bell as it contracts. The video shows a dark, dotted bell with thin dangling strands on one side and a translucent bell with broad ruffles on the other. The runs shown used different model setups.</p>
+
+  <p><a href="https://x.com/MinLiBuilds/status/2129966661851824261">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-style-json"></a><strong>Carry an image style to a new subject with a written spec</strong> · 2026-12-06 · <a href="https://x.com/kajaykumarr_/status/2129497321083974062">@kajaykumarr_</a><br>In AKR’s 48-image Seedream 5.5 test, the JSON style spec passed 12/12 on the author’s rubric. The reference image passed 9/12, combining the two passed 11/12, and a one-line description passed 0/12.
 
   <a href="https://x.com/kajaykumarr_/status/2129497321083974062/photo/1"><img src="https://pbs.twimg.com/media/HY1-dd0akAAI75A?format=jpg&amp;name=medium" alt="A halftone temple reference and a generated lighthouse beside the pass counts for four methods" width="448"></a>
@@ -137,6 +150,12 @@
 - <a id="case-lidar-earthworks"></a><strong>Search for ancient earthworks beneath tree cover</strong> · 2026-11-26 · <a href="https://x.com/chrissotraidis/status/2125907797653209488">@chrissotraidis</a><br>In the author’s blind tests, the AI found 67 of 105 known features. Small, low mounds were easy to miss.
 
   https://github.com/user-attachments/assets/f8b5f4c7-20c2-447f-b83e-1262d0b7b838
+
+- <a id="case-cross-model-memory-audit"></a><strong>Have Gemini audit contradictions in Claude’s memory</strong> · 2026-11-25 · <a href="https://x.com/kebura_P/status/2125583448651997387">@kebura_P</a><br>Kajiyama reports that a Gemini audit of 167 Claude memory files found a CSS rule that recommended the same setting a project had already banned after a Chrome black-screen bug.
+
+  <blockquote>Project側で決めた最新方針を、通常側の古い記憶が上書きする状態。</blockquote>
+
+  <a href="https://www.icloud.com/shortcuts/e0f4a39926ff4a33891de188a63c0bdf">See the iPhone Shortcut that merges Markdown files</a>
 
 - <a id="case-renaissance-letter"></a><strong>Read a 1466 letter using a cipher key Gemini found in the archives</strong> · 2026-11-18 · <a href="https://x.com/fofrAI/status/2122745728359403942">@fofrAI</a><br>The viewer puts each symbol beside the original manuscript and the matching entry in the key.
 
