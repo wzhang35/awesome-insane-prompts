@@ -19,6 +19,11 @@ TASKS = {
     "build": "Software & evaluation",
     "life": "Everyday life",
 }
+FEATURED_CASES = {
+    "brick-builder": "Build a LEGO flower market in a Claude-made editor",
+    "paper-sentence-mining": "Turn a book photo into a vocabulary card",
+    "sheep-gate": "Give Claude the night shift at a sheep pen",
+}
 GROUPS = {
     "challenge": "Set an unusual constraint",
     "make": "Ask for a working artifact",
@@ -177,6 +182,14 @@ def html_link(label, url):
     return f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
 
 
+def image_link(result, target, width, *, align_right=False):
+    image = escape(result["image"], quote=True)
+    alt = escape(result.get("alt", result["label"]), quote=True)
+    target = escape(target, quote=True)
+    alignment = ' align="right"' if align_right else ""
+    return f'<a href="{target}"><img src="{image}" alt="{alt}" width="{width}"{alignment}></a>'
+
+
 def source_credit(record):
     url = record["url"]
     author = record["author"]
@@ -206,11 +219,9 @@ def case_item(case):
     elif video:
         lines += ["  " + html_link("Watch the original video", video), ""]
     elif "image" in result:
-        image = escape(result["image"], quote=True)
-        alt = escape(result.get("alt", result["label"]), quote=True)
-        target = escape(result.get("image_link", result["url"]), quote=True)
+        target = result.get("image_link", result["url"])
         width = result.get("image_width", 448)
-        lines += [f'  <a href="{target}"><img src="{image}" alt="{alt}" width="{width}"></a>', ""]
+        lines += ["  " + image_link(result, target, width), ""]
     elif result.get("quote"):
         lines += [f'  <blockquote>{escape(result["quote"])}</blockquote>', ""]
     preview_target = video or (result.get("image_link", result.get("url")) if "image" in result else None)
@@ -252,11 +263,44 @@ def case_item(case):
     return lines
 
 
+def featured_cases(cases):
+    by_id = {case["id"]: case for case in cases}
+    featured = [by_id[case_id] for case_id in FEATURED_CASES if case_id in by_id]
+    # Fill gaps when a featured case ages out of the catalogue.
+    if len(featured) < len(FEATURED_CASES):
+        recent = sorted(
+            (case for case in cases if case["id"] not in FEATURED_CASES and case["evidence"] == "artifact"),
+            key=lambda case: case["source_date"],
+            reverse=True,
+        )
+        featured.extend(recent[:len(FEATURED_CASES) - len(featured)])
+
+    lines = []
+    preview = next((case for case in featured if "image" in case.get("result", {})), None)
+    if preview:
+        lines += [image_link(preview["result"], f'#case-{preview["id"]}', 192, align_right=True), ""]
+    for case in featured:
+        title = FEATURED_CASES.get(case["id"], case["title"])
+        lines.append("- " + html_link(title, f'#case-{case["id"]}'))
+    if featured:
+        lines.append("")
+    return lines
+
+
 def render(cases):
     submit = ISSUES + "?template=case.yml"
     lines = ["# Awesome Insane Prompts", "",
-             f"**How far can a delusional prompt take you, with state-of-the-art AI?** · [Submit a case]({submit})", "",
-             '<a id="cases"></a>', ""]
+             "**Find a new way to use AI.** See what people tried and how it turned out, with demos and original posts.", ""]
+    if cases:
+        lines += featured_cases(cases)
+        navigation = ["**[Browse all cases](#cases)**"]
+        tasks = {case.get("task") for case in cases}
+        for task, label in TASKS.items():
+            if task in tasks:
+                anchor = label.lower().replace("&", "").replace(" ", "-")
+                navigation.append(f"[{label}](#{anchor})")
+        lines += [" · ".join(navigation), ""]
+    lines += ['<a id="cases"></a>', ""]
     if not cases:
         lines += ["No current cases. New experiments are reviewed daily.", ""]
     for task, label in [*TASKS.items(), (None, "Other tasks")]:
