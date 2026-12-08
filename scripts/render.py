@@ -21,7 +21,7 @@ TASKS = {
 }
 FEATURED_CASES = {
     "brick-builder": "Have Claude build a LEGO flower market",
-    "paper-sentence-mining": "Turn a book page photo into a vocabulary card",
+    "lidar-earthworks": "Search beneath tree cover for ancient earthworks",
     "sheep-gate": "Give Claude the night shift at a sheep pen",
 }
 GROUPS = {
@@ -315,7 +315,7 @@ def render(cases):
             for case in sorted(items, key=lambda c: c["source_date"], reverse=True):
                 lines += case_item(case)
     lines += ["## Contribute", "",
-              f"Seen an experiment that made you think, “I could use AI for that”? [Share the case]({submit}). Link the author’s X post from the past two weeks and show what worked or broke. For a rerun, link the entry and show what changed. Cases stay listed for three months from the original post.", "",
+              f"Seen an experiment that made you think, “I could use AI for that”? [Share the case]({submit}). Link the author’s X post from the past two weeks. Show the new use or workflow with a demo, a comparison, or a specific failure. For a rerun, link the entry and show what changed. Cases stay listed for three months from the original post.", "",
               f"[Suggest a correction]({ISSUES}) · [Case data](data/cases.json)"]
     return "\n".join(lines) + "\n"
 

@@ -9,8 +9,8 @@
     "source_date": "2026-12-06",
     "added_on": "2026-12-08",
     "url": "https://x.com/MinLiBuilds/status/2129599511073116492",
-    "title": "Turn a reference creature into a spec for a moving 3D model",
-    "significance": "Li had Claude break a jellyfish reference video into geometry rules for a pulsing bell, ruffles and branching tentacles. Two models turned the shared spec into visibly different Three.js animations.",
+    "title": "Reverse-engineer a creature video into a reusable 3D spec",
+    "significance": "Claude turned a fictional jellyfish clip into rules for a pulsing surface with ruffles and branching tentacles attached. Two models built visibly different Three.js animations from the same spec.",
     "summary": "The published spec attaches details to coordinates on one moving surface so they can follow the bell as it contracts. The video shows a dark, dotted bell with thin dangling strands on one side and a translucent bell with broad ruffles on the other. The runs shown used different model setups.",
     "result": {
       "url": "https://x.com/MinLiBuilds/status/2129599511073116492",
@@ -25,25 +25,6 @@
     }
   },
   {
-    "id": "cross-model-memory-audit",
-    "group": "ask",
-    "task": "work",
-    "evidence": "account",
-    "author": "@kebura_P",
-    "source_language": "ja",
-    "source_date": "2026-11-25",
-    "added_on": "2026-12-08",
-    "url": "https://x.com/kebura_P/status/2125583448651997387",
-    "title": "Have Gemini audit contradictions in Claude’s memory",
-    "significance": "Kajiyama reports that a Gemini audit of 167 Claude memory files found a CSS rule that recommended the same setting a project had already banned after a Chrome black-screen bug.",
-    "summary": "The author shares an iPhone Shortcut that merges the Markdown files and describes three cleanup passes, covering shared rules, duplicated project guidance and stale logs. The post gives examples of conflicts but provides no before-and-after behavior test.",
-    "result": {
-      "url": "https://www.icloud.com/shortcuts/e0f4a39926ff4a33891de188a63c0bdf",
-      "label": "See the iPhone Shortcut that merges Markdown files",
-      "quote": "Project側で決めた最新方針を、通常側の古い記憶が上書きする状態。"
-    }
-  },
-  {
     "id": "preview-scenarios",
     "group": "make",
     "task": "build",
@@ -54,7 +35,7 @@
     "added_on": "2026-12-07",
     "url": "https://x.com/LeviLeiDev/status/2129718843320774709",
     "title": "Use the same app scenario in Xcode Canvas and Swift Testing",
-    "significance": "Lei had an agent create isolated fixtures for 40 app scenarios. A screenshot exposed a rendering bug, and running the same scenarios as tests exposed a keyboard focus regression in the fix.",
+    "significance": "One agent-built fixture can power both a live preview and its regression test. Lei reports that a screenshot exposed a rendering bug, then the same scenarios uncovered a keyboard focus regression in the fix.",
     "summary": "Each scenario pairs the real view with scripted assertions. The same scenario list feeds parameterized tests, so a failure identifies the exact preview to open. The author reports both bugs and publishes the fixture and test pattern.",
     "result": {
       "url": "https://levi-blog.pages.dev/blog/structured-previews-unit-tests-en/",
@@ -87,32 +68,6 @@
     "followup": {
       "url": "https://x.com/EXM7777/status/2127039133256478962",
       "label": "See the style extraction tip that prompted the test"
-    }
-  },
-  {
-    "id": "paper-sentence-mining",
-    "group": "make",
-    "task": "learn",
-    "evidence": "artifact",
-    "author": "@loomnoo",
-    "source_language": "en",
-    "source_date": "2026-11-24",
-    "added_on": "2026-12-07",
-    "url": "https://x.com/loomnoo/status/2125115911166148776",
-    "title": "Mine vocabulary from a paper book without losing the sentence",
-    "significance": "A Claude-built phone prototype turns a photographed Japanese page into a vocabulary card with the word, the sentence it came from and a crop of the page.",
-    "summary": "The screenshots show the selection on a vertical Japanese page, the saved card and a TSV export button. The author later found that furigana broke sentence formatting. The saved card was still marked as pending Anki import.",
-    "result": {
-      "url": "https://x.com/loomnoo/status/2125115911166148776/photo/1",
-      "label": "See the photographed page and lookup",
-      "image": "https://pbs.twimg.com/media/HX3s01NXMAAV_-y?format=jpg&name=medium",
-      "image_link": "https://x.com/loomnoo/status/2125115911166148776/photo/2",
-      "image_width": 288,
-      "alt": "A saved vocabulary card containing a photo crop, a Japanese sentence and a definition"
-    },
-    "followup": {
-      "url": "https://x.com/loomnoo/status/2125123433671647583",
-      "label": "See what broke with furigana"
     }
   },
   {
@@ -182,7 +137,7 @@
     "added_on": "2026-12-04",
     "url": "https://x.com/gdrpaul/status/2127824193475797355",
     "title": "Turn a classroom quiz into an EEG experiment",
-    "significance": "Claude Code synced the feedback screen to the EEG clock. The traces shown here are from one student judging real and AI-generated photos.",
+    "significance": "A quiz became part of the measurement setup when Claude Code marked each feedback event on the EEG clock. The plot shows time-aligned traces from one student judging real and AI-generated photos.",
     "summary": "The professor says Claude Code built both tasks and marked events on the EEG clock. The driving game produced just one crash in 20 rounds. In a separate photo quiz, the student guessed whether each image was real or AI-generated. The graph groups trials by the feedback the student saw at time zero. This was one session with one student. Confidence and response time also differed between groups.",
     "result": {
       "url": "https://hsmu-quiz.vercel.app/chicken",
@@ -205,12 +160,12 @@
     "source_language": "zh",
     "source_date": "2026-11-21",
     "url": "https://x.com/abdussamad22940/status/2124081138432131161",
-    "title": "Make a 4K short film entirely in code",
-    "significance": "Claude built the Blender scenes in Python from scratch. The director chose the shots, lighting and color.",
-    "summary": "Claude wrote Python to build the sets in Blender. The director chose the framing, color and lighting for this adaptation of The Peach Blossom Spring.",
+    "title": "Build one 3D world for a short film and a playable scene",
+    "significance": "Claude wrote Python to build the Blender sets for a 4K short. The team says it turned that world into a browser scene you can explore by boat.",
+    "summary": "The author directed the shots, lighting and color. After a batch spent seven hours rendering the same still frame, the author began checking three low-resolution frames before launching each batch.",
     "result": {
-      "url": "https://x.com/abdussamad22940/status/2124081138432131161",
-      "label": "Watch the film",
+      "url": "https://taoyuan.byocc.cc/",
+      "label": "Explore the film’s world by boat",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2124080520585998337/img/XMZfs4bKCDDrQvcv?format=jpg&name=small",
       "alt": "A fishing boat under peach trees reflected in the river",
       "video": "https://video.twimg.com/amplify_video/2124080520585998337/vid/avc1/1280x720/fIaviGhCA-GDh40_.mp4?tag=14",
@@ -262,7 +217,7 @@
     "group": "make",
     "task": "create",
     "title": "Turn one drawing of a ramen stall into a scene you can touch",
-    "significance": "Gemini split the drawing into depth layers and used masks to keep the rain outside.",
+    "significance": "A single JPEG became a scene you can touch. Local depth estimation separated the curtains from the street, and region masks tell the renderer where rain and puddles belong.",
     "summary": "Asked to animate one illustration in Three.js, Gemini ran a depth model locally to separate the layers. Brush the curtain or splash a puddle, then drag the slider back to the original illustration.",
     "result": {
       "url": "https://ashutoshai.com/showcase/d/shinya-ramen",
@@ -314,8 +269,8 @@
     "source_date": "2026-11-30",
     "added_on": "2026-12-02",
     "title": "Drag through a push-up to see how your elbow moves",
-    "significance": "The first image put a kneecap in the elbow. A reference image fixed it before the author animated the two poses.",
-    "summary": "The first drawing had a kneecap where the elbow belonged. A reference image corrected the anatomy, and editing a second pose from the first kept the arm consistent through the movement.",
+    "significance": "The first AI image put a kneecap at the elbow. The author locked the forearm across two poses, then tracked the animation and caught a second error in how it measured the tendon’s leverage.",
+    "summary": "A reference image fixed the knee-for-elbow error. Tracking two rigid segments in the generated clip exposed a line of pull that cut under the tendon’s wrap. The author revised that geometry and compared the estimate with a textbook value. The numbers come from the animation.",
     "excerpt": "The forearm stays still. The elbow smoothly straightens, the triceps contracts and bulges, then the elbow bends back.",
     "result": {
       "url": "https://nyxera-anatomy.vercel.app/push-up",
@@ -365,29 +320,6 @@
     }
   },
   {
-    "id": "pop-up-poems",
-    "group": "explain",
-    "task": "learn",
-    "evidence": "artifact",
-    "author": "@lxfater",
-    "source_language": "zh",
-    "source_date": "2026-11-17",
-    "added_on": "2026-12-03",
-    "collection": "initial-2026-12-03",
-    "url": "https://x.com/lxfater/status/2122615741568733237",
-    "title": "Make a pop-up book out of four Chinese poems",
-    "significance": "To get the folds right, the author had Qwen record its page turns and compare them with examples.",
-    "summary": "Getting the mountains and rivers to fold back into the page took the most work. Qwen was asked to record each page turn and compare it with examples. Tap a finished scene to hear the poem as its words light up.",
-    "result": {
-      "url": "https://x.com/lxfater/status/2122615741568733237",
-      "label": "Watch the demonstration",
-      "video": "https://video.twimg.com/amplify_video/2122599576855355393/vid/avc1/1248x720/1mDKFnGzVArlC5gt.mp4?tag=29",
-      "video_seconds": 147,
-      "github_video": "https://github.com/user-attachments/assets/4c1f8e71-3586-47e4-acb7-5baf9c5a72c2"
-    },
-    "excerpt": "去网上参考一些项目，读代码、学原理，再录视频对照着改，做到至少有别人八分顺畅为止。"
-  },
-  {
     "id": "renaissance-letter",
     "group": "explain",
     "task": "work",
@@ -423,11 +355,11 @@
     "added_on": "2026-12-03",
     "url": "https://x.com/chrissotraidis/status/2125907797653209488",
     "title": "Search for ancient earthworks beneath tree cover",
-    "significance": "In the author’s blind tests, the AI found 67 of 105 known features. Small, low mounds were easy to miss.",
-    "summary": "Dighouse strips away tree cover and slices the terrain in cross-section. The blind test covered 13 documented sites. Small, low mounds were easy to miss.",
+    "significance": "Dighouse gives an agent cross-sections and public records to check its LiDAR finds. In the author’s blind test, it recovered 67 of 105 known features, often missing small, low mounds.",
+    "summary": "The agent scans bare-earth terrain, cuts across a candidate feature and checks maps and records. A person decides what the evidence supports. The author reports blind tests on 13 known sites and no confirmed new site.",
     "result": {
-      "url": "https://x.com/chrissotraidis/status/2125907797653209488",
-      "label": "Watch the demonstration",
+      "url": "https://github.com/chrissotraidis/dighouse#benchmarks",
+      "label": "See the survey workflow and blind tests",
       "video": "https://video.twimg.com/amplify_video/2125907186266365952/vid/avc1/1280x720/HP9rbCGSWCgDwP6s.mp4?tag=29",
       "video_seconds": 65,
       "github_video": "https://github.com/user-attachments/assets/f8b5f4c7-20c2-447f-b83e-1262d0b7b838"
@@ -459,28 +391,6 @@
     }
   },
   {
-    "id": "robot-fixture",
-    "group": "make",
-    "task": "build",
-    "evidence": "artifact",
-    "author": "@DrJoyee",
-    "source_language": "en",
-    "source_date": "2026-11-15",
-    "added_on": "2026-12-03",
-    "collection": "initial-2026-12-03",
-    "url": "https://x.com/DrJoyee/status/2121802576572420351",
-    "title": "Give Claude a factory assembly job and a robot arm",
-    "significance": "The team says Claude wrote the arm’s program without a task demonstration. The video shows it plugging in the connector and closing the lid.",
-    "summary": "The arm seated a plate, plugged in a connector and closed the lid. The team reports that Claude wrote the program without demonstrations, task-specific training or remote steering.",
-    "result": {
-      "url": "https://x.com/DrJoyee/status/2121802576572420351",
-      "label": "Watch the demonstration",
-      "video": "https://video.twimg.com/amplify_video/2121802465737850881/vid/avc1/1280x720/5Iq_-kw-KN3zoojP.mp4?tag=29",
-      "video_seconds": 90,
-      "github_video": "https://github.com/user-attachments/assets/4e1ab2cd-b6e2-4c56-8671-5e7eb6695254"
-    }
-  },
-  {
     "id": "black-hole-ring",
     "group": "explain",
     "task": "learn",
@@ -491,15 +401,19 @@
     "added_on": "2026-12-03",
     "collection": "initial-2026-12-03",
     "url": "https://x.com/SidraMiconi/status/2123098987817497062",
-    "title": "Make a black-hole visualization you can check against telescope data",
-    "significance": "The visualization separates the telescope’s measured ring from simulated features such as the disk’s colors.",
-    "summary": "The author separates the measured ring around Sagittarius A* from the simulated disk colors. The video labels the measurements and lets the viewer compare the predicted and observed sizes.",
+    "title": "Give an AI-built simulation a real observation to match",
+    "significance": "Miconi gave Gemini published inputs for Sagittarius A*. The visualization labels the Event Horizon Telescope’s measured ring separately from the simulated disk and colors.",
+    "summary": "The measured ring provides a check on the depiction. The author used the same principle on a flight-backlog forecast: the predicted rebound was absent in the public flight data.",
     "result": {
       "url": "https://x.com/SidraMiconi/status/2123098987817497062",
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/ext_tw_video/2123098918477312000/pu/vid/avc1/1280x720/90IUc0w-PE31PtXf.mp4?tag=12",
       "video_seconds": 26,
       "github_video": "https://github.com/user-attachments/assets/baf61de7-8144-4bec-8ab3-6dd87f8b8acb"
+    },
+    "followup": {
+      "url": "https://x.com/SidraMiconi/status/2123099824862216312",
+      "label": "See a forecast contradicted by real flight data"
     }
   },
   {

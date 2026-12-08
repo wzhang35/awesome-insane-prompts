@@ -5,7 +5,7 @@
 <img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="23%" align="right">
 
 - <a href="#case-brick-builder">Have Claude build a LEGO flower market</a>
-- <a href="#case-paper-sentence-mining">Turn a book page photo into a vocabulary card</a>
+- <a href="#case-lidar-earthworks">Search beneath tree cover for ancient earthworks</a>
 - <a href="#case-sheep-gate">Give Claude the night shift at a sheep pen</a>
 
 **[Browse all cases](#cases)** · [Creative work](#creative-work) · [Learning & teaching](#learning--teaching) · [Product & knowledge work](#product--knowledge-work) · [Software & evaluation](#software--evaluation) · [Everyday life](#everyday-life)
@@ -14,7 +14,7 @@
 
 ## Creative work
 
-- <a id="case-creature-geometry-spec"></a><strong>Turn a reference creature into a spec for a moving 3D model</strong> · 2026-12-06 · <a href="https://x.com/MinLiBuilds/status/2129599511073116492">@MinLiBuilds</a><br>Li had Claude break a jellyfish reference video into geometry rules for a pulsing bell, ruffles and branching tentacles. Two models turned the shared spec into visibly different Three.js animations.
+- <a id="case-creature-geometry-spec"></a><strong>Reverse-engineer a creature video into a reusable 3D spec</strong> · 2026-12-06 · <a href="https://x.com/MinLiBuilds/status/2129599511073116492">@MinLiBuilds</a><br>Claude turned a fictional jellyfish clip into rules for a pulsing surface with ruffles and branching tentacles attached. Two models built visibly different Three.js animations from the same spec.
 
   https://github.com/user-attachments/assets/731eb706-fa39-4729-9a57-5c044786577a
 
@@ -50,20 +50,22 @@
 
   <p>A second mapmaker took the idea to Vancouver. · <a href="https://x.com/tokifyi/status/2127953577507529040">@tokifyi</a> · <a href="https://x.com/tokifyi/status/2127953239836626977">See Vancouver</a></p>
 
-- <a id="case-peach-blossom-film"></a><strong>Make a 4K short film entirely in code</strong> · 2026-11-21 · <a href="https://x.com/abdussamad22940/status/2124081138432131161">@abdussamad22940</a><br>Claude built the Blender scenes in Python from scratch. The director chose the shots, lighting and color.
+- <a id="case-peach-blossom-film"></a><strong>Build one 3D world for a short film and a playable scene</strong> · 2026-11-21 · <a href="https://x.com/abdussamad22940/status/2124081138432131161">@abdussamad22940</a><br>Claude wrote Python to build the Blender sets for a 4K short. The team says it turned that world into a browser scene you can explore by boat.
 
   https://github.com/user-attachments/assets/b3251b0a-bdd5-4279-a713-f6ac2800a88a
+
+  <a href="https://taoyuan.byocc.cc/">Explore the film’s world by boat</a>
 
   <details>
   <summary>How the shots were directed</summary>
 
-  <p>Claude wrote Python to build the sets in Blender. The director chose the framing, color and lighting for this adaptation of The Peach Blossom Spring.</p>
+  <p>The author directed the shots, lighting and color. After a batch spent seven hours rendering the same still frame, the author began checking three low-resolution frames before launching each batch.</p>
 
   <p><a href="https://x.com/abdussamad22940/status/2124081895663399413">Read the follow-up</a></p>
 
   </details>
 
-- <a id="case-rainy-ramen"></a><strong>Turn one drawing of a ramen stall into a scene you can touch</strong> · 2026-11-20 · <a href="https://x.com/ai_for_success/status/2123467103110078747">@ai_for_success</a><br>Gemini split the drawing into depth layers and used masks to keep the rain outside.
+- <a id="case-rainy-ramen"></a><strong>Turn one drawing of a ramen stall into a scene you can touch</strong> · 2026-11-20 · <a href="https://x.com/ai_for_success/status/2123467103110078747">@ai_for_success</a><br>A single JPEG became a scene you can touch. Local depth estimation separated the curtains from the street, and region masks tell the renderer where rain and puddles belong.
 
   https://github.com/user-attachments/assets/2606b325-29a9-4c4c-b29d-da1ba80e90ed
 
@@ -75,7 +77,7 @@
 
 ## Learning & teaching
 
-- <a id="case-classroom-feedback"></a><strong>Turn a classroom quiz into an EEG experiment</strong> · 2026-12-02 · <a href="https://x.com/gdrpaul/status/2127824193475797355">@gdrpaul</a><br>Claude Code synced the feedback screen to the EEG clock. The traces shown here are from one student judging real and AI-generated photos.
+- <a id="case-classroom-feedback"></a><strong>Turn a classroom quiz into an EEG experiment</strong> · 2026-12-02 · <a href="https://x.com/gdrpaul/status/2127824193475797355">@gdrpaul</a><br>A quiz became part of the measurement setup when Claude Code marked each feedback event on the EEG clock. The plot shows time-aligned traces from one student judging real and AI-generated photos.
 
   <img src="https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&amp;name=medium" alt="EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared." width="448">
 
@@ -92,7 +94,7 @@
 
   </details>
 
-- <a id="case-push-up-cutaway"></a><strong>Drag through a push-up to see how your elbow moves</strong> · 2026-11-30 · <a href="https://x.com/Nyxera0x/status/2127409127081087229">@Nyxera0x</a><br>The first image put a kneecap in the elbow. A reference image fixed it before the author animated the two poses.
+- <a id="case-push-up-cutaway"></a><strong>Drag through a push-up to see how your elbow moves</strong> · 2026-11-30 · <a href="https://x.com/Nyxera0x/status/2127409127081087229">@Nyxera0x</a><br>The first AI image put a kneecap at the elbow. The author locked the forearm across two poses, then tracked the animation and caught a second error in how it measured the tendon’s leverage.
 
   https://github.com/user-attachments/assets/52fadda7-bec5-4940-88fc-2b339e8a01a2
 
@@ -105,41 +107,22 @@
 
   <blockquote>The forearm stays still. The elbow smoothly straightens, the triceps contracts and bulges, then the elbow bends back.</blockquote>
 
-  <p>The first drawing had a kneecap where the elbow belonged. A reference image corrected the anatomy, and editing a second pose from the first kept the arm consistent through the movement.</p>
+  <p>A reference image fixed the knee-for-elbow error. Tracking two rigid segments in the generated clip exposed a line of pull that cut under the tendon’s wrap. The author revised that geometry and compared the estimate with a textbook value. The numbers come from the animation.</p>
 
   <p><a href="https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624">Compare the first drawing with the corrected elbow</a></p>
 
   </details>
 
-- <a id="case-paper-sentence-mining"></a><strong>Mine vocabulary from a paper book without losing the sentence</strong> · 2026-11-24 · <a href="https://x.com/loomnoo/status/2125115911166148776">@loomnoo</a><br>A Claude-built phone prototype turns a photographed Japanese page into a vocabulary card with the word, the sentence it came from and a crop of the page.
-
-  <img src="https://pbs.twimg.com/media/HX3s01NXMAAV_-y?format=jpg&amp;name=medium" alt="A saved vocabulary card containing a photo crop, a Japanese sentence and a definition" width="288">
-
-  <a href="https://x.com/loomnoo/status/2125115911166148776/photo/1">See the photographed page and lookup</a>
-
-  <details>
-  <summary>See what broke with furigana</summary>
-
-  <p>The screenshots show the selection on a vertical Japanese page, the saved card and a TSV export button. The author later found that furigana broke sentence formatting. The saved card was still marked as pending Anki import.</p>
-
-  <p><a href="https://x.com/loomnoo/status/2125123433671647583">Read the follow-up</a></p>
-
-  </details>
-
-- <a id="case-black-hole-ring"></a><strong>Make a black-hole visualization you can check against telescope data</strong> · 2026-11-19 · <a href="https://x.com/SidraMiconi/status/2123098987817497062">@SidraMiconi</a><br>The visualization separates the telescope’s measured ring from simulated features such as the disk’s colors.
+- <a id="case-black-hole-ring"></a><strong>Give an AI-built simulation a real observation to match</strong> · 2026-11-19 · <a href="https://x.com/SidraMiconi/status/2123098987817497062">@SidraMiconi</a><br>Miconi gave Gemini published inputs for Sagittarius A*. The visualization labels the Event Horizon Telescope’s measured ring separately from the simulated disk and colors.
 
   https://github.com/user-attachments/assets/baf61de7-8144-4bec-8ab3-6dd87f8b8acb
 
-- <a id="case-pop-up-poems"></a><strong>Make a pop-up book out of four Chinese poems</strong> · 2026-11-17 · <a href="https://x.com/lxfater/status/2122615741568733237">@lxfater</a><br>To get the folds right, the author had Qwen record its page turns and compare them with examples.
-
-  https://github.com/user-attachments/assets/4c1f8e71-3586-47e4-acb7-5baf9c5a72c2
-
   <details>
-  <summary>Prompt excerpt</summary>
+  <summary>See a forecast contradicted by real flight data</summary>
 
-  <blockquote>去网上参考一些项目，读代码、学原理，再录视频对照着改，做到至少有别人八分顺畅为止。</blockquote>
+  <p>The measured ring provides a check on the depiction. The author used the same principle on a flight-backlog forecast: the predicted rebound was absent in the public flight data.</p>
 
-  <p>Getting the mountains and rivers to fold back into the page took the most work. Qwen was asked to record each page turn and compare it with examples. Tap a finished scene to hear the poem as its words light up.</p>
+  <p><a href="https://x.com/SidraMiconi/status/2123099824862216312">Read the follow-up</a></p>
 
   </details>
 
@@ -153,15 +136,11 @@
 
   <p>The India version adds a time slider for comparing districts. · <a href="https://x.com/shankar_aca/status/2126262215124910522">@shankar_aca</a> · <a href="https://jupitex.ai/bharat/">Explore the India map</a></p>
 
-- <a id="case-lidar-earthworks"></a><strong>Search for ancient earthworks beneath tree cover</strong> · 2026-11-26 · <a href="https://x.com/chrissotraidis/status/2125907797653209488">@chrissotraidis</a><br>In the author’s blind tests, the AI found 67 of 105 known features. Small, low mounds were easy to miss.
+- <a id="case-lidar-earthworks"></a><strong>Search for ancient earthworks beneath tree cover</strong> · 2026-11-26 · <a href="https://x.com/chrissotraidis/status/2125907797653209488">@chrissotraidis</a><br>Dighouse gives an agent cross-sections and public records to check its LiDAR finds. In the author’s blind test, it recovered 67 of 105 known features, often missing small, low mounds.
 
   https://github.com/user-attachments/assets/f8b5f4c7-20c2-447f-b83e-1262d0b7b838
 
-- <a id="case-cross-model-memory-audit"></a><strong>Have Gemini audit contradictions in Claude’s memory</strong> · 2026-11-25 · <a href="https://x.com/kebura_P/status/2125583448651997387">@kebura_P</a><br>Kajiyama reports that a Gemini audit of 167 Claude memory files found a CSS rule that recommended the same setting a project had already banned after a Chrome black-screen bug.
-
-  <blockquote>Project側で決めた最新方針を、通常側の古い記憶が上書きする状態。</blockquote>
-
-  <a href="https://www.icloud.com/shortcuts/e0f4a39926ff4a33891de188a63c0bdf">See the iPhone Shortcut that merges Markdown files</a>
+  <a href="https://github.com/chrissotraidis/dighouse#benchmarks">See the survey workflow and blind tests</a>
 
 - <a id="case-renaissance-letter"></a><strong>Read a 1466 letter using a cipher key Gemini found in the archives</strong> · 2026-11-18 · <a href="https://x.com/fofrAI/status/2122745728359403942">@fofrAI</a><br>The viewer puts each symbol beside the original manuscript and the matching entry in the key.
 
@@ -180,7 +159,7 @@
 
 ## Software & evaluation
 
-- <a id="case-preview-scenarios"></a><strong>Use the same app scenario in Xcode Canvas and Swift Testing</strong> · 2026-12-07 · <a href="https://x.com/LeviLeiDev/status/2129718843320774709">@LeviLeiDev</a><br>Lei had an agent create isolated fixtures for 40 app scenarios. A screenshot exposed a rendering bug, and running the same scenarios as tests exposed a keyboard focus regression in the fix.
+- <a id="case-preview-scenarios"></a><strong>Use the same app scenario in Xcode Canvas and Swift Testing</strong> · 2026-12-07 · <a href="https://x.com/LeviLeiDev/status/2129718843320774709">@LeviLeiDev</a><br>One agent-built fixture can power both a live preview and its regression test. Lei reports that a screenshot exposed a rendering bug, then the same scenarios uncovered a keyboard focus regression in the fix.
 
   <img src="https://levi-blog.pages.dev/images/structured-previews-scenario-passed.png" alt="A live editor preview beside a panel reporting five passing assertions" width="448">
 
@@ -226,10 +205,6 @@
 
   <a href="https://ishanr.ai/writing/cities-skylines-ai/">See the bridge preview and how the agents used it</a>
 
-- <a id="case-robot-fixture"></a><strong>Give Claude a factory assembly job and a robot arm</strong> · 2026-11-15 · <a href="https://x.com/DrJoyee/status/2121802576572420351">@DrJoyee</a><br>The team says Claude wrote the arm’s program without a task demonstration. The video shows it plugging in the connector and closing the lid.
-
-  https://github.com/user-attachments/assets/4e1ab2cd-b6e2-4c56-8671-5e7eb6695254
-
 ## Everyday life
 
 - <a id="case-sheep-gate"></a><strong>Give Claude the night shift at the sheep pen</strong> · 2026-11-20 · <a href="https://x.com/tlrobinson/status/2123594585503068273">@tlrobinson</a><br>Claude watches the camera, dispenses feed and operates the gate. The owner says it tries again when a sheep slips back out.
@@ -247,6 +222,6 @@
 
 ## Contribute
 
-Seen an experiment that made you think, “I could use AI for that”? [Share the case](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml). Link the author’s X post from the past two weeks and show what worked or broke. For a rerun, link the entry and show what changed. Cases stay listed for three months from the original post.
+Seen an experiment that made you think, “I could use AI for that”? [Share the case](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml). Link the author’s X post from the past two weeks. Show the new use or workflow with a demo, a comparison, or a specific failure. For a rerun, link the entry and show what changed. Cases stay listed for three months from the original post.
 
 [Suggest a correction](https://github.com/wzhang35/awesome-insane-prompts/issues/new) · [Case data](data/cases.json)
