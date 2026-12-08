@@ -365,27 +365,6 @@
     }
   },
   {
-    "id": "video-edit-by-example",
-    "group": "explain",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@leaf_sanren",
-    "source_language": "zh",
-    "source_date": "2026-12-01",
-    "added_on": "2026-12-03",
-    "url": "https://x.com/leaf_sanren/status/2127723096878748133",
-    "title": "Cut a talking-head video using one reference clip",
-    "significance": "Gemini matched the reference’s rhythm. In its own cut, it spotted a stamp covering the speaker’s eyes and moved it.",
-    "summary": "The author supplied the raw footage and a magazine-style reference. Gemini sampled frames from its first edit, spotted the misplaced red stamp and rendered the 18-second cut again.",
-    "result": {
-      "url": "https://x.com/leaf_sanren/status/2127723096878748133",
-      "label": "Watch the demonstration",
-      "video": "https://video.twimg.com/amplify_video/2127721723898605568/vid/avc1/720x1280/lb-AIvt38dxc3p7s.mp4?tag=29",
-      "video_seconds": 18,
-      "github_video": "https://github.com/user-attachments/assets/b16a6720-bbd6-41f5-8c4b-dbbe9f8f61e8"
-    }
-  },
-  {
     "id": "pop-up-poems",
     "group": "explain",
     "task": "learn",

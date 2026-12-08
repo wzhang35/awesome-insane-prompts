@@ -182,12 +182,11 @@ def html_link(label, url):
     return f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
 
 
-def image_link(result, target, width, *, align_right=False):
+def image_tag(result, width, *, align_right=False):
     image = escape(result["image"], quote=True)
     alt = escape(result.get("alt", result["label"]), quote=True)
-    target = escape(target, quote=True)
     alignment = ' align="right"' if align_right else ""
-    return f'<a href="{target}"><img src="{image}" alt="{alt}" width="{width}"{alignment}></a>'
+    return f'<img src="{image}" alt="{alt}" width="{width}"{alignment}>'
 
 
 def source_credit(record):
@@ -212,21 +211,24 @@ def case_item(case):
     significance = case.get("significance", case["summary"])
     result = case.get("result", {})
     video = result.get("video")
+    image = result.get("image") if not video else None
+    result_url = result.get("url")
+    image_source = result.get("image_link", result_url) if image else None
+    original_photos = case["url"] + "/photo/"
     lines = [lead + escape(significance), ""]
     if result.get("github_video"):
         # GitHub turns an attachment URL in its own paragraph into a video player.
         lines += ["  " + result["github_video"], ""]
     elif video:
         lines += ["  " + html_link("Watch the original video", video), ""]
-    elif "image" in result:
-        target = result.get("image_link", result["url"])
+    elif image:
         width = result.get("image_width", 448)
-        lines += ["  " + image_link(result, target, width), ""]
+        lines += ["  " + image_tag(result, width), ""]
     elif result.get("quote"):
         lines += [f'  <blockquote>{escape(result["quote"])}</blockquote>', ""]
-    preview_target = video or (result.get("image_link", result.get("url")) if "image" in result else None)
-    if result and result["url"] not in {preview_target, case["url"]}:
-        lines += ["  " + html_link(result["label"], result["url"]), ""]
+    if result_url and result_url not in {video, image, case["url"]}:
+        if result_url != image_source or not result_url.startswith(original_photos):
+            lines += ["  " + html_link(result["label"], result_url), ""]
     details = []
     disclosure = "Case notes"
     if case.get("followup"):
@@ -243,6 +245,9 @@ def case_item(case):
         link = case["followup"]
         link_label = "Read the follow-up" if disclosure == link["label"] else link["label"]
         details.append(f'<p>{html_link(link_label, link["url"])}</p>')
+    if image_source and image_source not in {image, result_url, case["url"]}:
+        if not image_source.startswith(original_photos):
+            details.append(f'<p>{html_link("See the source of this image", image_source)}</p>')
     for report in case.get("reuse", []):
         credit = source_credit(report)
         more = " · " + html_link(report.get("result_label", "Open result"), report["result_url"]) if "result_url" in report else ""
@@ -278,7 +283,7 @@ def featured_cases(cases):
     lines = []
     preview = next((case for case in featured if "image" in case.get("result", {})), None)
     if preview:
-        lines += [image_link(preview["result"], f'#case-{preview["id"]}', "23%", align_right=True), ""]
+        lines += [image_tag(preview["result"], "23%", align_right=True), ""]
     for case in featured:
         title = FEATURED_CASES.get(case["id"], case["title"])
         lines.append("- " + html_link(title, f'#case-{case["id"]}'))

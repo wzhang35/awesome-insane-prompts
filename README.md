@@ -2,7 +2,7 @@
 
 **Find a new way to use AI.** See what people tried and how it turned out, with demos and original posts.
 
-<a href="#case-brick-builder"><img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="23%" align="right"></a>
+<img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="23%" align="right">
 
 - <a href="#case-brick-builder">Have Claude build a LEGO flower market</a>
 - <a href="#case-paper-sentence-mining">Turn a book page photo into a vocabulary card</a>
@@ -29,7 +29,7 @@
 
 - <a id="case-style-json"></a><strong>Carry an image style to a new subject with a written spec</strong> · 2026-12-06 · <a href="https://x.com/kajaykumarr_/status/2129497321083974062">@kajaykumarr_</a><br>In AKR’s 48-image Seedream 5.5 test, the JSON style spec passed 12/12 on the author’s rubric. The reference image passed 9/12, combining the two passed 11/12, and a one-line description passed 0/12.
 
-  <a href="https://x.com/kajaykumarr_/status/2129497321083974062/photo/1"><img src="https://pbs.twimg.com/media/HY1-dd0akAAI75A?format=jpg&amp;name=medium" alt="A halftone temple reference and a generated lighthouse beside the pass counts for four methods" width="448"></a>
+  <img src="https://pbs.twimg.com/media/HY1-dd0akAAI75A?format=jpg&amp;name=medium" alt="A halftone temple reference and a generated lighthouse beside the pass counts for four methods" width="448">
 
   <a href="https://x.com/kajaykumarr_/status/2129498219315143079">See the four prompts and one full comparison grid</a>
 
@@ -42,13 +42,9 @@
 
   </details>
 
-- <a id="case-video-edit-by-example"></a><strong>Cut a talking-head video using one reference clip</strong> · 2026-12-01 · <a href="https://x.com/leaf_sanren/status/2127723096878748133">@leaf_sanren</a><br>Gemini matched the reference’s rhythm. In its own cut, it spotted a stamp covering the speaker’s eyes and moved it.
-
-  https://github.com/user-attachments/assets/b16a6720-bbd6-41f5-8c4b-dbbe9f8f61e8
-
 - <a id="case-game-map-palette"></a><strong>Redraw your city in the colors of GTA VI</strong> · 2026-11-29 · <a href="https://x.com/juliusgehrig/status/2127043937592611280">@juliusgehrig</a><br>Gehrig asked Claude to sample a game map screenshot and apply its colors to OpenStreetMap data. His chart assigns 13 colors to features such as streets, rooftops and deep water.
 
-  <a href="https://x.com/juliusgehrig/status/2127043937592611280/photo/1"><img src="https://pbs.twimg.com/media/HYTHLqSW4AAFFEA?format=jpg&amp;name=900x900" alt="A map of central Berlin with turquoise water, green parks and blue rooftops" width="448"></a>
+  <img src="https://pbs.twimg.com/media/HYTHLqSW4AAFFEA?format=jpg&amp;name=900x900" alt="A map of central Berlin with turquoise water, green parks and blue rooftops" width="448">
 
   <a href="https://x.com/juliusgehrig/status/2127072265699262902/photo/1">See the 13 colors and their hex codes</a>
 
@@ -81,7 +77,7 @@
 
 - <a id="case-classroom-feedback"></a><strong>Turn a classroom quiz into an EEG experiment</strong> · 2026-12-02 · <a href="https://x.com/gdrpaul/status/2127824193475797355">@gdrpaul</a><br>Claude Code synced the feedback screen to the EEG clock. The traces shown here are from one student judging real and AI-generated photos.
 
-  <a href="https://x.com/gdrpaul/status/2127824209812611525/photo/1"><img src="https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&amp;name=medium" alt="EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared." width="448"></a>
+  <img src="https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&amp;name=medium" alt="EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared." width="448">
 
   <a href="https://hsmu-quiz.vercel.app/chicken">Play the first task, a game of chicken (Korean)</a>
 
@@ -91,6 +87,8 @@
   <p>The professor says Claude Code built both tasks and marked events on the EEG clock. The driving game produced just one crash in 20 rounds. In a separate photo quiz, the student guessed whether each image was real or AI-generated. The graph groups trials by the feedback the student saw at time zero. This was one session with one student. Confidence and response time also differed between groups.</p>
 
   <p><a href="https://x.com/gdrpaul/status/2127824225323086085">Read the follow-up</a></p>
+
+  <p><a href="https://x.com/gdrpaul/status/2127824209812611525/photo/1">See the source of this image</a></p>
 
   </details>
 
@@ -115,7 +113,7 @@
 
 - <a id="case-paper-sentence-mining"></a><strong>Mine vocabulary from a paper book without losing the sentence</strong> · 2026-11-24 · <a href="https://x.com/loomnoo/status/2125115911166148776">@loomnoo</a><br>A Claude-built phone prototype turns a photographed Japanese page into a vocabulary card with the word, the sentence it came from and a crop of the page.
 
-  <a href="https://x.com/loomnoo/status/2125115911166148776/photo/2"><img src="https://pbs.twimg.com/media/HX3s01NXMAAV_-y?format=jpg&amp;name=medium" alt="A saved vocabulary card containing a photo crop, a Japanese sentence and a definition" width="288"></a>
+  <img src="https://pbs.twimg.com/media/HX3s01NXMAAV_-y?format=jpg&amp;name=medium" alt="A saved vocabulary card containing a photo crop, a Japanese sentence and a definition" width="288">
 
   <a href="https://x.com/loomnoo/status/2125115911166148776/photo/1">See the photographed page and lookup</a>
 
@@ -167,7 +165,9 @@
 
 - <a id="case-renaissance-letter"></a><strong>Read a 1466 letter using a cipher key Gemini found in the archives</strong> · 2026-11-18 · <a href="https://x.com/fofrAI/status/2122745728359403942">@fofrAI</a><br>The viewer puts each symbol beside the original manuscript and the matching entry in the key.
 
-  <a href="https://www.fofr.ai/bianco-1466-cipher/inspect"><img src="https://pbs.twimg.com/media/HXbAdqNX0AAy2sq.jpg?name=medium" alt="A word from the manuscript opened beside the historical key, with the matching symbols highlighted" width="448"></a>
+  <img src="https://pbs.twimg.com/media/HXbAdqNX0AAy2sq.jpg?name=medium" alt="A word from the manuscript opened beside the historical key, with the matching symbols highlighted" width="448">
+
+  <a href="https://www.fofr.ai/bianco-1466-cipher/inspect">Inspect the manuscript</a>
 
   <details>
   <summary>How to read a word against the key</summary>
@@ -182,13 +182,13 @@
 
 - <a id="case-preview-scenarios"></a><strong>Use the same app scenario in Xcode Canvas and Swift Testing</strong> · 2026-12-07 · <a href="https://x.com/LeviLeiDev/status/2129718843320774709">@LeviLeiDev</a><br>Lei had an agent create isolated fixtures for 40 app scenarios. A screenshot exposed a rendering bug, and running the same scenarios as tests exposed a keyboard focus regression in the fix.
 
-  <a href="https://levi-blog.pages.dev/images/structured-previews-scenario-passed.png"><img src="https://levi-blog.pages.dev/images/structured-previews-scenario-passed.png" alt="A live editor preview beside a panel reporting five passing assertions" width="448"></a>
+  <img src="https://levi-blog.pages.dev/images/structured-previews-scenario-passed.png" alt="A live editor preview beside a panel reporting five passing assertions" width="448">
 
   <a href="https://levi-blog.pages.dev/blog/structured-previews-unit-tests-en/">See the Swift code and preview layouts</a>
 
 - <a id="case-brick-builder"></a><strong>Have Claude write a 3D brick editor, then build with it</strong> · 2026-12-05 · <a href="https://x.com/maxiujun/status/2128977075709390999">@maxiujun</a><br>Ma says he gave Claude Code its own brick editor and asked it to design a digital flower market from four copies of the same LEGO set. The pictured model is the result he shared.
 
-  <a href="https://x.com/maxiujun/status/2122027197066285526"><img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="448"></a>
+  <img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="448">
 
   <a href="https://app.brickbench.app/">Try the brick editor</a>
 
@@ -198,6 +198,8 @@
   <p>Ma’s earlier build post identifies the set as Creative Flower Shop (42693) and reports about an hour of work. A separate Garden cottage demo shows Claude using the user’s selection and camera view before and after repainting 23 roof bricks. The placement tool reports why a brick won’t fit.</p>
 
   <p><a href="https://brickbench.app/agents/">Read the follow-up</a></p>
+
+  <p><a href="https://x.com/maxiujun/status/2122027197066285526">See the source of this image</a></p>
 
   </details>
 
@@ -232,7 +234,7 @@
 
 - <a id="case-sheep-gate"></a><strong>Give Claude the night shift at the sheep pen</strong> · 2026-11-20 · <a href="https://x.com/tlrobinson/status/2123594585503068273">@tlrobinson</a><br>Claude watches the camera, dispenses feed and operates the gate. The owner says it tries again when a sheep slips back out.
 
-  <a href="https://x.com/tlrobinson/status/2123594585503068273/photo/1"><img src="https://pbs.twimg.com/media/HXiFUWLa4AALoS-.jpg?name=medium" alt="The owner’s camera log showing sheep at the enclosure and Claude’s checks on the gate" width="240"></a>
+  <img src="https://pbs.twimg.com/media/HXiFUWLa4AALoS-.jpg?name=medium" alt="The owner’s camera log showing sheep at the enclosure and Claude’s checks on the gate" width="240">
 
   <details>
   <summary>What happens when a sheep walks back out</summary>
