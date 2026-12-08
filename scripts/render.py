@@ -20,8 +20,8 @@ TASKS = {
     "life": "Everyday life",
 }
 FEATURED_CASES = {
-    "brick-builder": "Build a LEGO flower market in a Claude-made editor",
-    "paper-sentence-mining": "Turn a book photo into a vocabulary card",
+    "brick-builder": "Have Claude build a LEGO flower market",
+    "paper-sentence-mining": "Turn a book page photo into a vocabulary card",
     "sheep-gate": "Give Claude the night shift at a sheep pen",
 }
 GROUPS = {
@@ -278,7 +278,7 @@ def featured_cases(cases):
     lines = []
     preview = next((case for case in featured if "image" in case.get("result", {})), None)
     if preview:
-        lines += [image_link(preview["result"], f'#case-{preview["id"]}', 192, align_right=True), ""]
+        lines += [image_link(preview["result"], f'#case-{preview["id"]}', "23%", align_right=True), ""]
     for case in featured:
         title = FEATURED_CASES.get(case["id"], case["title"])
         lines.append("- " + html_link(title, f'#case-{case["id"]}'))

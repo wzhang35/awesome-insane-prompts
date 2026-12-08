@@ -2,10 +2,10 @@
 
 **Find a new way to use AI.** See what people tried and how it turned out, with demos and original posts.
 
-<a href="#case-brick-builder"><img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="192" align="right"></a>
+<a href="#case-brick-builder"><img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="23%" align="right"></a>
 
-- <a href="#case-brick-builder">Build a LEGO flower market in a Claude-made editor</a>
-- <a href="#case-paper-sentence-mining">Turn a book photo into a vocabulary card</a>
+- <a href="#case-brick-builder">Have Claude build a LEGO flower market</a>
+- <a href="#case-paper-sentence-mining">Turn a book page photo into a vocabulary card</a>
 - <a href="#case-sheep-gate">Give Claude the night shift at a sheep pen</a>
 
 **[Browse all cases](#cases)** · [Creative work](#creative-work) · [Learning & teaching](#learning--teaching) · [Product & knowledge work](#product--knowledge-work) · [Software & evaluation](#software--evaluation) · [Everyday life](#everyday-life)
