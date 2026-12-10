@@ -1,5 +1,54 @@
 [
   {
+    "id": "poster-to-editable-layers",
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@linlin454136",
+    "source_language": "zh",
+    "source_date": "2026-12-10",
+    "added_on": "2026-12-10",
+    "url": "https://x.com/linlin454136/status/2130738282782969989",
+    "title": "Turn a flat poster into editable artwork and text",
+    "significance": "The author imported a burger poster into Google Flow’s SVG Editor. The screenshot shows separate burger, background and banner layers, with the Chinese headline selected as editable text.",
+    "summary": "Import the poster using Add Image in the SVG Editor. Keeping the copy as text lets you change a price, font or language while keeping the rest of the artwork. The SVG Editor requires a paid Google AI plan.",
+    "result": {
+      "url": "https://support.google.com/flow/answer/16729550?hl=en-0",
+      "label": "Find the SVG Editor in Flow Tools",
+      "image": "https://pbs.twimg.com/media/HZHnKzUasAAjW6w?format=jpg&name=medium",
+      "image_link": "https://x.com/linlin454136/status/2130738282782969989/photo/2",
+      "alt": "Burger poster with a selected Chinese headline, a layer tree, and text and font controls"
+    },
+    "followup": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "label": "How the flat poster becomes editable"
+    }
+  },
+  {
+    "id": "paper-claim-verification",
+    "group": "explain",
+    "task": "work",
+    "evidence": "artifact",
+    "author": "@CommunismHaruh1",
+    "source_language": "zh",
+    "source_date": "2026-12-09",
+    "added_on": "2026-12-10",
+    "url": "https://x.com/CommunismHaruh1/status/2130687171107668111",
+    "title": "Cross-check a paper’s claims against its code",
+    "significance": "In the PaperDoctor demo highlighted by @CommunismHaruh1, a paper says a model replays examples every 10 training steps. The review flags a default config that says every step and points to the lines the author needs to check.",
+    "summary": "Kevin Qinghong Lin and colleagues show the paper passage, config and suggested edit side by side. A run-specific override could explain the difference, so the example is flagged as a warning. The workflow reserves experiment reruns for priority claims with the author’s approval.",
+    "result": {
+      "url": "https://paperdoctor.github.io/#interface",
+      "label": "See the authors’ diagnostic report example",
+      "image": "https://paperdoctor.github.io/assets/interface.png",
+      "alt": "PaperDoctor highlights the paper’s replay schedule next to the default config and a warning about a possible experiment override"
+    },
+    "followup": {
+      "url": "https://github.com/QinghongLin/paperdoctor",
+      "label": "Read the authors’ verification and rerun workflow"
+    }
+  },
+  {
     "id": "creature-geometry-spec",
     "group": "make",
     "task": "create",

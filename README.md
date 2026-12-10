@@ -14,6 +14,21 @@
 
 ## Creative work
 
+- <a id="case-poster-to-editable-layers"></a><strong>Turn a flat poster into editable artwork and text</strong> · 2026-12-10 · <a href="https://x.com/linlin454136/status/2130738282782969989">@linlin454136</a><br>The author imported a burger poster into Google Flow’s SVG Editor. The screenshot shows separate burger, background and banner layers, with the Chinese headline selected as editable text.
+
+  <img src="https://pbs.twimg.com/media/HZHnKzUasAAjW6w?format=jpg&amp;name=medium" alt="Burger poster with a selected Chinese headline, a layer tree, and text and font controls" width="448">
+
+  <a href="https://support.google.com/flow/answer/16729550?hl=en-0">Find the SVG Editor in Flow Tools</a>
+
+  <details>
+  <summary>How the flat poster becomes editable</summary>
+
+  <p>Import the poster using Add Image in the SVG Editor. Keeping the copy as text lets you change a price, font or language while keeping the rest of the artwork. The SVG Editor requires a paid Google AI plan.</p>
+
+  <p><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-creature-geometry-spec"></a><strong>Reverse-engineer a creature video into a reusable 3D spec</strong> · 2026-12-06 · <a href="https://x.com/MinLiBuilds/status/2129599511073116492">@MinLiBuilds</a><br>Claude turned a fictional jellyfish clip into rules for a pulsing surface with ruffles and branching tentacles attached. Two models built visibly different Three.js animations from the same spec.
 
   https://github.com/user-attachments/assets/731eb706-fa39-4729-9a57-5c044786577a
@@ -127,6 +142,21 @@
   </details>
 
 ## Product & knowledge work
+
+- <a id="case-paper-claim-verification"></a><strong>Cross-check a paper’s claims against its code</strong> · 2026-12-09 · <a href="https://x.com/CommunismHaruh1/status/2130687171107668111">@CommunismHaruh1</a><br>In the PaperDoctor demo highlighted by @CommunismHaruh1, a paper says a model replays examples every 10 training steps. The review flags a default config that says every step and points to the lines the author needs to check.
+
+  <img src="https://paperdoctor.github.io/assets/interface.png" alt="PaperDoctor highlights the paper’s replay schedule next to the default config and a warning about a possible experiment override" width="448">
+
+  <a href="https://paperdoctor.github.io/#interface">See the authors’ diagnostic report example</a>
+
+  <details>
+  <summary>Read the authors’ verification and rerun workflow</summary>
+
+  <p>Kevin Qinghong Lin and colleagues show the paper passage, config and suggested edit side by side. A run-specific override could explain the difference, so the example is flagged as a warning. The workflow reserves experiment reruns for priority claims with the author’s approval.</p>
+
+  <p><a href="https://github.com/QinghongLin/paperdoctor">Read the follow-up</a></p>
+
+  </details>
 
 - <a id="case-census-game-map"></a><strong>Turn the US economy into a Civilization map</strong> · 2026-11-26 · <a href="https://x.com/karpathy/status/2125779541952246039">@karpathy</a><br>Gold represents GDP, and each city’s districts reflect the industries that are actually there.
 
