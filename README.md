@@ -143,6 +143,21 @@
 
 ## Product & knowledge work
 
+- <a id="case-microscope-data-reconstruction"></a><strong>Have a coding agent build its own microscope analysis tools</strong> · 2026-12-11 · <a href="https://x.com/OpenAI/status/2131129311134650805">@OpenAI</a><br>In one run reported by OpenAI and Ligo Biosciences, GPT-6.2 Astra wrote its own analysis code and turned raw recordings of a 20S proteasome into a 2.2 Å density map, matching the reported expert resolution.
+
+  <img src="https://images.ctfassets.net/kftzwdyauwt9/75kP6Y6ctX0WZWuiOG3ULt/a1d38891b45786b707f6c91d57535d1b/cryo-em-resolution-matched-type-desktop-light.png?w=3840&amp;q=90&amp;fm=webp" alt="Scatter plot comparing agent and expert map resolutions, with a diagonal indicating equal resolution" width="448">
+
+  <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/#results">See the benchmark results</a>
+
+  <details>
+  <summary>See what the agent reconstructed and where it fell short</summary>
+
+  <p>The agent used intermediate outputs to guide its analysis. The benchmark plot compares the final maps with expert references. Some are close to the reference while others miss by a wide margin. The authors report that early decisions sometimes degraded the result.</p>
+
+  <p><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-paper-claim-verification"></a><strong>Cross-check a paper’s claims against its code</strong> · 2026-12-09 · <a href="https://x.com/CommunismHaruh1/status/2130687171107668111">@CommunismHaruh1</a><br>In the PaperDoctor demo highlighted by @CommunismHaruh1, a paper says a model replays examples every 10 training steps. The review flags a default config that says every step and points to the lines the author needs to check.
 
   <img src="https://paperdoctor.github.io/assets/interface.png" alt="PaperDoctor highlights the paper’s replay schedule next to the default config and a warning about a possible experiment override" width="448">

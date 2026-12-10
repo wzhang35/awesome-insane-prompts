@@ -1,5 +1,29 @@
 [
   {
+    "id": "microscope-data-reconstruction",
+    "group": "make",
+    "task": "work",
+    "evidence": "artifact",
+    "author": "@OpenAI",
+    "source_language": "en",
+    "source_date": "2026-12-11",
+    "added_on": "2026-12-11",
+    "url": "https://x.com/OpenAI/status/2131129311134650805",
+    "title": "Have a coding agent build its own microscope analysis tools",
+    "significance": "In one run reported by OpenAI and Ligo Biosciences, GPT-6.2 Astra wrote its own analysis code and turned raw recordings of a 20S proteasome into a 2.2 Å density map, matching the reported expert resolution.",
+    "summary": "The agent used intermediate outputs to guide its analysis. The benchmark plot compares the final maps with expert references. Some are close to the reference while others miss by a wide margin. The authors report that early decisions sometimes degraded the result.",
+    "result": {
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/#results",
+      "label": "See the benchmark results",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/75kP6Y6ctX0WZWuiOG3ULt/a1d38891b45786b707f6c91d57535d1b/cryo-em-resolution-matched-type-desktop-light.png?w=3840&q=90&fm=webp",
+      "alt": "Scatter plot comparing agent and expert map resolutions, with a diagonal indicating equal resolution"
+    },
+    "followup": {
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "label": "See what the agent reconstructed and where it fell short"
+    }
+  },
+  {
     "id": "poster-to-editable-layers",
     "group": "make",
     "task": "create",
