@@ -14,6 +14,21 @@
 
 ## Creative work
 
+- <a id="case-compose-ai-bouquets"></a><strong>Paint flowers once and assemble every bouquet in the browser</strong> · 2026-12-10 · <a href="https://x.com/gefei55/status/2131052653723660760">@gefei55</a><br>The maker reuses AI-painted flowers and vases for every bouquet. When stems appeared in front of the glass, the team measured each vase opening and drew the stems between the back and front layers.
+
+  <img src="https://img.decoratemycake.com/s_6c206g0y6t4b1w/blog-flowers-07-vase-mouth-final.7c6725c550.webp" alt="Four painted flower arrangements with their stems passing behind the front lip of each vase" width="448">
+
+  <a href="https://decoratemycake.com/flowers">Try the bouquet maker</a>
+
+  <details>
+  <summary>See the failed versions and the vase fix</summary>
+
+  <p>The build log shows the misplaced stems and the corrected bouquets. A fixed set of artwork gives friends flowers they can arrange and share without a new image generation for each bouquet.</p>
+
+  <p><a href="https://decoratemycake.com/blog/how-we-made-the-flower-bouquet">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-poster-to-editable-layers"></a><strong>Turn a flat poster into editable artwork and text</strong> · 2026-12-10 · <a href="https://x.com/linlin454136/status/2130738282782969989">@linlin454136</a><br>The author imported a burger poster into Google Flow’s SVG Editor. The screenshot shows separate burger, background and banner layers, with the Chinese headline selected as editable text.
 
   <img src="https://pbs.twimg.com/media/HZHnKzUasAAjW6w?format=jpg&amp;name=medium" alt="Burger poster with a selected Chinese headline, a layer tree, and text and font controls" width="448">
@@ -143,6 +158,21 @@
 
 ## Product & knowledge work
 
+- <a id="case-adaptive-ai-interviews"></a><strong>Give a large survey an interviewer that can ask follow-up questions</strong> · 2026-12-11 · <a href="https://x.com/AnthropicAI/status/2131077830750732795">@AnthropicAI</a><br>Claude asked tailored follow-up questions in Anthropic’s study. The researchers revised its suggested categories by hand and published 187,098 interviews that participants agreed to share.
+
+  <img src="https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png" alt="Illustrated cover for Anthropic’s Your Thoughts on AI study" width="448">
+
+  <a href="https://institute.anthropic.com/your-thoughts-on-ai/">Explore the findings and public interviews</a>
+
+  <details>
+  <summary>Read how interviews were collected and analysed</summary>
+
+  <p>Start with the same core questions and let the interviewer probe each person’s answers. Readers can inspect the interviews behind the findings. Participants volunteered from Claude’s user base, which limits what the results say about the wider public.</p>
+
+  <p><a href="https://institute.anthropic.com/your-thoughts-on-ai/about/">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-microscope-data-reconstruction"></a><strong>Have a coding agent build its own microscope analysis tools</strong> · 2026-12-11 · <a href="https://x.com/OpenAI/status/2131129311134650805">@OpenAI</a><br>In one run reported by OpenAI and Ligo Biosciences, GPT-6.2 Astra wrote its own analysis code and turned raw recordings of a 20S proteasome into a 2.2 Å density map, matching the reported expert resolution.
 
   <img src="https://images.ctfassets.net/kftzwdyauwt9/75kP6Y6ctX0WZWuiOG3ULt/a1d38891b45786b707f6c91d57535d1b/cryo-em-resolution-matched-type-desktop-light.png?w=3840&amp;q=90&amp;fm=webp" alt="Scatter plot comparing agent and expert map resolutions, with a diagonal indicating equal resolution" width="448">
@@ -203,6 +233,21 @@
   </details>
 
 ## Software & evaluation
+
+- <a id="case-scroll-animation-checkpoints"></a><strong>Check a scroll animation at five positions on desktop and phone</strong> · 2026-12-09 · <a href="https://x.com/amananimates/status/2130557239794794876">@amananimates</a><br>Scrolltide gives Claude the source of working examples and a script that takes screenshots at 0%, 25%, 50%, 75% and 100% scroll. Matching shots flag stages that may have stopped moving.
+
+  <img src="https://raw.githubusercontent.com/scrolltide/ai-studio-skill/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/docs/free-shelf.jpg" alt="A grid of nine Scrolltide websites included as starting examples" width="448">
+
+  <a href="https://github.com/scrolltide/ai-studio-skill">See the examples and source code</a>
+
+  <details>
+  <summary>Read the scroll checkpoint script</summary>
+
+  <p>The published examples include a 481-frame storefront animation driven by scrolling. The script also checks for horizontal overflow and broken assets, so the agent has concrete issues to investigate before handoff.</p>
+
+  <p><a href="https://github.com/scrolltide/ai-studio-skill/blob/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/skills/scrolltide-ai-studio/scripts/scrollshot.mjs">Read the follow-up</a></p>
+
+  </details>
 
 - <a id="case-preview-scenarios"></a><strong>Use the same app scenario in Xcode Canvas and Swift Testing</strong> · 2026-12-07 · <a href="https://x.com/LeviLeiDev/status/2129718843320774709">@LeviLeiDev</a><br>One agent-built fixture can power both a live preview and its regression test. Lei reports that a screenshot exposed a rendering bug, then the same scenarios uncovered a keyboard focus regression in the fix.
 

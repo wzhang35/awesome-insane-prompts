@@ -1,5 +1,77 @@
 [
   {
+    "id": "adaptive-ai-interviews",
+    "group": "ask",
+    "task": "work",
+    "evidence": "artifact",
+    "author": "@AnthropicAI",
+    "source_language": "en",
+    "source_date": "2026-12-11",
+    "added_on": "2026-12-11",
+    "url": "https://x.com/AnthropicAI/status/2131077830750732795",
+    "title": "Give a large survey an interviewer that can ask follow-up questions",
+    "significance": "Claude asked tailored follow-up questions in Anthropic’s study. The researchers revised its suggested categories by hand and published 187,098 interviews that participants agreed to share.",
+    "summary": "Start with the same core questions and let the interviewer probe each person’s answers. Readers can inspect the interviews behind the findings. Participants volunteered from Claude’s user base, which limits what the results say about the wider public.",
+    "result": {
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "label": "Explore the findings and public interviews",
+      "image": "https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png",
+      "alt": "Illustrated cover for Anthropic’s Your Thoughts on AI study"
+    },
+    "followup": {
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/",
+      "label": "Read how interviews were collected and analysed"
+    }
+  },
+  {
+    "id": "compose-ai-bouquets",
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@gefei55",
+    "source_language": "zh",
+    "source_date": "2026-12-10",
+    "added_on": "2026-12-11",
+    "url": "https://x.com/gefei55/status/2131052653723660760",
+    "title": "Paint flowers once and assemble every bouquet in the browser",
+    "significance": "The maker reuses AI-painted flowers and vases for every bouquet. When stems appeared in front of the glass, the team measured each vase opening and drew the stems between the back and front layers.",
+    "summary": "The build log shows the misplaced stems and the corrected bouquets. A fixed set of artwork gives friends flowers they can arrange and share without a new image generation for each bouquet.",
+    "result": {
+      "url": "https://decoratemycake.com/flowers",
+      "label": "Try the bouquet maker",
+      "image": "https://img.decoratemycake.com/s_6c206g0y6t4b1w/blog-flowers-07-vase-mouth-final.7c6725c550.webp",
+      "alt": "Four painted flower arrangements with their stems passing behind the front lip of each vase"
+    },
+    "followup": {
+      "url": "https://decoratemycake.com/blog/how-we-made-the-flower-bouquet",
+      "label": "See the failed versions and the vase fix"
+    }
+  },
+  {
+    "id": "scroll-animation-checkpoints",
+    "group": "make",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@amananimates",
+    "source_language": "en",
+    "source_date": "2026-12-09",
+    "added_on": "2026-12-11",
+    "url": "https://x.com/amananimates/status/2130557239794794876",
+    "title": "Check a scroll animation at five positions on desktop and phone",
+    "significance": "Scrolltide gives Claude the source of working examples and a script that takes screenshots at 0%, 25%, 50%, 75% and 100% scroll. Matching shots flag stages that may have stopped moving.",
+    "summary": "The published examples include a 481-frame storefront animation driven by scrolling. The script also checks for horizontal overflow and broken assets, so the agent has concrete issues to investigate before handoff.",
+    "result": {
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "label": "See the examples and source code",
+      "image": "https://raw.githubusercontent.com/scrolltide/ai-studio-skill/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/docs/free-shelf.jpg",
+      "alt": "A grid of nine Scrolltide websites included as starting examples"
+    },
+    "followup": {
+      "url": "https://github.com/scrolltide/ai-studio-skill/blob/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/skills/scrolltide-ai-studio/scripts/scrollshot.mjs",
+      "label": "Read the scroll checkpoint script"
+    }
+  },
+  {
     "id": "microscope-data-reconstruction",
     "group": "make",
     "task": "work",
