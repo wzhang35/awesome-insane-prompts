@@ -249,12 +249,6 @@
 
   </details>
 
-- <a id="case-preview-scenarios"></a><strong>Use the same app scenario in Xcode Canvas and Swift Testing</strong> · 2026-12-07 · <a href="https://x.com/LeviLeiDev/status/2129718843320774709">@LeviLeiDev</a><br>One agent-built fixture can power both a live preview and its regression test. Lei reports that a screenshot exposed a rendering bug, then the same scenarios uncovered a keyboard focus regression in the fix.
-
-  <img src="https://levi-blog.pages.dev/images/structured-previews-scenario-passed.png" alt="A live editor preview beside a panel reporting five passing assertions" width="448">
-
-  <a href="https://levi-blog.pages.dev/blog/structured-previews-unit-tests-en/">See the Swift code and preview layouts</a>
-
 - <a id="case-brick-builder"></a><strong>Have Claude write a 3D brick editor, then build with it</strong> · 2026-12-05 · <a href="https://x.com/maxiujun/status/2128977075709390999">@maxiujun</a><br>Ma says he gave Claude Code its own brick editor and asked it to design a digital flower market from four copies of the same LEGO set. The pictured model is the result he shared.
 
   <img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="448">
