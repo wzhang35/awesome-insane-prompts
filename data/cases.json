@@ -1,5 +1,29 @@
 [
   {
+    "id": "ancient-atlas-id-audit",
+    "group": "explain",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@BenchStack",
+    "source_language": "en",
+    "source_date": "2026-12-11",
+    "added_on": "2026-12-12",
+    "url": "https://x.com/BenchStack/status/2131202616873099555",
+    "title": "Check where an AI-generated database ID actually points",
+    "significance": "In the atlas maker’s audit, all 47 AI-suggested place IDs returned HTTP 200. Comparing the returned place names caught 14 wrong matches, including a one-digit error that put Tyre at Tricomia.",
+    "summary": "The public atlas now takes a place name and year from the AI and looks up the coordinates in its own gazetteer. Open the Carnuntum example to see the pin and its database record.",
+    "result": {
+      "url": "https://mare-nostrum-atlas.pages.dev/?year=172CE&place=Carnuntum",
+      "label": "Open the atlas at Carnuntum in 172 CE",
+      "image": "https://pbs.twimg.com/media/HZONdQGaMAAJdTY?format=jpg&name=medium",
+      "alt": "The author’s audit map shows mistaken AI-suggested locations and their corrected pins"
+    },
+    "followup": {
+      "url": "https://mare-nostrum-atlas.pages.dev/llms.txt",
+      "label": "See how the atlas accepts place names and dates"
+    }
+  },
+  {
     "id": "adaptive-ai-interviews",
     "group": "ask",
     "task": "work",

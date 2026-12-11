@@ -234,6 +234,21 @@
 
 ## Software & evaluation
 
+- <a id="case-ancient-atlas-id-audit"></a><strong>Check where an AI-generated database ID actually points</strong> · 2026-12-11 · <a href="https://x.com/BenchStack/status/2131202616873099555">@BenchStack</a><br>In the atlas maker’s audit, all 47 AI-suggested place IDs returned HTTP 200. Comparing the returned place names caught 14 wrong matches, including a one-digit error that put Tyre at Tricomia.
+
+  <img src="https://pbs.twimg.com/media/HZONdQGaMAAJdTY?format=jpg&amp;name=medium" alt="The author’s audit map shows mistaken AI-suggested locations and their corrected pins" width="448">
+
+  <a href="https://mare-nostrum-atlas.pages.dev/?year=172CE&amp;place=Carnuntum">Open the atlas at Carnuntum in 172 CE</a>
+
+  <details>
+  <summary>See how the atlas accepts place names and dates</summary>
+
+  <p>The public atlas now takes a place name and year from the AI and looks up the coordinates in its own gazetteer. Open the Carnuntum example to see the pin and its database record.</p>
+
+  <p><a href="https://mare-nostrum-atlas.pages.dev/llms.txt">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-scroll-animation-checkpoints"></a><strong>Check a scroll animation at five positions on desktop and phone</strong> · 2026-12-09 · <a href="https://x.com/amananimates/status/2130557239794794876">@amananimates</a><br>Scrolltide gives Claude the source of working examples and a script that takes screenshots at 0%, 25%, 50%, 75% and 100% scroll. Matching shots flag stages that may have stopped moving.
 
   <img src="https://raw.githubusercontent.com/scrolltide/ai-studio-skill/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/docs/free-shelf.jpg" alt="A grid of nine Scrolltide websites included as starting examples" width="448">
