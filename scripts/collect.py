@@ -239,7 +239,10 @@ def launch_history(log, day):
 def sgt_time(record, field):
     if not isinstance(record.get(field), str):
         raise ValueError(f"missing Singapore timestamp: {field}")
-    value = datetime.fromisoformat(record[field])
+    stamp = record[field]
+    if field == "search_cutoff_sgt":
+        stamp = stamp.removesuffix(" exclusive")
+    value = datetime.fromisoformat(stamp)
     if value.utcoffset() != timedelta(hours=8):
         raise ValueError(f"{field} must be an ISO Singapore timestamp with +08:00")
     return value
@@ -254,23 +257,63 @@ def retry_after(review):
     return earliest
 
 
-def last_block(history, at, exclude=None):
+def last_block(history, at, exclude=None, attempts=None):
     # An older scheduled date can be run after a newer one. X access always
     # follows wall-clock time, independently of the publication window.
-    blocks = (r for stamp, r in history.items() if stamp != exclude and r.get("x_blocked_at_sgt")
+    blocks = (r for source in (history, attempts or {}) for stamp, r in source.items()
+              if stamp != exclude and r.get("x_blocked_at_sgt")
               and sgt_time(r, "x_blocked_at_sgt") <= at)
     return max(blocks, key=retry_after, default={})
 
 
 def last_cutoff(history, day, started):
-    # Backfills may finish out of order. A later review must not change the
-    # cutoff that was available when this run started.
-    completed = ((sgt_time(r, "checked_at"), r["search_cutoff_sgt"]) for d, r in history.items()
-                 if d != day and r.get("checked_at") and r.get("search_cutoff_sgt"))
-    return max((pair for pair in completed if pair[0] <= started), default=(None, None))[1]
+    # Backfills can finish out of order. Sort by sample time, not by the
+    # last edit of a daily row, and ignore results unavailable at startup.
+    samples = (r for d, r in history.items() if d != day and r.get("status", "complete") == "complete"
+               and r.get("search_cutoff_sgt")
+               and r.get("checked_at") and sgt_time(r, "checked_at") <= started)
+    latest = max(samples, key=lambda r: sgt_time(r, "search_cutoff_sgt"), default={})
+    return latest.get("search_cutoff_sgt")
 
 
-def check_coverage(day, review, history):
+def review_checks(path):
+    samples, attempts = {}, {}
+    if not path.exists():
+        return samples, attempts
+    with sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True) as db:
+        if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='review_checks'").fetchone():
+            for d, kind, data in db.execute("SELECT day,kind,data FROM review_checks"):
+                target = samples if kind == "regular" else attempts
+                target[date.fromisoformat(d)] = json.loads(data)
+    return samples, attempts
+
+
+def check_progress(review, saved, recording=False):
+    # A retry edits the same JSONL row. Keep the restriction and the X work
+    # already done before that retry, even when there was no regular sample.
+    if not saved:
+        return
+    read = review.get("unique_feed_and_search_cards_read") or 0
+    searches = review.get("x_searches") or []
+    previous = saved["x_searches"]
+    if (saved.get("run_started_sgt") and review.get("run_started_sgt") != saved["run_started_sgt"]
+            or type(read) is not int or read < saved["unique_feed_and_search_cards_read"]
+            or not isinstance(searches, list) or searches[:len(previous)] != previous):
+        raise ValueError("retry must preserve the original start, cumulative reads and searches")
+    resume = retry_after(saved)
+    if not resume:
+        if (saved.get("expired_block") and review.get("x_blocked_at_sgt") == saved["expired_block"]
+                and (read != saved["unique_feed_and_search_cards_read"] or searches != previous)):
+            raise ValueError("new X activity requires clearing the expired block or recording a new one")
+        return
+    # A run may be interrupted before copying another date's block into its row.
+    pending = recording and saved.get("pending") and review.get("x_blocked_at_sgt") != saved["x_blocked_at_sgt"]
+    if ((not pending and (review.get("x_blocked_at_sgt") != saved["x_blocked_at_sgt"] or retry_after(review) < resume))
+            or read != saved["unique_feed_and_search_cards_read"] or searches != previous):
+        raise ValueError(f"retain the block time, reads and searches during X cooldown until {resume.isoformat()}")
+
+
+def check_coverage(day, review, history, snapshots=None, attempts=None):
     read = review.get("unique_feed_and_search_cards_read")
     searches = review.get("x_searches")
     if type(read) is not int or read < 0:
@@ -283,24 +326,54 @@ def check_coverage(day, review, history):
         raise ValueError("invalid schedule, start or completion time")
     if not isinstance(review.get("x_access"), str) or not review["x_access"].strip():
         raise ValueError("describe X availability in x_access")
-    previous = last_block(history, started, exclude=day)
-    resume = retry_after(previous)
-    cutoff = last_cutoff(history, day, started)
     blocked = review.get("x_blocked_at_sgt")
+    attempt = (attempts or {}).get(day, {})
+    check_progress(review, attempt)
+    # A run that began during cooldown can retry later. Only --record
+    # after expiry can establish that later start, never a JSONL edit.
+    access_start = started
+    if attempt.get("resumed_sgt") and blocked != attempt["expired_block"]:
+        access_start = max(started, sgt_time(attempt, "resumed_sgt"))
+        if checked < access_start:
+            raise ValueError("X retry must follow the end of the cooldown")
+    previous = last_block(history, access_start, exclude=day, attempts=attempts)
+    resume = retry_after(previous)
+    snapshots = snapshots or {}
+    # A skipped schedule has no sample of its own. Use what was known at
+    # this attempt's start, even if it is resuming an older schedule.
+    cutoff = (attempt["previous_cutoff"] if "previous_cutoff" in attempt
+              else last_cutoff({**history, **snapshots}, day, access_start))
     retry = retry_after(review)
-    if resume and started < resume:
+    if attempt.get("x_blocked_at_sgt"):
+        # A supplemental pass can inherit another schedule's block after
+        # earlier reads. The saved counts above are the only permitted ones.
+        when = sgt_time(review, "x_blocked_at_sgt")
+        if when > checked or (when < access_start and not (attempt["inherited"] and access_start < retry_after(attempt))):
+            raise ValueError("X block must be within the run or inherited from an active restriction")
+    elif resume and access_start < resume:
         if read or searches or blocked != previous["x_blocked_at_sgt"] or retry < resume:
             raise ValueError(f"respect X cooldown until {resume.isoformat()} and retain the block time")
     elif blocked:
-        if not started <= sgt_time(review, "x_blocked_at_sgt") <= checked:
+        if not access_start <= sgt_time(review, "x_blocked_at_sgt") <= checked:
             raise ValueError("new X block must be within the actual run")
     elif read < 100:
         raise ValueError("fewer than 100 distinct X posts without a recorded access restriction")
-    if blocked:
+    prior = snapshots.get(day)
+    if prior:
+        finished = sgt_time(prior, "checked_at")
+        if checked < finished:
+            raise ValueError("supplemental review cannot predate the regular sample")
+        if blocked and finished >= sgt_time(review, "x_blocked_at_sgt"):
+            raise ValueError("regular sample must have completed before the supplemental block")
+        cutoff = prior["search_cutoff_sgt"]
+    if blocked or prior:
         if review.get("search_cutoff_sgt") != cutoff:
-            raise ValueError("a blocked or skipped X review must retain the last regular cutoff")
-    elif not review.get("search_cutoff_sgt") and cutoff:
-        raise ValueError("retain the last regular cutoff when there is no new regular sample")
+            raise ValueError("a supplemental, blocked or skipped X review must retain the last regular cutoff")
+    elif review.get("search_cutoff_sgt") != cutoff:
+        if not review.get("search_cutoff_sgt"):
+            raise ValueError("retain the last regular cutoff when there is no new regular sample")
+        if not access_start <= sgt_time(review, "search_cutoff_sgt") <= checked:
+            raise ValueError("new regular cutoff must be within the actual run")
     return scheduled_end(day, checked)
 
 
@@ -328,7 +401,7 @@ def launch_key(url):
     return key
 
 
-def check_launches(launches, due, candidates):
+def check_launches(launches, due, candidates, report=True):
     missing = due.keys() - launches.keys()
     if missing:
         raise ValueError("missing follow-up: " + ", ".join(sorted(missing)))
@@ -360,18 +433,73 @@ def check_launches(launches, due, candidates):
         if (read is None or not reviewed) and not info.get("gap"):
             raise ValueError(f"missing coverage or reviews need a gap explanation: {url}")
         used = sum(candidates[post]["decision"] == "used" for post in reviewed)
-        print(info["name"], "read", read, "reviewed", len(reviewed), "used", used)
+        if report:
+            print(info["name"], "read", read, "reviewed", len(reviewed), "used", used)
+
+
+def validate_review(path, day, review, due, history, snapshots, attempts, report=False):
+    if review.get("status") != "complete" or "launches" not in review:
+        raise ValueError(f"{day} needs a complete review with launches (empty object if none)")
+    deadline = check_coverage(day, review, history, snapshots, attempts)
+    candidates = check_candidates(review, deadline)
+    check_launches(review["launches"], due, candidates, report)
+    check_signals(path, day, review)
+
+
+def preserve_review(path, day, now, review, due, history, snapshots, attempts):
+    # Only --record can preserve a previously completed pass. Validate it
+    # against its own feed evidence before adding the new pass's signals.
+    saved = attempts.get(day, {})
+    check_progress(review, saved, recording=True)
+    sample = None
+    counts = ("unique_feed_and_search_cards_read", "x_searches")
+    if day not in snapshots and not review.get("x_blocked_at_sgt") and review.get("search_cutoff_sgt"):
+        try:
+            # Backfilling another day can add follow-ups after the first pass.
+            original_due = dict.fromkeys(saved.get("followups_due", due))
+            validate_review(path, day, review, original_due, history, snapshots, attempts)
+            if (review["search_cutoff_sgt"] != saved.get("previous_cutoff")
+                    and sgt_time(review, "run_started_sgt") <= sgt_time(review, "search_cutoff_sgt")
+                    and sgt_time(review, "checked_at") <= now):
+                fields = ("run_started_sgt", "checked_at", "search_cutoff_sgt", *counts)
+                sample = {key: review[key] for key in fields}
+        except ValueError:
+            # An unfinished review still needs the feed brief to resume.
+            pass
+    attempt = {key: saved[key] for key in ("expired_block", "resumed_sgt") if key in saved}
+    attempt["followups_due"] = list(due)
+    attempt["previous_cutoff"] = last_cutoff({**history, **snapshots}, day, now)
+    attempt["run_started_sgt"] = review.get("run_started_sgt")
+    attempt["unique_feed_and_search_cards_read"] = review.get("unique_feed_and_search_cards_read") or 0
+    attempt["x_searches"] = review.get("x_searches") or []
+    if (type(attempt["unique_feed_and_search_cards_read"]) is not int or attempt["unique_feed_and_search_cards_read"] < 0
+            or not isinstance(attempt["x_searches"], list) or len(attempt["x_searches"]) > 2):
+        raise ValueError("correct invalid X counts before recording a retry")
+    block = last_block(history, now, attempts=attempts)
+    if block and now < retry_after(block):
+        source = last_block(history, now, exclude=day, attempts=attempts)
+        inherited = (source.get("x_blocked_at_sgt") == block["x_blocked_at_sgt"]
+                     or (saved.get("inherited", False) and saved["x_blocked_at_sgt"] == block["x_blocked_at_sgt"]))
+        attempt.update(x_blocked_at_sgt=block["x_blocked_at_sgt"], x_retry_after_sgt=retry_after(block).isoformat(),
+                       inherited=inherited,
+                       pending=review.get("x_blocked_at_sgt") != block["x_blocked_at_sgt"])
+    else:
+        expired = last_block({day: review}, now, attempts={day: saved})
+        if expired and expired["x_blocked_at_sgt"] != saved.get("expired_block"):
+            attempt.update(expired_block=expired["x_blocked_at_sgt"], resumed_sgt=now.isoformat(timespec="seconds"))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with sqlite3.connect(path, timeout=30) as db:
+        db.execute("CREATE TABLE IF NOT EXISTS review_checks(day TEXT, kind TEXT, data TEXT, PRIMARY KEY(day,kind))")
+        if sample:
+            db.execute("INSERT OR IGNORE INTO review_checks VALUES(?, 'regular', ?)", (day.isoformat(), json.dumps(sample)))
+        db.execute("INSERT OR REPLACE INTO review_checks VALUES(?, 'attempt', ?)", (day.isoformat(), json.dumps(attempt)))
 
 
 def launch_brief(path, day, now, check, record):
     review, due, history = launch_history(path.parent / "daily.jsonl", day)
+    snapshots, attempts = review_checks(path)
     if check:
-        if review.get("status") != "complete" or "launches" not in review:
-            raise ValueError(f"{day} needs a complete review with launches (empty object if none)")
-        deadline = check_coverage(day, review, history)
-        candidates = check_candidates(review, deadline)
-        check_launches(review["launches"], due, candidates)
-        check_signals(path, day, review)
+        validate_review(path, day, review, due, history, snapshots, attempts, report=True)
         print(day, "complete, follow-ups accounted for:", len(due))
         return
 
@@ -381,10 +509,15 @@ def launch_brief(path, day, now, check, record):
     start = datetime.combine(day - timedelta(days=FOLLOWUP_DAYS), time.min, SGT)
     end = scheduled_end(day, now)
     # A resumed run can already have encountered a restriction earlier today.
-    resume = retry_after(last_block(history, now))
-    print(json.dumps({"from_sgt": start.isoformat(), "through_sgt": end.isoformat(),
-                      "x_retry_after_sgt": resume.isoformat() if resume else None,
-                      "followups_due": due}, ensure_ascii=False))
+    resume = retry_after(last_block(history, now, attempts=attempts))
+    header = {"from_sgt": start.isoformat(), "through_sgt": end.isoformat(),
+              "x_retry_after_sgt": resume.isoformat() if resume else None,
+              "followups_due": due}
+    if record:
+        preserve_review(path, day, now, review, due, history, snapshots, attempts)
+        if day in (saved := review_checks(path)[0]):
+            header["prior_regular"] = saved[day]
+    print(json.dumps(header, ensure_ascii=False))
     sources = release_signals(start, end)
     if record:
         print(json.dumps(record_signals(path, day, sources), ensure_ascii=False))
