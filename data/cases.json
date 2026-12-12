@@ -1,5 +1,69 @@
 [
   {
+    "id": "qingming-shot-review",
+    "group": "challenge",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@Khazix0918",
+    "source_language": "zh",
+    "source_date": "2026-12-12",
+    "added_on": "2026-12-12",
+    "url": "https://x.com/Khazix0918/status/2131543712190837060",
+    "title": "Ask what gives away a 3D scene, one shot at a time",
+    "significance": "For a Blender reconstruction of Along the River During the Qingming Festival, the artist asked AI reviewers to judge separate clips. One critique singled out the neatly spaced noodles and the missing palm streaks in the flour.",
+    "excerpt": "使用子Agent，把视频的不同片段交给它们，让它们判断是真是假，并解释原因。",
+    "summary": "Try asking what someone would have touched just before the shot. The artist shared the critique and the close-up. Whether the next render fixed the flour is unclear.",
+    "result": {
+      "url": "https://x.com/Khazix0918/status/2131535183144996911",
+      "label": "Watch the one-minute walk through the city",
+      "image": "https://pbs.twimg.com/media/HZTC554bIAAa4Vn?format=jpg&name=medium",
+      "image_link": "https://x.com/Khazix0918/article/2131543712190837060/media/2131542823698898944",
+      "alt": "Blender close-up of a noodle stall with a sheet of dough and parallel strips on a wooden board"
+    },
+    "followup": {
+      "url": "https://pbs.twimg.com/media/HZTC6i9akAAfAiV?format=png&name=900x900",
+      "label": "Read the critique of the noodle board"
+    },
+    "reuse": [
+      {
+        "author": "@sharifshameem",
+        "url": "https://x.com/sharifshameem/status/2131472455046930477",
+        "summary": "Sharif Shameem posted a similar review prompt for the Sutro Baths. He also asked the model to reuse feedback from two earlier reconstructions.",
+        "result_url": "https://x.com/sharifshameem/status/2131470229683548483",
+        "result_label": "Watch the Sutro Baths reconstruction"
+      },
+      {
+        "author": "@reachjalil",
+        "url": "https://x.com/reachjalil/status/2131475577723039919",
+        "summary": "A viewer asked Astra to line up the reconstruction with recent photos of the site. A second viewer shared an older photograph for comparison.",
+        "result_url": "https://x.com/mathburritos/status/2131484753941708814",
+        "result_label": "Compare the pool layout"
+      }
+    ]
+  },
+  {
+    "id": "tennis-rally-sound",
+    "group": "explain",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "@SadAlbert10",
+    "source_language": "en",
+    "source_date": "2026-12-12",
+    "added_on": "2026-12-12",
+    "url": "https://x.com/SadAlbert10/status/2131475030559293931",
+    "title": "Use racket sounds to reconstruct a tennis rally in 3D",
+    "significance": "@SadAlbert10 shared the input clip, an AI-generated rally seen from one angle. In OpenAI’s interactive demo, Astra combines racket sounds with visible motion to estimate the ball’s path over the net and mark its bounces from above.",
+    "summary": "Replay the racket hit at 5.849 seconds and the bounce at 6.68 seconds on the audio timeline. The demo shows how to check an inferred path against the sound. It gives no measure of line-calling accuracy on real matches.",
+    "result": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence",
+      "label": "Try the rally and its audio timeline on OpenAI’s site",
+      "image": "https://pbs.twimg.com/media/HZTSf4PWAAAvc0Y?format=jpg&name=medium",
+      "image_link": "https://x.com/TweetsA91248/status/2131560185814487060/photo/1",
+      "image_width": 560,
+      "alt": "A yellow ball trail on a tennis clip beside perspective and overhead views, with separate markers for racket hits and bounces"
+    }
+  },
+  {
     "id": "football-replay-analysis",
     "group": "explain",
     "task": "learn",
@@ -22,7 +86,17 @@
     "followup": {
       "url": "https://x.com/mathburritos/status/2131493455021150717",
       "label": "What did the arrow mean?"
-    }
+    },
+    "reuse": [
+      {
+        "author": "@TqMiracle18260",
+        "url": "https://x.com/TqMiracle18260/status/2131562369449161098",
+        "summary": "Another creator broke a different play into short chapters with Chinese captions, player markers and arrows.",
+        "result_url": "https://x.com/TqMiracle18260/status/2131562434871820662",
+        "result_label": "Read the Chinese prompt",
+        "highlight": true
+      }
+    ]
   },
   {
     "id": "ancient-atlas-id-audit",

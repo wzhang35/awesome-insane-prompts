@@ -14,6 +14,29 @@
 
 ## Creative work
 
+- <a id="case-qingming-shot-review"></a><strong>Ask what gives away a 3D scene, one shot at a time</strong> · 2026-12-12 · <a href="https://x.com/Khazix0918/status/2131543712190837060">@Khazix0918</a><br>For a Blender reconstruction of Along the River During the Qingming Festival, the artist asked AI reviewers to judge separate clips. One critique singled out the neatly spaced noodles and the missing palm streaks in the flour.
+
+  <img src="https://pbs.twimg.com/media/HZTC554bIAAa4Vn?format=jpg&amp;name=medium" alt="Blender close-up of a noodle stall with a sheet of dough and parallel strips on a wooden board" width="448">
+
+  <a href="https://x.com/Khazix0918/status/2131535183144996911">Watch the one-minute walk through the city</a>
+
+  <details>
+  <summary>Prompt excerpt</summary>
+
+  <blockquote>使用子Agent，把视频的不同片段交给它们，让它们判断是真是假，并解释原因。</blockquote>
+
+  <p>Try asking what someone would have touched just before the shot. The artist shared the critique and the close-up. Whether the next render fixed the flour is unclear.</p>
+
+  <p><a href="https://pbs.twimg.com/media/HZTC6i9akAAfAiV?format=png&amp;name=900x900">Read the critique of the noodle board</a></p>
+
+  <p><a href="https://x.com/Khazix0918/article/2131543712190837060/media/2131542823698898944">See the source of this image</a></p>
+
+  <p>Sharif Shameem posted a similar review prompt for the Sutro Baths. He also asked the model to reuse feedback from two earlier reconstructions. · <a href="https://x.com/sharifshameem/status/2131472455046930477">@sharifshameem</a> · <a href="https://x.com/sharifshameem/status/2131470229683548483">Watch the Sutro Baths reconstruction</a></p>
+
+  <p>A viewer asked Astra to line up the reconstruction with recent photos of the site. A second viewer shared an older photograph for comparison. · <a href="https://x.com/reachjalil/status/2131475577723039919">@reachjalil</a> · <a href="https://x.com/mathburritos/status/2131484753941708814">Compare the pool layout</a></p>
+
+  </details>
+
 - <a id="case-compose-ai-bouquets"></a><strong>Paint flowers once and assemble every bouquet in the browser</strong> · 2026-12-10 · <a href="https://x.com/gefei55/status/2131052653723660760">@gefei55</a><br>The maker reuses AI-painted flowers and vases for every bouquet. When stems appeared in front of the glass, the team measured each vase opening and drew the stems between the back and front layers.
 
   <img src="https://img.decoratemycake.com/s_6c206g0y6t4b1w/blog-flowers-07-vase-mouth-final.7c6725c550.webp" alt="Four painted flower arrangements with their stems passing behind the front lip of each vase" width="448">
@@ -107,9 +130,26 @@
 
 ## Learning & teaching
 
+- <a id="case-tennis-rally-sound"></a><strong>Use racket sounds to reconstruct a tennis rally in 3D</strong> · 2026-12-12 · <a href="https://x.com/SadAlbert10/status/2131475030559293931">@SadAlbert10</a><br>@SadAlbert10 shared the input clip, an AI-generated rally seen from one angle. In OpenAI’s interactive demo, Astra combines racket sounds with visible motion to estimate the ball’s path over the net and mark its bounces from above.
+
+  <img src="https://pbs.twimg.com/media/HZTSf4PWAAAvc0Y?format=jpg&amp;name=medium" alt="A yellow ball trail on a tennis clip beside perspective and overhead views, with separate markers for racket hits and bounces" width="560">
+
+  <a href="https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence">Try the rally and its audio timeline on OpenAI’s site</a>
+
+  <details>
+  <summary>Case notes</summary>
+
+  <p>Replay the racket hit at 5.849 seconds and the bounce at 6.68 seconds on the audio timeline. The demo shows how to check an inferred path against the sound. It gives no measure of line-calling accuracy on real matches.</p>
+
+  <p><a href="https://x.com/TweetsA91248/status/2131560185814487060/photo/1">See the source of this image</a></p>
+
+  </details>
+
 - <a id="case-football-replay-analysis"></a><strong>Turn a goal replay into a narrated tactics lesson</strong> · 2026-12-12 · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">@TheMoustafa_</a><br>Moustafa Elhadary asked GPT-6.3 Astra where Egypt’s defense broke down on Messi’s goal. The 90-second video freezes the play, highlights individual players and draws arrows on the pitch as the narrator explains each decision.
 
   https://github.com/user-attachments/assets/029f00f1-0e5f-496a-9255-83647e35c138
+
+  <p>Another creator broke a different play into short chapters with Chinese captions, player markers and arrows. · <a href="https://x.com/TqMiracle18260/status/2131562369449161098">@TqMiracle18260</a> · <a href="https://x.com/TqMiracle18260/status/2131562434871820662">Read the Chinese prompt</a></p>
 
   <details>
   <summary>What did the arrow mean?</summary>
