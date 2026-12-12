@@ -8,7 +8,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from collect import SGT, WINDOW_DAYS, keep_through, post_parts, post_time, recent_post, window_start
+from collect import SGT, WINDOW_DAYS, keep_through, post_parts, post_time, recent_post, scheduled_end, window_start
 
 ROOT = Path(__file__).resolve().parents[1]
 ISSUES = "https://github.com/wzhang35/awesome-insane-prompts/issues/new"
@@ -75,7 +75,8 @@ def admission_days(case, day):
     return WINDOW_DAYS
 
 
-def validate(cases, now):
+def validate(cases, now, review_day=None):
+    review_day = review_day or now.date()
     if not isinstance(cases, list):
         raise ValueError("catalogue must be a list")
     ids, sources, prompts = set(), set(), set()
@@ -92,7 +93,7 @@ def validate(cases, now):
         days = admission_days(case, added)
         if not window_start(added, days) <= published.date() <= added <= now.date():
             raise ValueError(f"case must be admitted within {days} days of the original: {key}")
-        if now.date() > keep_through(published.date()):
+        if review_day > keep_through(published.date()):
             raise ValueError(f"expired X post: {key}. Run scripts/render.py --prune")
         checked_text(case["author"])
         if case["group"] not in GROUPS or case["evidence"] not in EVIDENCE:
@@ -325,6 +326,7 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--check", action="store_true")
     mode.add_argument("--prune", action="store_true", help="remove cases older than three calendar months and refresh the directory")
+    parser.add_argument("--date", type=date.fromisoformat, help="scheduled Singapore date for pruning and new cases")
     parser.add_argument("--base", metavar="GIT_REF", help="check newly admitted X posts against the current discovery window")
     parser.add_argument("--filter", action="append", default=[], metavar="FACET=TAG",
                         help="list matching cases in a clone, for example --filter task=learn --filter pattern=explain")
@@ -332,6 +334,9 @@ def main():
     path = ROOT / "data/cases.json"
     cases = json.loads(path.read_text(encoding="utf-8"))
     now = datetime.now(SGT)
+    day = args.date or now.date()
+    if day > now.date():
+        parser.error("cannot use a future schedule date")
     removed = []
     if args.prune:
         if args.filter:
@@ -339,18 +344,20 @@ def main():
         active = []
         for case in cases:
             original_date = post_time(int(post_parts(case["url"])["id"])).date()
-            if now.date() > keep_through(original_date):
+            if day > keep_through(original_date):
                 removed.append(case)
             else:
                 active.append(case)
         cases = active
-    validate(cases, now)
+    validate(cases, now, day)
     if args.base:
         before = json.loads(subprocess.check_output(["git", "show", f"{args.base}:data/cases.json"], cwd=ROOT))
         originals = {c["id"]: c["url"] for c in before}
         for case in cases:
+            if args.date and case["id"] not in originals and case["added_on"] != day.isoformat():
+                raise ValueError(f"added_on must match the scheduled date {day}: {case['id']}")
             if originals.get(case["id"]) != case["url"]:
-                recent_post(case["url"], now, admission_days(case, now.date()))
+                recent_post(case["url"], scheduled_end(day, now), admission_days(case, day))
     if args.filter:
         if args.check:
             parser.error("--filter cannot be used with --check")

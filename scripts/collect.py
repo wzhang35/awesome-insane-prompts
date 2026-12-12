@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 from calendar import monthrange
 from datetime import date, datetime, time, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from html import unescape
 from pathlib import Path
 from urllib.parse import urlencode, urlsplit
 
@@ -47,6 +48,10 @@ def post_time(post_id):
 
 def window_start(day, days=WINDOW_DAYS):
     return day - timedelta(days=days - 1)
+
+
+def scheduled_end(day, now):
+    return min(now, datetime.combine(day, time.max, SGT))
 
 
 def keep_through(day):
@@ -102,17 +107,18 @@ def feed_items(content, start, end):
                 published = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
             if not published.tzinfo or not title or not url.startswith("https://"):
                 raise ValueError("missing timestamp, title or URL")
+            published = published.astimezone(SGT)
         except (TypeError, ValueError, OverflowError):
             incomplete += 1
             continue
         if oldest is None or published < oldest:
             oldest = published
         if start <= published <= end:
-            results[url] = {"published_sgt": published.astimezone(SGT).isoformat(), "title": title, "url": url}
-            for field in ("description", "{*}summary", "{*}content"):
+            results[url] = {"published_sgt": published.isoformat(), "title": title, "url": url}
+            for field in ("description", "{*}summary", "{*}content", "{*}encoded"):
                 body = item.findtext(field) or ""
-                for link in re.findall(r"""href=["'](https://[^"'\s]+)["']""", body):
-                    references.add(link.rstrip("/"))
+                for href in re.findall(r"""\shref\s*=\s*["'](https://[^"'\s]+)["']""", body, re.I):
+                    references.add(unescape(href).rstrip("/"))
     items = sorted(results.values(), key=lambda row: row["published_sgt"], reverse=True)
     return items, references, incomplete, oldest
 
@@ -128,9 +134,9 @@ def release_signals(start, end):
                 "--max-filesize", "5000000", url,
             ], stderr=subprocess.PIPE)
             items, references, incomplete, oldest = feed_items(data, start, end)
-            source.update(items=items, incomplete=incomplete)
+            source.update(items=items, incomplete=incomplete, references=references)
             if oldest and oldest > start:
-                source["oldest_available_sgt"] = oldest.astimezone(SGT).isoformat()
+                source["oldest_available_sgt"] = oldest.isoformat()
             for link in references:
                 cited_by.setdefault(link, set()).add(publisher)
         except (subprocess.CalledProcessError, ET.ParseError, ValueError, OSError, LookupError) as exc:
@@ -146,17 +152,70 @@ def release_signals(start, end):
     return sources
 
 
+def record_signals(path, day, sources):
+    # Keep evidence for offline checks. Retrying after a feed rolls over must
+    # not erase a cross-link that was visible during the first pass.
+    links = {item["url"] for source in sources for item in source.get("items", [])
+             if item.get("also_linked_by")}
+    gaps = {source["source"] for source in sources
+            if source.get("error") or source.get("incomplete") or source.get("oldest_available_sgt")}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with sqlite3.connect(path, timeout=30) as db:
+        db.execute("CREATE TABLE IF NOT EXISTS feed_checks(day TEXT PRIMARY KEY, links TEXT, gaps TEXT)")
+        db.execute("""CREATE TABLE IF NOT EXISTS feed_links(
+            day TEXT, source TEXT, kind TEXT, url TEXT, PRIMARY KEY(day,kind,url,source))""")
+        db.execute("BEGIN IMMEDIATE")
+        # Two publishers can recover on different attempts. Join their evidence
+        # within one scheduled date, without storing feed bodies.
+        for source in sources:
+            entries = (item["url"] for item in source.get("items", []))
+            for kind, urls in (("article", entries), ("reference", source.get("references", ()))):
+                db.executemany("INSERT OR IGNORE INTO feed_links VALUES(?,?,?,?)",
+                               ((day.isoformat(), source["source"], kind, url) for url in urls))
+        links.update(url for url, in db.execute("""
+            SELECT DISTINCT a.url FROM feed_links a JOIN feed_links r
+              ON r.day=a.day AND r.source<>a.source AND r.url=rtrim(a.url,'/')
+            WHERE a.day=? AND a.kind='article' AND r.kind='reference'
+        """, (day.isoformat(),)))
+        row = db.execute("SELECT links, gaps FROM feed_checks WHERE day=?", (day.isoformat(),)).fetchone()
+        if row:
+            links.update(json.loads(row[0]))
+            gaps.update(json.loads(row[1]))
+        db.execute("INSERT OR REPLACE INTO feed_checks VALUES(?,?,?)",
+                   (day.isoformat(), json.dumps(sorted(links)), json.dumps(sorted(gaps))))
+    return {"cross_links": sorted(links), "feed_gaps": sorted(gaps)}
+
+
+def check_signals(path, day, review):
+    missing = f"missing feed check for {day}, run brief --date {day} --record"
+    if not path.exists():
+        raise ValueError(missing)
+    with sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True) as db:
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='feed_checks'").fetchone():
+            raise ValueError(missing)
+        row = db.execute("SELECT links, gaps FROM feed_checks WHERE day=?", (day.isoformat(),)).fetchone()
+    if not row:
+        raise ValueError(missing)
+    covered = set(review["launches"])
+    for launch in review["launches"].values():
+        covered.update(launch.get("signals", []))
+    for field, expected in (("dismissed_signals", set(json.loads(row[0])) - covered),
+                            ("feed_gaps", set(json.loads(row[1])))):
+        notes = review.get(field, {})
+        for key in sorted(expected):
+            if not isinstance(notes, dict) or not isinstance(notes.get(key), str) or not notes[key].strip():
+                raise ValueError(f"explain {key} in {field}")
+
+
 def launch_history(log, day):
     history = {}
     if not log.exists():
-        return {}, {}
+        return {}, {}, {}
     for line in log.read_text(encoding="utf-8").splitlines():
         if not line.strip():
             continue
         record = json.loads(line)
         stamp = date.fromisoformat(record["date_sgt"])
-        if stamp > day:
-            continue
         if stamp in history:
             raise ValueError(f"duplicate daily record for {stamp}")
         review = record.get("daily_review") or {}
@@ -167,58 +226,170 @@ def launch_history(log, day):
     # First discovery starts the clock. Recording a follow-up must not restart it.
     first_seen, latest = {}, {}
     for stamp, review in sorted(history.items()):
-        if stamp == day:
+        if stamp >= day:
             continue
         for url, launch in review.get("launches", {}).items():
             first_seen.setdefault(url, stamp)
             latest[url] = launch
     due = {url: info for url, info in latest.items()
            if (day - first_seen[url]).days <= FOLLOWUP_DAYS}
-    return history.get(day, {}), due
+    return history.get(day, {}), due, history
 
 
-def check_launches(day, review, due):
-    if review.get("status") != "complete" or "launches" not in review:
-        raise ValueError(f"{day} needs a complete review with launches (empty object if none)")
-    launches = review["launches"]
+def sgt_time(record, field):
+    if not isinstance(record.get(field), str):
+        raise ValueError(f"missing Singapore timestamp: {field}")
+    value = datetime.fromisoformat(record[field])
+    if value.utcoffset() != timedelta(hours=8):
+        raise ValueError(f"{field} must be an ISO Singapore timestamp with +08:00")
+    return value
+
+
+def retry_after(review):
+    if not review.get("x_blocked_at_sgt"):
+        return None
+    earliest = sgt_time(review, "x_blocked_at_sgt") + timedelta(hours=24)
+    if review.get("x_retry_after_sgt"):
+        earliest = max(earliest, sgt_time(review, "x_retry_after_sgt"))
+    return earliest
+
+
+def last_block(history, at, exclude=None):
+    # An older scheduled date can be run after a newer one. X access always
+    # follows wall-clock time, independently of the publication window.
+    blocks = (r for stamp, r in history.items() if stamp != exclude and r.get("x_blocked_at_sgt")
+              and sgt_time(r, "x_blocked_at_sgt") <= at)
+    return max(blocks, key=retry_after, default={})
+
+
+def last_cutoff(history, day, started):
+    # Backfills may finish out of order. A later review must not change the
+    # cutoff that was available when this run started.
+    completed = ((sgt_time(r, "checked_at"), r["search_cutoff_sgt"]) for d, r in history.items()
+                 if d != day and r.get("checked_at") and r.get("search_cutoff_sgt"))
+    return max((pair for pair in completed if pair[0] <= started), default=(None, None))[1]
+
+
+def check_coverage(day, review, history):
+    read = review.get("unique_feed_and_search_cards_read")
+    searches = review.get("x_searches")
+    if type(read) is not int or read < 0:
+        raise ValueError("expected actual unique_feed_and_search_cards_read")
+    if not isinstance(searches, list) or len(searches) > 2:
+        raise ValueError("x_searches must list at most two X searches")
+    started = sgt_time(review, "run_started_sgt")
+    checked = sgt_time(review, "checked_at")
+    if started.date() < day or checked < started:
+        raise ValueError("invalid schedule, start or completion time")
+    if not isinstance(review.get("x_access"), str) or not review["x_access"].strip():
+        raise ValueError("describe X availability in x_access")
+    previous = last_block(history, started, exclude=day)
+    resume = retry_after(previous)
+    cutoff = last_cutoff(history, day, started)
+    blocked = review.get("x_blocked_at_sgt")
+    retry = retry_after(review)
+    if resume and started < resume:
+        if read or searches or blocked != previous["x_blocked_at_sgt"] or retry < resume:
+            raise ValueError(f"respect X cooldown until {resume.isoformat()} and retain the block time")
+    elif blocked:
+        if not started <= sgt_time(review, "x_blocked_at_sgt") <= checked:
+            raise ValueError("new X block must be within the actual run")
+    elif read < 100:
+        raise ValueError("fewer than 100 distinct X posts without a recorded access restriction")
+    if blocked:
+        if review.get("search_cutoff_sgt") != cutoff:
+            raise ValueError("a blocked or skipped X review must retain the last regular cutoff")
+    elif not review.get("search_cutoff_sgt") and cutoff:
+        raise ValueError("retain the last regular cutoff when there is no new regular sample")
+    return scheduled_end(day, checked)
+
+
+def check_candidates(review, deadline):
+    candidates = review.get("candidate_reviews", {})
+    if not isinstance(candidates, dict):
+        raise ValueError("candidate_reviews must be keyed by X URL")
+    seen = set()
+    for url, candidate in candidates.items():
+        post_id = int(post_parts(url)["id"])
+        if post_id in seen:
+            raise ValueError(f"duplicate X ID in candidate_reviews: {url}")
+        seen.add(post_id)
+        if not isinstance(candidate, dict) or candidate.get("decision") not in ("used", "open", "skip"):
+            raise ValueError(f"expected used, open or skip: {url}")
+        if candidate["decision"] == "used":
+            recent_post(url, deadline)
+    return candidates
+
+
+def launch_key(url):
+    key = url.split("#", 1)[0].rstrip("/")
+    if X_POST.fullmatch(key.split("?", 1)[0].rstrip("/")):
+        return post_parts(url)["id"]
+    return key
+
+
+def check_launches(launches, due, candidates):
     missing = due.keys() - launches.keys()
     if missing:
         raise ValueError("missing follow-up: " + ", ".join(sorted(missing)))
-    candidates = review.get("candidate_reviews", {})
+    seen = set()
     for url, info in launches.items():
         if not url.startswith("https://") or not isinstance(info, dict):
             raise ValueError(f"invalid launch entry: {url}")
+        key = launch_key(url)
+        if key in seen:
+            raise ValueError(f"duplicate launch: {url}")
+        seen.add(key)
         if not info.get("name") or not info.get("note"):
             raise ValueError(f"launch needs a permanent URL, name and note: {url}")
+        signals = info.get("signals", [])
+        if not isinstance(signals, list) or not all(isinstance(link, str) for link in signals):
+            raise ValueError(f"expected a list of signal URLs: {url}")
+        for link in signals:
+            other = launches.get(link)
+            if link != url and isinstance(other, dict) and other.get("name") == info["name"]:
+                raise ValueError(f"duplicate launch: {link} already belongs to {url}")
         read = info.get("read")
         reviewed = info.get("reviewed")
         if not isinstance(reviewed, list) or not all(isinstance(p, str) and p in candidates for p in reviewed):
             raise ValueError(f"reviewed must list today's candidate_reviews URLs: {url}")
-        if len({post_parts(post)["id"] for post in reviewed}) != len(reviewed):
+        if len(set(reviewed)) != len(reviewed):
             raise ValueError(f"duplicate reviewed X post: {url}")
         if read is not None and (type(read) is not int or read < len(reviewed)):
             raise ValueError(f"invalid read count for {url}")
         if (read is None or not reviewed) and not info.get("gap"):
             raise ValueError(f"missing coverage or reviews need a gap explanation: {url}")
-        decisions = [candidates[post]["decision"] for post in reviewed]
-        if any(decision not in ("used", "open", "skip") for decision in decisions):
-            raise ValueError(f"expected used, open or skip for each candidate: {url}")
-        print(info["name"], "read", read, "reviewed", len(reviewed), "used", decisions.count("used"))
-    print(day, "complete, follow-ups accounted for:", len(due))
+        used = sum(candidates[post]["decision"] == "used" for post in reviewed)
+        print(info["name"], "read", read, "reviewed", len(reviewed), "used", used)
 
 
-def launch_brief(log, day, now, check):
-    review, due = launch_history(log, day)
+def launch_brief(path, day, now, check, record):
+    review, due, history = launch_history(path.parent / "daily.jsonl", day)
     if check:
-        check_launches(day, review, due)
+        if review.get("status") != "complete" or "launches" not in review:
+            raise ValueError(f"{day} needs a complete review with launches (empty object if none)")
+        deadline = check_coverage(day, review, history)
+        candidates = check_candidates(review, deadline)
+        check_launches(review["launches"], due, candidates)
+        check_signals(path, day, review)
+        print(day, "complete, follow-ups accounted for:", len(due))
         return
 
+    if record and day > now.date():
+        raise ValueError("cannot record future feed checks")
     # Overlap day boundaries for late feeds. This is independent of the X sampling cutoff.
     start = datetime.combine(day - timedelta(days=FOLLOWUP_DAYS), time.min, SGT)
-    end = min(now, datetime.combine(day, time.max, SGT))
+    end = scheduled_end(day, now)
+    # A resumed run can already have encountered a restriction earlier today.
+    resume = retry_after(last_block(history, now))
     print(json.dumps({"from_sgt": start.isoformat(), "through_sgt": end.isoformat(),
+                      "x_retry_after_sgt": resume.isoformat() if resume else None,
                       "followups_due": due}, ensure_ascii=False))
-    for signal in release_signals(start, end):
+    sources = release_signals(start, end)
+    if record:
+        print(json.dumps(record_signals(path, day, sources), ensure_ascii=False))
+    for signal in sources:
+        signal.pop("references", None)
         print(json.dumps(signal, ensure_ascii=False))
 
 
@@ -255,7 +426,7 @@ def metrics(db):
 
 
 def record_engagement(db, args, parser, now, match, url):
-    if args.source and recent_post(args.source, now)["id"] != match["id"]:
+    if args.source and post_parts(args.source)["id"] != match["id"]:
         parser.error("engagement must come from the same original X post")
     if not post_time(int(match["id"])).date() <= args.observed_on <= now.date():
         parser.error("engagement date must be between publication and today")
@@ -294,11 +465,13 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     brief = commands.add_parser("brief", help="show release signals and due follow-ups before X discovery")
     brief.add_argument("--date", type=date.fromisoformat, help="scheduled Singapore date (default today)")
-    brief.add_argument("--check", action="store_true", help="check the day's launch coverage offline")
+    mode = brief.add_mutually_exclusive_group()
+    mode.add_argument("--record", action="store_true", help="retain cross-links and feed gaps for this review")
+    mode.add_argument("--check", action="store_true", help="check the day's coverage and recorded signals offline")
     scan_args = commands.add_parser("scan", help="print bounded X Latest searches to browse")
     scan_args.add_argument("terms", nargs="*", help="optional search phrases")
-    for name in ("stats", "metrics"):
-        commands.add_parser(name)
+    stats = commands.add_parser("stats")
+    commands.add_parser("metrics")
     queue = commands.add_parser("queue")
     queue.add_argument("--limit", type=int, default=30)
     queue.add_argument("--route")
@@ -318,20 +491,26 @@ def main():
     add.add_argument("route")
     add.add_argument("url")
     add.add_argument("title")
+    for command in (scan_args, stats, queue, add, mark, engagement):
+        command.add_argument("--date", type=date.fromisoformat, help="scheduled Singapore date for X eligibility")
     args = parser.parse_args()
     now = datetime.now(SGT)
     if args.command == "brief":
         try:
-            launch_brief(args.db.parent / "daily.jsonl", args.date or now.date(), now, args.check)
-        except (ValueError, KeyError, OSError) as exc:
+            launch_brief(args.db, args.date or now.date(), now, args.check, args.record)
+        except (ValueError, KeyError, OSError, sqlite3.Error) as exc:
             parser.error(str(exc))
         return 0
+    day = getattr(args, "date", None) or now.date()
+    if day > now.date():
+        parser.error("cannot use a future schedule date")
+    deadline = scheduled_end(day, now)
     if args.command == "scan":
-        scan(now, args.terms)
+        scan(deadline, args.terms)
         return 0
     args.db.parent.mkdir(parents=True, exist_ok=True)
     with sqlite3.connect(args.db, timeout=30) as db:
-        db.create_function("recent_id", 1, lambda url: recent_id(url, now), deterministic=True)
+        db.create_function("recent_id", 1, lambda url: recent_id(url, deadline), deterministic=True)
         db.executescript("""
             CREATE TABLE IF NOT EXISTS leads(url TEXT PRIMARY KEY, title TEXT NOT NULL, route TEXT NOT NULL,
                 first_seen TEXT NOT NULL, published TEXT, status TEXT NOT NULL DEFAULT 'open', reason TEXT);
@@ -344,7 +523,7 @@ def main():
             metrics(db)
         if args.command in ("add", "engagement", "mark"):
             try:
-                match = recent_post(args.url, now)
+                match = recent_post(args.url, deadline)
                 url = lead_url(db, match)
                 if args.command == "add":
                     changed = db.execute("INSERT OR IGNORE INTO leads(url,title,route,first_seen,published) VALUES(?,?,?,?,?)",
