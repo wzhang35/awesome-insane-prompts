@@ -107,6 +107,19 @@
 
 ## Learning & teaching
 
+- <a id="case-football-replay-analysis"></a><strong>Turn a goal replay into a narrated tactics lesson</strong> · 2026-12-12 · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">@TheMoustafa_</a><br>Moustafa Elhadary asked GPT-6.3 Astra where Egypt’s defense broke down on Messi’s goal. The 90-second video freezes the play, highlights individual players and draws arrows on the pitch as the narrator explains each decision.
+
+  https://github.com/user-attachments/assets/029f00f1-0e5f-496a-9255-83647e35c138
+
+  <details>
+  <summary>What did the arrow mean?</summary>
+
+  <p>Viewers disagreed about one arrow. Did it trace an actual run or show where a defender should have gone? When asking for a breakdown, use separate colors for observed and suggested runs so you can check each one against the replay.</p>
+
+  <p><a href="https://x.com/mathburritos/status/2131493455021150717">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-classroom-feedback"></a><strong>Turn a classroom quiz into an EEG experiment</strong> · 2026-12-02 · <a href="https://x.com/gdrpaul/status/2127824193475797355">@gdrpaul</a><br>A quiz became part of the measurement setup when Claude Code marked each feedback event on the EEG clock. The plot shows time-aligned traces from one student judging real and AI-generated photos.
 
   <img src="https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&amp;name=medium" alt="EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared." width="448">

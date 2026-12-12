@@ -1,5 +1,30 @@
 [
   {
+    "id": "football-replay-analysis",
+    "group": "explain",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "@TheMoustafa_",
+    "source_language": "en",
+    "source_date": "2026-12-12",
+    "added_on": "2026-12-12",
+    "url": "https://x.com/TheMoustafa_/status/2131471102853722370",
+    "title": "Turn a goal replay into a narrated tactics lesson",
+    "significance": "Moustafa Elhadary asked GPT-6.3 Astra where Egypt’s defense broke down on Messi’s goal. The 90-second video freezes the play, highlights individual players and draws arrows on the pitch as the narrator explains each decision.",
+    "summary": "Viewers disagreed about one arrow. Did it trace an actual run or show where a defender should have gone? When asking for a breakdown, use separate colors for observed and suggested runs so you can check each one against the replay.",
+    "result": {
+      "url": "https://x.com/TheMoustafa_/status/2131471102853722370",
+      "label": "Watch the 90-second breakdown",
+      "video": "https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/1440x720/kVJX0mP9Nd6ifT6X.mp4?tag=29",
+      "video_seconds": 90,
+      "github_video": "https://github.com/user-attachments/assets/029f00f1-0e5f-496a-9255-83647e35c138"
+    },
+    "followup": {
+      "url": "https://x.com/mathburritos/status/2131493455021150717",
+      "label": "What did the arrow mean?"
+    }
+  },
+  {
     "id": "ancient-atlas-id-audit",
     "group": "explain",
     "task": "build",
