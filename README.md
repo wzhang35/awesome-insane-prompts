@@ -14,6 +14,38 @@
 
 ## Creative work
 
+- <a id="case-footage-story-beats"></a><strong>Find the punchline 82 seconds after the setup</strong> · 2026-12-13 · <a href="https://x.com/hitmanhabibi/status/2131858411608260750">@hitmanhabibi</a><br>An AI-built footage library paired a possible joke about failing a quest at 38:29 with the on-screen failure at 39:51. It grouped both moments with the retry and the win, then flagged the mic lines for the editor to check by ear.
+
+  <img src="https://pbs.twimg.com/media/HZXh7KOWQAAl5K9?format=jpg&amp;name=large" alt="Footage library with four story beats, source timestamps and separate microphone and team chat tracks" width="448">
+
+  <a href="https://pbs.twimg.com/media/HZXh7KCW4AAbRIg?format=jpg&amp;name=medium">See how the archive was sampled</a>
+
+  <details>
+  <summary>How much footage did the AI review?</summary>
+
+  <p>The archive report lists 177 hours and 29 minutes of footage, 32,625 sampled frames and 76 timestamped moments across 29 stories. The streamer authorized video uploads only for short, prechecked excerpts.</p>
+
+  <p><a href="https://x.com/hitmanhabibi/status/2131858411608260750/photo/2">Read the follow-up</a></p>
+
+  </details>
+
+- <a id="case-drawing-timelapse-evidence"></a><strong>Test what a drawing timelapse can prove</strong> · 2026-12-12 · <a href="https://x.com/toyxyz3/status/2131669576094249384">@toyxyz3</a><br>Given a reference image, the model made a timelapse that progresses from construction lines to ink and shading. Even the layer panel was part of the prompt. The video alone can’t establish who drew the picture.
+
+  https://github.com/user-attachments/assets/7b821e3a-48cf-409c-92af-909d63e88730
+
+  <a href="https://x.com/toyxyz3/status/2131839953026072838">Read the full prompt</a>
+
+  <details>
+  <summary>Prompt excerpt</summary>
+
+  <blockquote>Display a list of individual layers on the right side of the video, with each layer clearly labeled in English.</blockquote>
+
+  <p>The author asked for a simulated drawing process and a final view of the layers separated in 3D.</p>
+
+  <p><a href="https://x.com/toyxyz3/status/2131839433884438846">How the reference image was used</a></p>
+
+  </details>
+
 - <a id="case-qingming-shot-review"></a><strong>Ask what gives away a 3D scene, one shot at a time</strong> · 2026-12-12 · <a href="https://x.com/Khazix0918/status/2131543712190837060">@Khazix0918</a><br>For a Blender reconstruction of Along the River During the Qingming Festival, the artist asked AI reviewers to judge separate clips. One critique singled out the neatly spaced noodles and the missing palm streaks in the flour.
 
   <img src="https://pbs.twimg.com/media/HZTC554bIAAa4Vn?format=jpg&amp;name=medium" alt="Blender close-up of a noodle stall with a sheet of dough and parallel strips on a wooden board" width="448">
@@ -129,6 +161,27 @@
   https://github.com/user-attachments/assets/f5ca6b1d-5493-4451-843c-82d93a7e64fd
 
 ## Learning & teaching
+
+- <a id="case-mechanical-finger-travel"></a><strong>Measure a piston stroke by curling a virtual finger</strong> · 2026-12-13 · <a href="https://x.com/dun4ev/status/2131879443375239465">@dun4ev</a><br>In the AI-built mechanical hand, select Analysis and press 2. As the index finger curls, the piston readout moves from 0.0 to 19.9 mm and three joint angles change alongside it.
+
+  https://github.com/user-attachments/assets/e1c13fa3-aeb7-48be-a08c-47e1fb8b5d7d
+
+  <a href="https://r05-kinetic-hand.j15.chatgpt.site/en/">Try the mechanical hand</a>
+
+- <a id="case-hidden-pen-motion"></a><strong>Can a model read a sentence when the pen tip is hidden?</strong> · 2026-12-12 · <a href="https://x.com/techguyver/status/2131599554143510807">@techguyver</a><br>The model guessed “I’M BETTER THAN CLAUDE” from a video of the pen moving. The writer’s notebook matches all four words. The model called it a low-confidence guess and said its own automated rankings disagreed.
+
+  <img src="https://pbs.twimg.com/media/HZT0dcJbsAAKy1j?format=jpg&amp;name=medium" alt="The model’s low-confidence guess beside an estimated pen path and a replay of the source video" width="448">
+
+  <a href="https://x.com/techguyver/status/2131601418729771224">Compare the notebook and the original recording</a>
+
+  <details>
+  <summary>Check the four handwritten lines</summary>
+
+  <p>The model reported testing 720 combinations against English word patterns. A random string would help separate motion tracking from contextual guessing.</p>
+
+  <p><a href="https://pbs.twimg.com/media/HZT3DO6boAAHFbf?format=jpg&amp;name=small">Read the follow-up</a></p>
+
+  </details>
 
 - <a id="case-tennis-rally-sound"></a><strong>Use racket sounds to reconstruct a tennis rally in 3D</strong> · 2026-12-12 · <a href="https://x.com/SadAlbert10/status/2131475030559293931">@SadAlbert10</a><br>@SadAlbert10 shared the input clip, an AI-generated rally seen from one angle. In OpenAI’s interactive demo, Astra combines racket sounds with visible motion to estimate the ball’s path over the net and mark its bounces from above.
 

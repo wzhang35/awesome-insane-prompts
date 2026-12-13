@@ -1,5 +1,102 @@
 [
   {
+    "id": "footage-story-beats",
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@hitmanhabibi",
+    "source_language": "en",
+    "source_date": "2026-12-13",
+    "added_on": "2026-12-13",
+    "url": "https://x.com/hitmanhabibi/status/2131858411608260750",
+    "title": "Find the punchline 82 seconds after the setup",
+    "significance": "An AI-built footage library paired a possible joke about failing a quest at 38:29 with the on-screen failure at 39:51. It grouped both moments with the retry and the win, then flagged the mic lines for the editor to check by ear.",
+    "summary": "The archive report lists 177 hours and 29 minutes of footage, 32,625 sampled frames and 76 timestamped moments across 29 stories. The streamer authorized video uploads only for short, prechecked excerpts.",
+    "result": {
+      "url": "https://pbs.twimg.com/media/HZXh7KCW4AAbRIg?format=jpg&name=medium",
+      "label": "See how the archive was sampled",
+      "image": "https://pbs.twimg.com/media/HZXh7KOWQAAl5K9?format=jpg&name=large",
+      "image_link": "https://x.com/hitmanhabibi/status/2131858411608260750/photo/1",
+      "alt": "Footage library with four story beats, source timestamps and separate microphone and team chat tracks"
+    },
+    "followup": {
+      "url": "https://x.com/hitmanhabibi/status/2131858411608260750/photo/2",
+      "label": "How much footage did the AI review?"
+    }
+  },
+  {
+    "id": "mechanical-finger-travel",
+    "group": "make",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "@dun4ev",
+    "source_language": "en",
+    "source_date": "2026-12-13",
+    "added_on": "2026-12-13",
+    "url": "https://x.com/dun4ev/status/2131879443375239465",
+    "title": "Measure a piston stroke by curling a virtual finger",
+    "significance": "In the AI-built mechanical hand, select Analysis and press 2. As the index finger curls, the piston readout moves from 0.0 to 19.9 mm and three joint angles change alongside it.",
+    "summary": "At full curl the simulation shows joint angles of 77°, 95° and 57°. The measurements describe the virtual model.",
+    "result": {
+      "url": "https://r05-kinetic-hand.j15.chatgpt.site/en/",
+      "label": "Try the mechanical hand",
+      "video": "https://r05-kinetic-hand.j15.chatgpt.site/R05-Furnace.mp4",
+      "video_seconds": 10,
+      "github_video": "https://github.com/user-attachments/assets/e1c13fa3-aeb7-48be-a08c-47e1fb8b5d7d"
+    }
+  },
+  {
+    "id": "hidden-pen-motion",
+    "group": "challenge",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "@techguyver",
+    "source_language": "en",
+    "source_date": "2026-12-12",
+    "added_on": "2026-12-13",
+    "url": "https://x.com/techguyver/status/2131599554143510807",
+    "title": "Can a model read a sentence when the pen tip is hidden?",
+    "significance": "The model guessed “I’M BETTER THAN CLAUDE” from a video of the pen moving. The writer’s notebook matches all four words. The model called it a low-confidence guess and said its own automated rankings disagreed.",
+    "summary": "The model reported testing 720 combinations against English word patterns. A random string would help separate motion tracking from contextual guessing.",
+    "result": {
+      "url": "https://x.com/techguyver/status/2131601418729771224",
+      "label": "Compare the notebook and the original recording",
+      "image": "https://pbs.twimg.com/media/HZT0dcJbsAAKy1j?format=jpg&name=medium",
+      "image_link": "https://x.com/techguyver/status/2131599554143510807/photo/1",
+      "alt": "The model’s low-confidence guess beside an estimated pen path and a replay of the source video"
+    },
+    "followup": {
+      "url": "https://pbs.twimg.com/media/HZT3DO6boAAHFbf?format=jpg&name=small",
+      "label": "Check the four handwritten lines"
+    }
+  },
+  {
+    "id": "drawing-timelapse-evidence",
+    "group": "challenge",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@toyxyz3",
+    "source_language": "en",
+    "source_date": "2026-12-12",
+    "added_on": "2026-12-13",
+    "url": "https://x.com/toyxyz3/status/2131669576094249384",
+    "title": "Test what a drawing timelapse can prove",
+    "significance": "Given a reference image, the model made a timelapse that progresses from construction lines to ink and shading. Even the layer panel was part of the prompt. The video alone can’t establish who drew the picture.",
+    "summary": "The author asked for a simulated drawing process and a final view of the layers separated in 3D.",
+    "excerpt": "Display a list of individual layers on the right side of the video, with each layer clearly labeled in English.",
+    "result": {
+      "url": "https://x.com/toyxyz3/status/2131839953026072838",
+      "label": "Read the full prompt",
+      "video": "https://video.twimg.com/amplify_video/2131669413120397312/vid/avc1/1600x1402/8lXvlutUMK1Gcav9.mp4?tag=29",
+      "video_seconds": 20,
+      "github_video": "https://github.com/user-attachments/assets/7b821e3a-48cf-409c-92af-909d63e88730"
+    },
+    "followup": {
+      "url": "https://x.com/toyxyz3/status/2131839433884438846",
+      "label": "How the reference image was used"
+    }
+  },
+  {
     "id": "qingming-shot-review",
     "group": "challenge",
     "task": "create",
