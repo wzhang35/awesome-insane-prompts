@@ -59,6 +59,21 @@
 
   </details>
 
+- <a id="case-fork-a-word"></a><strong>Fork a story at a word the model almost chose</strong> · 2026-12-12 · <a href="https://x.com/deepfates/status/2131596417621967294">@deepfates</a><br>In Inky’s sample draft, the writer can click “gimbal” and pick “casing” or “ring.” Inky keeps the original ending on one branch and asks the model to continue from the replacement on another.
+
+  <img src="https://raw.githubusercontent.com/deepfates/inky/c94de7e0831f600759fb13725a71277d2e24d05c/docs/screenshots/theme-paper.png" alt="An Inky draft with gimbal selected, alternatives including casing and ring, and a map of the branches" width="720">
+
+  <a href="https://github.com/deepfates/inky#click-any-word-to-fork-history">Try word branching in Inky</a>
+
+  <details>
+  <summary>How the editor preserves the original ending</summary>
+
+  <p>We tested the draft editor’s word selection code with both alternatives and stopped at the generation request. Each kept the original text and its child branch. We did not run the model or test the separate prediction tree.</p>
+
+  <p><a href="https://github.com/deepfates/inky/blob/c94de7e0831f600759fb13725a71277d2e24d05c/frontend/src/App.tsx#L808-L869">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-drawing-timelapse-evidence"></a><strong>Test what a drawing timelapse can prove</strong> · 2026-12-12 · <a href="https://x.com/toyxyz3/status/2131669576094249384">@toyxyz3</a><br>Given a reference image, the model made a timelapse that progresses from construction lines to ink and shading. Even the layer panel was part of the prompt. The video alone can’t establish who drew the picture.
 
   https://github.com/user-attachments/assets/7b821e3a-48cf-409c-92af-909d63e88730
@@ -293,6 +308,21 @@
   </details>
 
 ## Product & knowledge work
+
+- <a id="case-spoken-map-handoff"></a><strong>Catch a voice agent moving ahead of a map request</strong> · 2026-12-15 · <a href="https://x.com/kyle_e_walker/status/2132592022380745062">@kyle_e_walker</a><br>Kyle Walker says Skydive started typing geometry = TRUE before he finished asking it to map his Census data in R. That option fetches the boundaries along with the data. The agent also got ahead of him in a less helpful way.
+
+  <blockquote>It was doing stuff I didn’t ask for like saving the R script</blockquote>
+
+  <a href="https://x.com/kyle_e_walker/status/2132596051693723948">Read what Walker was saying when the code appeared</a>
+
+  <details>
+  <summary>Read Walker’s account of the extra save</summary>
+
+  <p>Walker shared a recording of his Positron session. His replies describe the timing and the extra save. For a trial run, use a copy of the script and ask the agent to pause before saving.</p>
+
+  <p><a href="https://x.com/kyle_e_walker/status/2132610272552739177">Read the follow-up</a></p>
+
+  </details>
 
 - <a id="case-adaptive-ai-interviews"></a><strong>Give a large survey an interviewer that can ask follow-up questions</strong> · 2026-12-11 · <a href="https://x.com/AnthropicAI/status/2131077830750732795">@AnthropicAI</a><br>Claude asked tailored follow-up questions in Anthropic’s study. The researchers revised its suggested categories by hand and published 187,098 interviews that participants agreed to share.
 

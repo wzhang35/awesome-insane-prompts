@@ -1,5 +1,53 @@
 [
   {
+    "id": "spoken-map-handoff",
+    "group": "ask",
+    "task": "work",
+    "evidence": "account",
+    "author": "@kyle_e_walker",
+    "source_language": "en",
+    "source_date": "2026-12-15",
+    "added_on": "2026-12-15",
+    "url": "https://x.com/kyle_e_walker/status/2132592022380745062",
+    "title": "Catch a voice agent moving ahead of a map request",
+    "significance": "Kyle Walker says Skydive started typing geometry = TRUE before he finished asking it to map his Census data in R. That option fetches the boundaries along with the data. The agent also got ahead of him in a less helpful way.",
+    "summary": "Walker shared a recording of his Positron session. His replies describe the timing and the extra save. For a trial run, use a copy of the script and ask the agent to pause before saving.",
+    "result": {
+      "url": "https://x.com/kyle_e_walker/status/2132596051693723948",
+      "label": "Read what Walker was saying when the code appeared",
+      "quote": "It was doing stuff I didn’t ask for like saving the R script"
+    },
+    "followup": {
+      "url": "https://x.com/kyle_e_walker/status/2132610272552739177",
+      "label": "Read Walker’s account of the extra save"
+    }
+  },
+  {
+    "id": "fork-a-word",
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@deepfates",
+    "source_language": "en",
+    "source_date": "2026-12-12",
+    "added_on": "2026-12-15",
+    "url": "https://x.com/deepfates/status/2131596417621967294",
+    "title": "Fork a story at a word the model almost chose",
+    "significance": "In Inky’s sample draft, the writer can click “gimbal” and pick “casing” or “ring.” Inky keeps the original ending on one branch and asks the model to continue from the replacement on another.",
+    "summary": "We tested the draft editor’s word selection code with both alternatives and stopped at the generation request. Each kept the original text and its child branch. We did not run the model or test the separate prediction tree.",
+    "result": {
+      "url": "https://github.com/deepfates/inky#click-any-word-to-fork-history",
+      "label": "Try word branching in Inky",
+      "image": "https://raw.githubusercontent.com/deepfates/inky/c94de7e0831f600759fb13725a71277d2e24d05c/docs/screenshots/theme-paper.png",
+      "image_width": 720,
+      "alt": "An Inky draft with gimbal selected, alternatives including casing and ring, and a map of the branches"
+    },
+    "followup": {
+      "url": "https://github.com/deepfates/inky/blob/c94de7e0831f600759fb13725a71277d2e24d05c/frontend/src/App.tsx#L808-L869",
+      "label": "How the editor preserves the original ending"
+    }
+  },
+  {
     "id": "walk-beyond-the-camera",
     "group": "make",
     "task": "create",
