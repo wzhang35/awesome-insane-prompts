@@ -14,6 +14,36 @@
 
 ## Creative work
 
+- <a id="case-walk-beyond-the-camera"></a><strong>Walk beyond the path of a phone camera</strong> · 2026-12-14 · <a href="https://x.com/iVinay/status/2132196698084807115">@iVinay</a><br>Vinay used AI to turn a 29.5-second iPhone video into a 3D street. Open Compare, find the blue sedan in frame 3 of 9, then choose View in 3D to walk away from the camera’s route.
+
+  <img src="https://duboce-walk.layerpath.chatgpt.site/frames/c-005.jpg" alt="Reconstructed street at 7.4 seconds with a lamp, a blue sedan and a row of gabled houses" width="300">
+
+  <a href="https://duboce-walk.layerpath.chatgpt.site/">Walk down the street</a>
+
+  <details>
+  <summary>See the prompt and the author’s camera estimates</summary>
+
+  <p>At 7.4 seconds, the lamp and blue car line up roughly with the recording. The house fronts and car shapes show where the reconstruction takes liberties.</p>
+
+  <p><a href="https://x.com/iVinay/status/2132196699594768424">Read the follow-up</a></p>
+
+  </details>
+
+- <a id="case-animation-layer-breakdown"></a><strong>Ask for a second film that shows how the first was made</strong> · 2026-12-14 · <a href="https://x.com/simonw/status/2132238660703842669">@simonw</a><br>Simon Willison asked the AI that animated six three-panel images to show how it did it. The second film shows the original still, moving cutout, patched background and finished shot side by side.
+
+  https://github.com/user-attachments/assets/4f83294b-fe70-47f2-9a23-7758c7b9177d
+
+  <a href="https://github.com/simonw/zero-likes/tree/e73f43fb6e965c35ea1dc71b767d479785b93286">Inspect the source art and rendering code</a>
+
+  <details>
+  <summary>Watch the original short and read the walkthrough</summary>
+
+  <p>Watch the cat lift off on a banana. The background fills in behind the moving cutout. Willison published the artwork, masks and code for both videos.</p>
+
+  <p><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-footage-story-beats"></a><strong>Find the punchline 82 seconds after the setup</strong> · 2026-12-13 · <a href="https://x.com/hitmanhabibi/status/2131858411608260750">@hitmanhabibi</a><br>An AI-built footage library paired a possible joke about failing a quest at 38:29 with the on-screen failure at 39:51. It grouped both moments with the retry and the win, then flagged the mic lines for the editor to check by ear.
 
   <img src="https://pbs.twimg.com/media/HZXh7KOWQAAl5K9?format=jpg&amp;name=large" alt="Footage library with four story beats, source timestamps and separate microphone and team chat tracks" width="448">
@@ -411,6 +441,23 @@
   <a href="https://ishanr.ai/writing/cities-skylines-ai/">See the bridge preview and how the agents used it</a>
 
 ## Everyday life
+
+- <a id="case-desk-glare"></a><strong>Block glare without shading the whole desk</strong> · 2026-12-13 · <a href="https://x.com/_hansonw/status/2131932917278654816">@_hansonw</a><br>Hanson Wen gave the AI a LiDAR scan of his room, seven photos and his location. In the simulation, lowering the blind 37 cm shielded his eyes and screens. Shading the whole desk took 133 cm.
+
+  <img src="https://pbs.twimg.com/media/HZYk109bgAEgNxV?format=jpg&amp;name=medium" alt="A photograph above a simulation showing a narrow streak of light beside the desk leg and a larger patch on the floor" width="448">
+
+  <a href="https://x.com/_hansonw/status/2131932920793403749">Compare the two blind heights</a>
+
+  <details>
+  <summary>Why could the blind go back up at noon?</summary>
+
+  <p>The photo and simulation both show a thin stripe of light beside the desk leg. Wen also tested a gap between windows across the street. When he filled it with glass in the simulation, a 40-minute break from glare around noon disappeared.</p>
+
+  <p><a href="https://x.com/_hansonw/status/2131932922471207216">Read the follow-up</a></p>
+
+  <p><a href="https://x.com/_hansonw/status/2131932918906028343">See the source of this image</a></p>
+
+  </details>
 
 - <a id="case-sheep-gate"></a><strong>Give Claude the night shift at the sheep pen</strong> · 2026-11-20 · <a href="https://x.com/tlrobinson/status/2123594585503068273">@tlrobinson</a><br>Claude watches the camera, dispenses feed and operates the gate. The owner says it tries again when a sheep slips back out.
 

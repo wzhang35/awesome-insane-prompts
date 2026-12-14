@@ -1,5 +1,81 @@
 [
   {
+    "id": "walk-beyond-the-camera",
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@iVinay",
+    "source_language": "en",
+    "source_date": "2026-12-14",
+    "added_on": "2026-12-14",
+    "url": "https://x.com/iVinay/status/2132196698084807115",
+    "title": "Walk beyond the path of a phone camera",
+    "significance": "Vinay used AI to turn a 29.5-second iPhone video into a 3D street. Open Compare, find the blue sedan in frame 3 of 9, then choose View in 3D to walk away from the camera’s route.",
+    "summary": "At 7.4 seconds, the lamp and blue car line up roughly with the recording. The house fronts and car shapes show where the reconstruction takes liberties.",
+    "result": {
+      "url": "https://duboce-walk.layerpath.chatgpt.site/",
+      "label": "Walk down the street",
+      "image": "https://duboce-walk.layerpath.chatgpt.site/frames/c-005.jpg",
+      "image_link": "https://duboce-walk.layerpath.chatgpt.site/",
+      "image_width": 300,
+      "alt": "Reconstructed street at 7.4 seconds with a lamp, a blue sedan and a row of gabled houses"
+    },
+    "followup": {
+      "url": "https://x.com/iVinay/status/2132196699594768424",
+      "label": "See the prompt and the author’s camera estimates"
+    }
+  },
+  {
+    "id": "animation-layer-breakdown",
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@simonw",
+    "source_language": "en",
+    "source_date": "2026-12-14",
+    "added_on": "2026-12-14",
+    "url": "https://x.com/simonw/status/2132238660703842669",
+    "title": "Ask for a second film that shows how the first was made",
+    "significance": "Simon Willison asked the AI that animated six three-panel images to show how it did it. The second film shows the original still, moving cutout, patched background and finished shot side by side.",
+    "summary": "Watch the cat lift off on a banana. The background fills in behind the moving cutout. Willison published the artwork, masks and code for both videos.",
+    "result": {
+      "url": "https://github.com/simonw/zero-likes/tree/e73f43fb6e965c35ea1dc71b767d479785b93286",
+      "label": "Inspect the source art and rendering code",
+      "video": "https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4",
+      "video_seconds": 21,
+      "github_video": "https://github.com/user-attachments/assets/4f83294b-fe70-47f2-9a23-7758c7b9177d"
+    },
+    "followup": {
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "label": "Watch the original short and read the walkthrough"
+    }
+  },
+  {
+    "id": "desk-glare",
+    "group": "challenge",
+    "task": "life",
+    "evidence": "artifact",
+    "author": "@_hansonw",
+    "source_language": "en",
+    "source_date": "2026-12-13",
+    "added_on": "2026-12-14",
+    "url": "https://x.com/_hansonw/status/2131932917278654816",
+    "title": "Block glare without shading the whole desk",
+    "significance": "Hanson Wen gave the AI a LiDAR scan of his room, seven photos and his location. In the simulation, lowering the blind 37 cm shielded his eyes and screens. Shading the whole desk took 133 cm.",
+    "summary": "The photo and simulation both show a thin stripe of light beside the desk leg. Wen also tested a gap between windows across the street. When he filled it with glass in the simulation, a 40-minute break from glare around noon disappeared.",
+    "result": {
+      "url": "https://x.com/_hansonw/status/2131932920793403749",
+      "label": "Compare the two blind heights",
+      "image": "https://pbs.twimg.com/media/HZYk109bgAEgNxV?format=jpg&name=medium",
+      "image_link": "https://x.com/_hansonw/status/2131932918906028343",
+      "alt": "A photograph above a simulation showing a narrow streak of light beside the desk leg and a larger patch on the floor"
+    },
+    "followup": {
+      "url": "https://x.com/_hansonw/status/2131932922471207216",
+      "label": "Why could the blind go back up at noon?"
+    }
+  },
+  {
     "id": "footage-story-beats",
     "group": "make",
     "task": "create",
