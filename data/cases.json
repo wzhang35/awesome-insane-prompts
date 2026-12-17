@@ -1,5 +1,102 @@
 [
   {
+    "id": "mountains-in-a-canyon",
+    "group": "make",
+    "task": "learn",
+    "evidence": "artifact",
+    "author": "@simonw",
+    "source_language": "en",
+    "source_date": "2026-12-18",
+    "added_on": "2026-12-18",
+    "url": "https://x.com/simonw/status/2133702879563465154",
+    "title": "Fit a Welsh mountain range inside the Grand Canyon",
+    "significance": "Simon Willison used GPT-6.3 Astra to build a 3D test of whether the Brecon Beacons would fit inside the Grand Canyon. Upright, the range sticks out 499 m above the South Rim. Upside down, it clears the rim by 58 m.",
+    "summary": "Choose Full range and South Rim, then open Compare fits and select the upside-down result. We checked that the top sits at 2,042 m against the 2,100 m reference. This is a geometric fit in a terrain model. The rock need not balance.",
+    "result": {
+      "url": "https://tools.simonwillison.net/fits-in-grand-canyon",
+      "label": "Flip the mountains and compare ten ranges",
+      "video": "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4",
+      "github_video": "https://github.com/user-attachments/assets/3ed72932-93bd-41e3-b34e-a5787ded0538"
+    },
+    "followup": {
+      "url": "https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6",
+      "label": "Read the prompts and terrain assumptions"
+    }
+  },
+  {
+    "id": "desk-typing-vietnamese",
+    "group": "challenge",
+    "task": "life",
+    "evidence": "exchange",
+    "author": "@tdinh_me",
+    "source_language": "en",
+    "source_date": "2026-12-17",
+    "added_on": "2026-12-18",
+    "url": "https://x.com/tdinh_me/status/2133458888548925917",
+    "title": "Switch languages on an imaginary keyboard",
+    "significance": "Tony Dinh tapped on a bare table and sent the clip with “try this one”. The reply identified Vietnamese typed with Telex on a Dvorak layout and returned two paragraphs with accents.",
+    "summary": "Dinh says he switched languages without telling the model and mistyped several keys. The screenshot shows 16 minutes and 11 seconds of work in an ongoing chat. He reports a perfect match. We could not check it against a transcript made before the test.",
+    "result": {
+      "url": "https://x.com/tdinh_me/status/2133447306611700168",
+      "label": "Watch Dinh’s original input clip",
+      "image": "https://pbs.twimg.com/media/HZuRU5HaoAArdEb?format=jpg&name=large",
+      "image_width": 650,
+      "alt": "Dinh’s follow-up request and the reply identifying Vietnamese, Telex and Dvorak above two paragraphs of predicted text"
+    },
+    "followup": {
+      "url": "https://x.com/localghost/status/2133295916090261980",
+      "label": "See Aaron Ng’s original desk-typing experiment"
+    }
+  },
+  {
+    "id": "silent-teammates",
+    "group": "explain",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@Thom_Wolf",
+    "source_language": "en",
+    "source_date": "2026-12-18",
+    "added_on": "2026-12-18",
+    "url": "https://x.com/Thom_Wolf/status/2133692071576023145",
+    "title": "Test whether better solo solvers make worse teammates",
+    "significance": "Training on correct solo solutions raised individual math accuracy from 50.5% to 54.2%. In teams of four, accuracy fell from 69.8% to 60.6%. In 57.6% of those teams, nobody posted a message.",
+    "summary": "The SmolSwarm researchers scored each member’s answer on AoPS Bench. Training on successful collaborations instead brought four-agent accuracy to 76%. When testing a team, count how often anyone shares a check or a correction alongside the final scores.",
+    "result": {
+      "url": "https://huggingface.co/blog/smolswarm",
+      "label": "Compare the solo and team training runs",
+      "quote": "Nearly 80% of Solo-SFT agents never posted a message, and over half of all teams completed their task without exchanging a single message."
+    },
+    "followup": {
+      "url": "https://github.com/huggingface/smol-swarm",
+      "label": "Inspect the training and evaluation code"
+    }
+  },
+  {
+    "id": "clean-a-copy",
+    "group": "ask",
+    "task": "work",
+    "evidence": "artifact",
+    "author": "@simonw",
+    "source_language": "en",
+    "source_date": "2026-12-16",
+    "added_on": "2026-12-18",
+    "url": "https://x.com/simonw/status/2133026223786012790",
+    "title": "Ask for a second database you can check against the first",
+    "significance": "Simon Willison sent a copy of one table to a cloud sandbox with outbound internet access off. The agent flagged data problems, then returned both a cleaned CSV and a SQLite database he could open beside the original.",
+    "summary": "At 2:05, follow the second conversation. The script trims text, turns blank strings into nulls and drops empty columns. At 3:08 Willison attaches the new database. Compare the changed rows before adopting any of those rules.",
+    "result": {
+      "url": "https://datasette.io/videos/day-15-fly-sprites",
+      "label": "Follow the demo and timestamped transcript",
+      "image": "https://datasette.io/static/videos/day-15-fly-sprites/frame-175.jpg",
+      "image_width": 680,
+      "alt": "Python cleanup rules followed by download links for the cleaned CSV and SQLite database"
+    },
+    "followup": {
+      "url": "https://fly.io/blog/sprites-2/",
+      "label": "How the sandbox works"
+    }
+  },
+  {
     "id": "spoken-map-handoff",
     "group": "ask",
     "task": "work",

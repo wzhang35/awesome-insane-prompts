@@ -207,6 +207,21 @@
 
 ## Learning & teaching
 
+- <a id="case-mountains-in-a-canyon"></a><strong>Fit a Welsh mountain range inside the Grand Canyon</strong> · 2026-12-18 · <a href="https://x.com/simonw/status/2133702879563465154">@simonw</a><br>Simon Willison used GPT-6.3 Astra to build a 3D test of whether the Brecon Beacons would fit inside the Grand Canyon. Upright, the range sticks out 499 m above the South Rim. Upside down, it clears the rim by 58 m.
+
+  https://github.com/user-attachments/assets/3ed72932-93bd-41e3-b34e-a5787ded0538
+
+  <a href="https://tools.simonwillison.net/fits-in-grand-canyon">Flip the mountains and compare ten ranges</a>
+
+  <details>
+  <summary>Read the prompts and terrain assumptions</summary>
+
+  <p>Choose Full range and South Rim, then open Compare fits and select the upside-down result. We checked that the top sits at 2,042 m against the 2,100 m reference. This is a geometric fit in a terrain model. The rock need not balance.</p>
+
+  <p><a href="https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-mechanical-finger-travel"></a><strong>Measure a piston stroke by curling a virtual finger</strong> · 2026-12-13 · <a href="https://x.com/dun4ev/status/2131879443375239465">@dun4ev</a><br>In the AI-built mechanical hand, select Analysis and press 2. As the index finger curls, the piston readout moves from 0.0 to 19.9 mm and three joint angles change alongside it.
 
   https://github.com/user-attachments/assets/e1c13fa3-aeb7-48be-a08c-47e1fb8b5d7d
@@ -309,6 +324,21 @@
 
 ## Product & knowledge work
 
+- <a id="case-clean-a-copy"></a><strong>Ask for a second database you can check against the first</strong> · 2026-12-16 · <a href="https://x.com/simonw/status/2133026223786012790">@simonw</a><br>Simon Willison sent a copy of one table to a cloud sandbox with outbound internet access off. The agent flagged data problems, then returned both a cleaned CSV and a SQLite database he could open beside the original.
+
+  <img src="https://datasette.io/static/videos/day-15-fly-sprites/frame-175.jpg" alt="Python cleanup rules followed by download links for the cleaned CSV and SQLite database" width="680">
+
+  <a href="https://datasette.io/videos/day-15-fly-sprites">Follow the demo and timestamped transcript</a>
+
+  <details>
+  <summary>How the sandbox works</summary>
+
+  <p>At 2:05, follow the second conversation. The script trims text, turns blank strings into nulls and drops empty columns. At 3:08 Willison attaches the new database. Compare the changed rows before adopting any of those rules.</p>
+
+  <p><a href="https://fly.io/blog/sprites-2/">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-spoken-map-handoff"></a><strong>Catch a voice agent moving ahead of a map request</strong> · 2026-12-15 · <a href="https://x.com/kyle_e_walker/status/2132592022380745062">@kyle_e_walker</a><br>Kyle Walker says Skydive started typing geometry = TRUE before he finished asking it to map his Census data in R. That option fetches the boundaries along with the data. The agent also got ahead of him in a less helpful way.
 
   <blockquote>It was doing stuff I didn’t ask for like saving the R script</blockquote>
@@ -400,6 +430,21 @@
 
 ## Software & evaluation
 
+- <a id="case-silent-teammates"></a><strong>Test whether better solo solvers make worse teammates</strong> · 2026-12-18 · <a href="https://x.com/Thom_Wolf/status/2133692071576023145">@Thom_Wolf</a><br>Training on correct solo solutions raised individual math accuracy from 50.5% to 54.2%. In teams of four, accuracy fell from 69.8% to 60.6%. In 57.6% of those teams, nobody posted a message.
+
+  <blockquote>Nearly 80% of Solo-SFT agents never posted a message, and over half of all teams completed their task without exchanging a single message.</blockquote>
+
+  <a href="https://huggingface.co/blog/smolswarm">Compare the solo and team training runs</a>
+
+  <details>
+  <summary>Inspect the training and evaluation code</summary>
+
+  <p>The SmolSwarm researchers scored each member’s answer on AoPS Bench. Training on successful collaborations instead brought four-agent accuracy to 76%. When testing a team, count how often anyone shares a check or a correction alongside the final scores.</p>
+
+  <p><a href="https://github.com/huggingface/smol-swarm">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-ancient-atlas-id-audit"></a><strong>Check where an AI-generated database ID actually points</strong> · 2026-12-11 · <a href="https://x.com/BenchStack/status/2131202616873099555">@BenchStack</a><br>In the atlas maker’s audit, all 47 AI-suggested place IDs returned HTTP 200. Comparing the returned place names caught 14 wrong matches, including a one-digit error that put Tyre at Tricomia.
 
   <img src="https://pbs.twimg.com/media/HZONdQGaMAAJdTY?format=jpg&amp;name=medium" alt="The author’s audit map shows mistaken AI-suggested locations and their corrected pins" width="448">
@@ -471,6 +516,21 @@
   <a href="https://ishanr.ai/writing/cities-skylines-ai/">See the bridge preview and how the agents used it</a>
 
 ## Everyday life
+
+- <a id="case-desk-typing-vietnamese"></a><strong>Switch languages on an imaginary keyboard</strong> · 2026-12-17 · <a href="https://x.com/tdinh_me/status/2133458888548925917">@tdinh_me</a><br>Tony Dinh tapped on a bare table and sent the clip with “try this one”. The reply identified Vietnamese typed with Telex on a Dvorak layout and returned two paragraphs with accents.
+
+  <img src="https://pbs.twimg.com/media/HZuRU5HaoAArdEb?format=jpg&amp;name=large" alt="Dinh’s follow-up request and the reply identifying Vietnamese, Telex and Dvorak above two paragraphs of predicted text" width="650">
+
+  <a href="https://x.com/tdinh_me/status/2133447306611700168">Watch Dinh’s original input clip</a>
+
+  <details>
+  <summary>See Aaron Ng’s original desk-typing experiment</summary>
+
+  <p>Dinh says he switched languages without telling the model and mistyped several keys. The screenshot shows 16 minutes and 11 seconds of work in an ongoing chat. He reports a perfect match. We could not check it against a transcript made before the test.</p>
+
+  <p><a href="https://x.com/localghost/status/2133295916090261980">Read the follow-up</a></p>
+
+  </details>
 
 - <a id="case-desk-glare"></a><strong>Block glare without shading the whole desk</strong> · 2026-12-13 · <a href="https://x.com/_hansonw/status/2131932917278654816">@_hansonw</a><br>Hanson Wen gave the AI a LiDAR scan of his room, seven photos and his location. In the simulation, lowering the blind 37 cm shielded his eyes and screens. Shading the whole desk took 133 cm.
 
