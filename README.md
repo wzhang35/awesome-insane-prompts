@@ -207,7 +207,7 @@
 
 ## Learning & teaching
 
-- <a id="case-mountains-in-a-canyon"></a><strong>Fit a Welsh mountain range inside the Grand Canyon</strong> · 2026-12-18 · <a href="https://x.com/simonw/status/2133702879563465154">@simonw</a><br>Simon Willison used GPT-6.3 Astra to build a 3D test of whether the Brecon Beacons would fit inside the Grand Canyon. Upright, the range sticks out 499 m above the South Rim. Upside down, it clears the rim by 58 m.
+- <a id="case-mountains-in-a-canyon"></a><strong>Fit a Welsh mountain range inside the Grand Canyon</strong> · 2026-12-18 · <a href="https://x.com/simonw/status/2133702879563465154">@simonw</a><br>Simon Willison used GPT-6.3 Astra to test whether a 70.25 km² section of the Brecon Beacons fits inside the Grand Canyon. In the best placements tested, it rises 499 m above the South Rim upright and clears it by 58 m upside down.
 
   https://github.com/user-attachments/assets/3ed72932-93bd-41e3-b34e-a5787ded0538
 
@@ -430,6 +430,21 @@
 
 ## Software & evaluation
 
+- <a id="case-pelican-playtest"></a><strong>Give 25 playtesters different jobs in the same game</strong> · 2026-12-19 · <a href="https://x.com/GoogleDeepMind/status/2134045838598893973">@GoogleDeepMind</a><br>Google sent 25 AI players into a 3D cycling game, each with a different feature to test. One fix removed a blur effect that obscured the bike when the player opened X-Ray mode.
+
+  <img src="https://i.ytimg.com/vi_webp/D_KMlyXzBtQ/maxresdefault.webp" alt="Google’s second fix shows the bike in X-Ray mode with the opening blur removed" width="660">
+
+  <a href="https://www.youtube.com/watch?v=D_KMlyXzBtQ">Watch the playtests and four fixes</a>
+
+  <details>
+  <summary>Find Pelican Swarm QA in Google’s demos</summary>
+
+  <p>Gemini Neon assigned the tests to Gemini Helium agents, sorted their reports and replayed the browser checks after fixing four bugs, according to Google. Try assigning each tester a different starting state and asking for the exact steps to replay after the fix.</p>
+
+  <p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Read the follow-up</a></p>
+
+  </details>
+
 - <a id="case-silent-teammates"></a><strong>Test whether better solo solvers make worse teammates</strong> · 2026-12-18 · <a href="https://x.com/Thom_Wolf/status/2133692071576023145">@Thom_Wolf</a><br>Training on correct solo solutions raised individual math accuracy from 50.5% to 54.2%. In teams of four, accuracy fell from 69.8% to 60.6%. In 57.6% of those teams, nobody posted a message.
 
   <blockquote>Nearly 80% of Solo-SFT agents never posted a message, and over half of all teams completed their task without exchanging a single message.</blockquote>
@@ -437,11 +452,11 @@
   <a href="https://huggingface.co/blog/smolswarm">Compare the solo and team training runs</a>
 
   <details>
-  <summary>Inspect the training and evaluation code</summary>
+  <summary>Check which training examples pass the filter</summary>
 
-  <p>The SmolSwarm researchers scored each member’s answer on AoPS Bench. Training on successful collaborations instead brought four-agent accuracy to 76%. When testing a team, count how often anyone shares a check or a correction alongside the final scores.</p>
+  <p>The SmolSwarm researchers report 76% individual accuracy on AoPS Bench for agents working in fours after training on collaborative runs. To repeat the experiment, check which runs qualify. The published filter checks the individual answer and message board activity. It does not require a correct team answer, and reading the board can count.</p>
 
-  <p><a href="https://github.com/huggingface/smol-swarm">Read the follow-up</a></p>
+  <p><a href="https://github.com/huggingface/smol-swarm/blob/0777379572dbd3eda7d0545d2c8dfa2472e0db42/data/filter/clean_collab.py#L116-L147">Read the follow-up</a></p>
 
   </details>
 
