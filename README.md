@@ -5,7 +5,7 @@
 <img src="https://pbs.twimg.com/media/HXiFUWLa4AALoS-.jpg?name=medium" alt="The owner’s camera log showing sheep at the enclosure and Claude’s checks on the gate" width="74" height="160" align="right">
 
 - <a href="#case-lidar-earthworks">Search for ancient sites under trees</a>
-- <a href="#case-sheep-gate">Claude runs the sheep gate</a>
+- <a href="#case-sheep-gate">Claude puts four sheep to bed</a>
 - <a href="#case-pelican-playtest">25 AI playtesters in one game</a>
 
 **[Browse all cases](#cases)** · [Creative work](#creative-work) · [Learning & teaching](#learning--teaching) · [Product & knowledge work](#product--knowledge-work) · [Software & evaluation](#software--evaluation) · [Everyday life](#everyday-life)
@@ -394,7 +394,7 @@
 
   </details>
 
-- <a id="case-sheep-gate"></a><strong>Claude runs the sheep gate</strong> ·&nbsp;<a href="https://x.com/tlrobinson/status/2123594585503068273">@tlrobinson</a><br>Claude closed the gate once four sheep were inside, then checked the camera again to make sure they stayed put.
+- <a id="case-sheep-gate"></a><strong>Claude puts four sheep to bed</strong> ·&nbsp;<a href="https://x.com/tlrobinson/status/2123594585503068273">@tlrobinson</a><br>Claude uses feed to bring four sheep into the pen. It checks the camera after closing the gate and tries again if one slips out.
 
   <img src="https://pbs.twimg.com/media/HXiFUWLa4AALoS-.jpg?name=medium" alt="The owner’s camera log showing sheep at the enclosure and Claude’s checks on the gate" width="166" height="360">
 
@@ -403,9 +403,9 @@
 
   <p><a href="https://x.com/tlrobinson/status/2123594585503068273/photo/1">See the camera log</a></p>
 
-  <p>Four sheep are inside. Claude closes the gate, then checks the camera again to see if all four stayed put. The owner says it tries again if a sheep slips out.</p>
+  <p>Claude also opens the gate to let the sheep out in the morning.</p>
 
-  <p>Claude could watch the enclosure camera, dispense feed and operate the gate. The follow-up describes a sheep slipping outside as the gate was closing.</p>
+  <p>The owner says a timer serves as a backup and that he checks the camera feed every night.</p>
 
   <p><a href="https://x.com/tlrobinson/status/2123680194305352188">What happens when a sheep walks back out</a></p>
 

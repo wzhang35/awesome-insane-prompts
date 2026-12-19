@@ -552,9 +552,9 @@
     "source_date": "2026-11-20",
     "added_on": "2026-12-03",
     "url": "https://x.com/tlrobinson/status/2123594585503068273",
-    "title": "Claude runs the sheep gate",
-    "significance": "Four sheep are inside. Claude closes the gate, then checks the camera again to see if all four stayed put. The owner says it tries again if a sheep slips out.",
-    "summary": "Claude could watch the enclosure camera, dispense feed and operate the gate. The follow-up describes a sheep slipping outside as the gate was closing.",
+    "title": "Claude puts four sheep to bed",
+    "significance": "Claude also opens the gate to let the sheep out in the morning.",
+    "summary": "The owner says a timer serves as a backup and that he checks the camera feed every night.",
     "result": {
       "url": "https://x.com/tlrobinson/status/2123594585503068273/photo/1",
       "label": "See the camera log",
@@ -570,6 +570,6 @@
       "url": "https://x.com/tlrobinson/status/2123680194305352188",
       "label": "What happens when a sheep walks back out"
     },
-    "preview": "Claude closed the gate once four sheep were inside, then checked the camera again to make sure they stayed put."
+    "preview": "Claude uses feed to bring four sheep into the pen. It checks the camera after closing the gate and tries again if one slips out."
   }
 ]
