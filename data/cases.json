@@ -339,41 +339,6 @@
     "preview": "An AI reviewing a Blender scene spotted two details at a noodle stall. The strips were too evenly spaced and the flour had no palm marks."
   },
   {
-    "id": "football-replay-analysis",
-    "group": "explain",
-    "task": "learn",
-    "evidence": "artifact",
-    "author": "@TheMoustafa_",
-    "source_language": "en",
-    "source_date": "2026-12-12",
-    "added_on": "2026-12-12",
-    "url": "https://x.com/TheMoustafa_/status/2131471102853722370",
-    "title": "A tactical replay of Messi’s goal",
-    "significance": "Where did Egypt’s defense break down on Messi’s goal? Moustafa Elhadary’s 90-second AI replay freezes the play, highlights defenders and draws arrows on the pitch as the narrator explains what happened.",
-    "summary": "Viewers disagreed about one arrow. Did it trace an actual run or show where a defender should have gone? When asking for a breakdown, use separate colors for observed and suggested runs so you can check each one against the replay.",
-    "result": {
-      "url": "https://x.com/TheMoustafa_/status/2131471102853722370",
-      "label": "Watch the replay",
-      "video": "https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/1440x720/kVJX0mP9Nd6ifT6X.mp4?tag=29",
-      "video_seconds": 90,
-      "github_video": "https://github.com/user-attachments/assets/35d3f610-fcae-4c8d-82b2-2441cd03f509"
-    },
-    "followup": {
-      "url": "https://x.com/mathburritos/status/2131493455021150717",
-      "label": "What did the arrow mean?"
-    },
-    "reuse": [
-      {
-        "author": "@TqMiracle18260",
-        "url": "https://x.com/TqMiracle18260/status/2131562369449161098",
-        "summary": "Another creator broke a different play into short chapters with Chinese captions, player markers and arrows.",
-        "result_url": "https://x.com/TqMiracle18260/status/2131562434871820662",
-        "result_label": "Read the Chinese prompt"
-      }
-    ],
-    "preview": "The replay freezes Messi’s goal and marks Egypt’s defenders. Viewers disputed whether one arrow showed a run or a suggestion."
-  },
-  {
     "id": "ancient-atlas-id-audit",
     "group": "explain",
     "task": "build",

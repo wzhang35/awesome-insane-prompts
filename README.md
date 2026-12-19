@@ -219,25 +219,6 @@
 
   </details>
 
-- <a id="case-football-replay-analysis"></a><strong>A tactical replay of Messi’s goal</strong> ·&nbsp;<a href="https://x.com/TheMoustafa_/status/2131471102853722370">@TheMoustafa_</a><br>The replay freezes Messi’s goal and marks Egypt’s defenders. Viewers disputed whether one arrow showed a run or a suggestion.
-
-  <div><a id="media-football-replay-analysis"><div><video src="https://github.com/user-attachments/assets/35d3f610-fcae-4c8d-82b2-2441cd03f509" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p>Where did Egypt’s defense break down on Messi’s goal? Moustafa Elhadary’s 90-second AI replay freezes the play, highlights defenders and draws arrows on the pitch as the narrator explains what happened.</p>
-
-  <p>Viewers disagreed about one arrow. Did it trace an actual run or show where a defender should have gone? When asking for a breakdown, use separate colors for observed and suggested runs so you can check each one against the replay.</p>
-
-  <p><a href="https://x.com/mathburritos/status/2131493455021150717">What did the arrow mean?</a></p>
-
-  <p>Another creator broke a different play into short chapters with Chinese captions, player markers and arrows. · <a href="https://x.com/TqMiracle18260/status/2131562369449161098">@TqMiracle18260</a> · <a href="https://x.com/TqMiracle18260/status/2131562434871820662">Read the Chinese prompt</a></p>
-
-  <p>2026-12-12 · <a href="https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/1440x720/kVJX0mP9Nd6ifT6X.mp4?tag=29">Original video</a></p>
-
-  </details>
-
 - <a id="case-classroom-feedback"></a><strong>Sync EEG with quiz feedback</strong> ·&nbsp;<a href="https://x.com/gdrpaul/status/2127824193475797355">@gdrpaul</a><br>Claude Code synced quiz feedback with the EEG clock. In one session with one student, the trace dipped further after “wrong.”
 
   <img src="https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&amp;name=medium" alt="EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared." width="369" height="360">
