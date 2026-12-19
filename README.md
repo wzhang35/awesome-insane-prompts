@@ -219,25 +219,6 @@
 
   </details>
 
-- <a id="case-tennis-rally-sound"></a><strong>Reconstruct a tennis rally in 3D</strong> ·&nbsp;<a href="https://x.com/SadAlbert10/status/2131475030559293931">@SadAlbert10</a><br>OpenAI’s demo uses motion and racket sounds in an AI-generated clip to estimate where the ball crossed the net and bounced.
-
-  <img src="https://pbs.twimg.com/media/HZTSf4PWAAAvc0Y?format=jpg&amp;name=medium" alt="A yellow ball trail on a tennis clip beside perspective and overhead views, with separate markers for racket hits and bounces" width="552" height="360">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence">Try the rally demo</a></p>
-
-  <p>An AI-generated tennis clip shows a rally from one angle. OpenAI’s demo combines the visible motion and the sound of racket hits to estimate where the ball crossed the net and bounced. The overhead view shows the reconstructed path.</p>
-
-  <p>Replay the racket hit at 5.849 seconds and the bounce at 6.68 seconds on the audio timeline. The demo shows how to check an inferred path against the sound. It gives no measure of line-calling accuracy on real matches.</p>
-
-  <p><a href="https://x.com/TweetsA91248/status/2131560185814487060/photo/1">See the source of this image</a></p>
-
-  <p>2026-12-12</p>
-
-  </details>
-
 - <a id="case-football-replay-analysis"></a><strong>A tactical replay of Messi’s goal</strong> ·&nbsp;<a href="https://x.com/TheMoustafa_/status/2131471102853722370">@TheMoustafa_</a><br>The replay freezes Messi’s goal and marks Egypt’s defenders. Viewers disputed whether one arrow showed a run or a suggestion.
 
   <div><a id="media-football-replay-analysis"><div><video src="https://github.com/user-attachments/assets/35d3f610-fcae-4c8d-82b2-2441cd03f509" controls></video></div></a></div>

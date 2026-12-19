@@ -339,33 +339,6 @@
     "preview": "An AI reviewing a Blender scene spotted two details at a noodle stall. The strips were too evenly spaced and the flour had no palm marks."
   },
   {
-    "id": "tennis-rally-sound",
-    "group": "explain",
-    "task": "learn",
-    "evidence": "artifact",
-    "author": "@SadAlbert10",
-    "source_language": "en",
-    "source_date": "2026-12-12",
-    "added_on": "2026-12-12",
-    "url": "https://x.com/SadAlbert10/status/2131475030559293931",
-    "title": "Reconstruct a tennis rally in 3D",
-    "significance": "An AI-generated tennis clip shows a rally from one angle. OpenAI’s demo combines the visible motion and the sound of racket hits to estimate where the ball crossed the net and bounced. The overhead view shows the reconstructed path.",
-    "summary": "Replay the racket hit at 5.849 seconds and the bounce at 6.68 seconds on the audio timeline. The demo shows how to check an inferred path against the sound. It gives no measure of line-calling accuracy on real matches.",
-    "result": {
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence",
-      "label": "Try the rally demo",
-      "image": "https://pbs.twimg.com/media/HZTSf4PWAAAvc0Y?format=jpg&name=medium",
-      "image_link": "https://x.com/TweetsA91248/status/2131560185814487060/photo/1",
-      "image_width": 560,
-      "alt": "A yellow ball trail on a tennis clip beside perspective and overhead views, with separate markers for racket hits and bounces",
-      "image_size": [
-        1200,
-        783
-      ]
-    },
-    "preview": "OpenAI’s demo uses motion and racket sounds in an AI-generated clip to estimate where the ball crossed the net and bounced."
-  },
-  {
     "id": "football-replay-analysis",
     "group": "explain",
     "task": "learn",
