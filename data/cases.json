@@ -268,9 +268,9 @@
     "source_date": "2026-12-09",
     "added_on": "2026-12-11",
     "url": "https://x.com/amananimates/status/2130557239794794876",
-    "title": "Test scroll animations",
-    "significance": "One storefront plays a 481-frame film as you scroll. Scrolltide gives Claude a script that takes screenshots at five scroll positions on desktop and phone. Matching shots flag places where the animation may have stopped moving.",
-    "summary": "The script captures 0%, 25%, 50%, 75% and 100% scroll. It also checks for horizontal overflow and broken assets.",
+    "title": "A storefront you scroll like a film",
+    "significance": "The Scrolltide skill starts Claude from the working source and assets of a published build and adapts it to a new brief. NAÏADE’s 481-frame sequence reveals product cards as you scroll.",
+    "summary": "The skill captures screenshots at 0%, 25%, 50%, 75% and 100% scroll on desktop and phone. Matching shots help flag a stalled pinned animation. It also checks for horizontal overflow and broken assets.",
     "result": {
       "url": "https://www.scrolltide.co/templates/naiade",
       "label": "Open the storefront",
@@ -279,10 +279,10 @@
       "github_video": "https://github.com/user-attachments/assets/4c82e404-f7e0-44b2-8cc9-37392ddffcf1"
     },
     "followup": {
-      "url": "https://github.com/scrolltide/ai-studio-skill/blob/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/skills/scrolltide-ai-studio/scripts/scrollshot.mjs",
-      "label": "Read the scroll checkpoint script"
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "label": "Get the open-source Claude skill"
     },
-    "preview": "A storefront plays a 481-frame film as you scroll. Screenshots at five positions on desktop and phone help flag where the animation stalls."
+    "preview": "Nano Banana 3 made the visuals. Claude built a storefront where scrolling moves the camera from a night pool to jewelry close-ups."
   },
   {
     "id": "paper-claim-verification",

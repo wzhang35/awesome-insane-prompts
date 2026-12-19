@@ -316,7 +316,7 @@
 
   </details>
 
-- <a id="case-scroll-animation-checkpoints"></a><strong>Test scroll animations</strong> ·&nbsp;<a href="https://x.com/amananimates/status/2130557239794794876">@amananimates</a><br>A storefront plays a 481-frame film as you scroll. Screenshots at five positions on desktop and phone help flag where the animation stalls.
+- <a id="case-scroll-animation-checkpoints"></a><strong>A storefront you scroll like a film</strong> ·&nbsp;<a href="https://x.com/amananimates/status/2130557239794794876">@amananimates</a><br>Nano Banana 3 made the visuals. Claude built a storefront where scrolling moves the camera from a night pool to jewelry close-ups.
 
   <div><a id="media-scroll-animation-checkpoints"><div><video src="https://github.com/user-attachments/assets/4c82e404-f7e0-44b2-8cc9-37392ddffcf1" controls></video></div></a></div>
 
@@ -325,11 +325,11 @@
 
   <p><a href="https://www.scrolltide.co/templates/naiade">Open the storefront</a></p>
 
-  <p>One storefront plays a 481-frame film as you scroll. Scrolltide gives Claude a script that takes screenshots at five scroll positions on desktop and phone. Matching shots flag places where the animation may have stopped moving.</p>
+  <p>The Scrolltide skill starts Claude from the working source and assets of a published build and adapts it to a new brief. NAÏADE’s 481-frame sequence reveals product cards as you scroll.</p>
 
-  <p>The script captures 0%, 25%, 50%, 75% and 100% scroll. It also checks for horizontal overflow and broken assets.</p>
+  <p>The skill captures screenshots at 0%, 25%, 50%, 75% and 100% scroll on desktop and phone. Matching shots help flag a stalled pinned animation. It also checks for horizontal overflow and broken assets.</p>
 
-  <p><a href="https://github.com/scrolltide/ai-studio-skill/blob/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/skills/scrolltide-ai-studio/scripts/scrollshot.mjs">Read the scroll checkpoint script</a></p>
+  <p><a href="https://github.com/scrolltide/ai-studio-skill">Get the open-source Claude skill</a></p>
 
   <p>2026-12-09 · <a href="https://pub-1e5b4001b36b47e28e6a2fb775966a79.r2.dev/previews/naiade.mp4">Original video</a></p>
 
