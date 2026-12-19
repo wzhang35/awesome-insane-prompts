@@ -221,25 +221,6 @@
 
 ## Product & knowledge work
 
-- <a id="case-clean-a-copy"></a><strong>Clean a database in a sandbox</strong> ·&nbsp;<a href="https://x.com/simonw/status/2133026223786012790">@simonw</a><br>A sandboxed agent cleaned a copy of Willison’s table with outbound internet off. It returned CSV and SQLite files for comparison.
-
-  <img src="https://datasette.io/static/videos/day-15-fly-sprites/frame-175.jpg" alt="Python cleanup rules followed by download links for the cleaned CSV and SQLite database" width="608" height="342">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://www.youtube.com/watch?v=qYDOK5alwy8&amp;t=125s">Watch from 2:05</a></p>
-
-  <p>Simon Willison sent a copy of his observations table to an AI in a sandbox with outbound internet access off. The AI turned blank strings into missing values and returned two files he could check against the original, a CSV and a SQLite database.</p>
-
-  <p>At 2:05 Willison approves sending a copy of the table. The script trims text, turns blank strings into nulls and drops empty columns. At 3:08 Willison opens the new database to inspect the result.</p>
-
-  <p><a href="https://datasette.io/videos/day-15-fly-sprites">Read the timestamped walkthrough</a></p>
-
-  <p>2026-12-16</p>
-
-  </details>
-
 - <a id="case-spoken-map-handoff"></a><strong>Map Census data in R by voice</strong> ·&nbsp;<a href="https://x.com/kyle_e_walker/status/2132592022380745062">@kyle_e_walker</a><br>Speaking aloud, Kyle Walker had the agent pull Census data into R and build an interactive map with geographic boundaries.
 
   <div><a id="media-spoken-map-handoff"><div><video src="https://github.com/user-attachments/assets/8faa4c83-1dad-4655-a2d7-7dadd154d129" controls></video></div></a></div>

@@ -105,36 +105,6 @@
     "preview": "Solo training raised individual math accuracy from 50.5% to 54.2%. For agents working in fours, accuracy fell from 69.8% to 60.6%."
   },
   {
-    "id": "clean-a-copy",
-    "group": "ask",
-    "task": "work",
-    "evidence": "artifact",
-    "author": "@simonw",
-    "source_language": "en",
-    "source_date": "2026-12-16",
-    "added_on": "2026-12-18",
-    "url": "https://x.com/simonw/status/2133026223786012790",
-    "title": "Clean a database in a sandbox",
-    "significance": "Simon Willison sent a copy of his observations table to an AI in a sandbox with outbound internet access off. The AI turned blank strings into missing values and returned two files he could check against the original, a CSV and a SQLite database.",
-    "summary": "At 2:05 Willison approves sending a copy of the table. The script trims text, turns blank strings into nulls and drops empty columns. At 3:08 Willison opens the new database to inspect the result.",
-    "result": {
-      "url": "https://www.youtube.com/watch?v=qYDOK5alwy8&t=125s",
-      "label": "Watch from 2:05",
-      "image": "https://datasette.io/static/videos/day-15-fly-sprites/frame-175.jpg",
-      "image_width": 680,
-      "alt": "Python cleanup rules followed by download links for the cleaned CSV and SQLite database",
-      "image_size": [
-        1600,
-        900
-      ]
-    },
-    "followup": {
-      "url": "https://datasette.io/videos/day-15-fly-sprites",
-      "label": "Read the timestamped walkthrough"
-    },
-    "preview": "A sandboxed agent cleaned a copy of Willison’s table with outbound internet off. It returned CSV and SQLite files for comparison."
-  },
-  {
     "id": "spoken-map-handoff",
     "group": "ask",
     "task": "work",
