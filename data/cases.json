@@ -239,28 +239,6 @@
     "preview": "In the simulation, lowering the blind 37 cm kept the sun off the screens and out of Wen’s eyes. Shading the whole desk took 133 cm."
   },
   {
-    "id": "mechanical-finger-travel",
-    "group": "make",
-    "task": "learn",
-    "evidence": "artifact",
-    "author": "@dun4ev",
-    "source_language": "en",
-    "source_date": "2026-12-13",
-    "added_on": "2026-12-13",
-    "url": "https://x.com/dun4ev/status/2131879443375239465",
-    "title": "Measure a robot finger’s stroke",
-    "significance": "As a virtual robot finger curls, its piston rod travels 19.9 mm. The AI-built simulator shows that movement alongside three changing joint angles.",
-    "summary": "Open Analysis and press 2 to curl the index finger. At full curl the virtual model shows joint angles of 77°, 95° and 57°.",
-    "result": {
-      "url": "https://r05-kinetic-hand.j15.chatgpt.site/en/",
-      "label": "Try Analysis (press 2)",
-      "video": "https://r05-kinetic-hand.j15.chatgpt.site/R05-Furnace.mp4",
-      "video_seconds": 10,
-      "github_video": "https://github.com/user-attachments/assets/225767e0-40e4-446f-a982-d401cb0e586a"
-    },
-    "preview": "Curl the virtual finger and watch the piston rod travel 19.9 mm. The simulator tracks three joint angles through the same motion."
-  },
-  {
     "id": "hidden-pen-motion",
     "group": "challenge",
     "task": "learn",

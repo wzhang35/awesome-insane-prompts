@@ -200,23 +200,6 @@
 
   </details>
 
-- <a id="case-mechanical-finger-travel"></a><strong>Measure a robot finger’s stroke</strong> ·&nbsp;<a href="https://x.com/dun4ev/status/2131879443375239465">@dun4ev</a><br>Curl the virtual finger and watch the piston rod travel 19.9 mm. The simulator tracks three joint angles through the same motion.
-
-  <div><a id="media-mechanical-finger-travel"><div><video src="https://github.com/user-attachments/assets/225767e0-40e4-446f-a982-d401cb0e586a" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://r05-kinetic-hand.j15.chatgpt.site/en/">Try Analysis (press 2)</a></p>
-
-  <p>As a virtual robot finger curls, its piston rod travels 19.9 mm. The AI-built simulator shows that movement alongside three changing joint angles.</p>
-
-  <p>Open Analysis and press 2 to curl the index finger. At full curl the virtual model shows joint angles of 77°, 95° and 57°.</p>
-
-  <p>2026-12-13 · <a href="https://r05-kinetic-hand.j15.chatgpt.site/R05-Furnace.mp4">Original video</a></p>
-
-  </details>
-
 - <a id="case-hidden-pen-motion"></a><strong>Can AI read hidden handwriting?</strong> ·&nbsp;<a href="https://x.com/techguyver/status/2131599554143510807">@techguyver</a><br>The pen tip stayed out of sight. From video and audio, the model guessed all four words in the notebook and gave the guess low confidence.
 
   <div><a id="media-hidden-pen-motion"><div><video src="https://github.com/user-attachments/assets/72376688-5ef5-471a-8456-df903c3637b2" controls></video></div></a></div>
