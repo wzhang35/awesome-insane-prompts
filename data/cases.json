@@ -1,6 +1,10 @@
 [
   {
     "id": "pelican-playtest",
+    "interests": [
+      "critic"
+    ],
+    "resources": [],
     "group": "challenge",
     "task": "build",
     "evidence": "artifact",
@@ -31,6 +35,13 @@
   },
   {
     "id": "mountains-in-a-canyon",
+    "interests": [
+      "experiments"
+    ],
+    "resources": [
+      "live",
+      "prompt"
+    ],
     "group": "make",
     "task": "learn",
     "evidence": "artifact",
@@ -56,6 +67,10 @@
   },
   {
     "id": "desk-typing-vietnamese",
+    "interests": [
+      "experiments"
+    ],
+    "resources": [],
     "group": "challenge",
     "task": "life",
     "evidence": "exchange",
@@ -89,6 +104,13 @@
   },
   {
     "id": "walk-beyond-the-camera",
+    "interests": [
+      "transformations"
+    ],
+    "resources": [
+      "live",
+      "prompt"
+    ],
     "group": "make",
     "task": "create",
     "evidence": "artifact",
@@ -115,6 +137,14 @@
   },
   {
     "id": "animation-layer-breakdown",
+    "interests": [
+      "behind-scenes",
+      "transformations"
+    ],
+    "resources": [
+      "prompt",
+      "source"
+    ],
     "group": "make",
     "task": "create",
     "evidence": "artifact",
@@ -128,7 +158,7 @@
     "summary": "Watch the space behind the cat fill in as it lifts off. Willison published the artwork, masks and code for both videos.",
     "result": {
       "url": "https://github.com/simonw/zero-likes/tree/e73f43fb6e965c35ea1dc71b767d479785b93286",
-      "label": "Inspect the source art",
+      "label": "Explore the artwork, code and prompts",
       "video": "https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4",
       "video_seconds": 21,
       "github_video": "https://github.com/user-attachments/assets/cd89a488-b6bc-4ecd-a1e2-5aaef335c60d"
@@ -141,6 +171,11 @@
   },
   {
     "id": "desk-glare",
+    "interests": [
+      "real-world",
+      "experiments"
+    ],
+    "resources": [],
     "group": "challenge",
     "task": "life",
     "evidence": "artifact",
@@ -167,6 +202,10 @@
   },
   {
     "id": "hidden-pen-motion",
+    "interests": [
+      "experiments"
+    ],
+    "resources": [],
     "group": "challenge",
     "task": "learn",
     "evidence": "artifact",
@@ -193,6 +232,13 @@
   },
   {
     "id": "drawing-timelapse-evidence",
+    "interests": [
+      "transformations",
+      "experiments"
+    ],
+    "resources": [
+      "prompt"
+    ],
     "group": "challenge",
     "task": "create",
     "evidence": "artifact",
@@ -220,6 +266,13 @@
   },
   {
     "id": "qingming-shot-review",
+    "interests": [
+      "critic",
+      "behind-scenes"
+    ],
+    "resources": [
+      "prompt"
+    ],
     "group": "challenge",
     "task": "create",
     "evidence": "artifact",
@@ -267,6 +320,14 @@
   },
   {
     "id": "scroll-animation-checkpoints",
+    "interests": [
+      "behind-scenes",
+      "transformations"
+    ],
+    "resources": [
+      "live",
+      "source"
+    ],
     "group": "make",
     "task": "build",
     "evidence": "artifact",
@@ -293,6 +354,12 @@
   },
   {
     "id": "paper-claim-verification",
+    "interests": [
+      "critic"
+    ],
+    "resources": [
+      "source"
+    ],
     "group": "explain",
     "task": "work",
     "evidence": "artifact",
@@ -322,6 +389,11 @@
   },
   {
     "id": "creature-geometry-spec",
+    "interests": [
+      "ai-vs-ai",
+      "behind-scenes"
+    ],
+    "resources": [],
     "group": "make",
     "task": "create",
     "evidence": "artifact",
@@ -348,6 +420,11 @@
   },
   {
     "id": "game-map-palette",
+    "interests": [
+      "mashups",
+      "transformations"
+    ],
+    "resources": [],
     "group": "make",
     "task": "create",
     "evidence": "artifact",
@@ -383,6 +460,12 @@
   },
   {
     "id": "census-game-map",
+    "interests": [
+      "mashups"
+    ],
+    "resources": [
+      "live"
+    ],
     "group": "make",
     "task": "work",
     "evidence": "artifact",
@@ -417,6 +500,12 @@
   },
   {
     "id": "rainy-ramen",
+    "interests": [
+      "transformations"
+    ],
+    "resources": [
+      "live"
+    ],
     "group": "make",
     "task": "create",
     "title": "One JPEG to an interactive scene",
@@ -441,6 +530,11 @@
   },
   {
     "id": "three-cities",
+    "interests": [
+      "ai-vs-ai",
+      "experiments"
+    ],
+    "resources": [],
     "group": "challenge",
     "task": "build",
     "title": "Three AIs build in Cities: Skylines",
@@ -465,6 +559,10 @@
   },
   {
     "id": "watercolor-tree",
+    "interests": [
+      "real-world"
+    ],
+    "resources": [],
     "group": "make",
     "task": "create",
     "evidence": "artifact",
@@ -492,6 +590,12 @@
   },
   {
     "id": "renaissance-letter",
+    "interests": [
+      "discovery"
+    ],
+    "resources": [
+      "live"
+    ],
     "group": "explain",
     "task": "work",
     "evidence": "artifact",
@@ -522,6 +626,12 @@
   },
   {
     "id": "lidar-earthworks",
+    "interests": [
+      "discovery"
+    ],
+    "resources": [
+      "source"
+    ],
     "group": "challenge",
     "task": "work",
     "evidence": "artifact",
@@ -544,6 +654,10 @@
   },
   {
     "id": "sheep-gate",
+    "interests": [
+      "real-world"
+    ],
+    "resources": [],
     "group": "ask",
     "task": "life",
     "evidence": "artifact",

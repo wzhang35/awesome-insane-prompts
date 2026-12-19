@@ -23,7 +23,18 @@ TASKS = {
     "build": "Software & evaluation",
     "life": "Everyday life",
 }
-FEATURED_CASES = ("brick-builder", "lidar-earthworks", "sheep-gate")
+FEATURED_CASES = ("mountains-in-a-canyon", "sheep-gate", "desk-typing-vietnamese")
+INTERESTS = {
+    "experiments": "Mind-bending experiments",
+    "transformations": "Creative transformations",
+    "mashups": "Unexpected mashups",
+    "real-world": "AI in the real world",
+    "critic": "AI as a critic",
+    "behind-scenes": "Behind the scenes",
+    "discovery": "Discovery & exploration",
+    "ai-vs-ai": "AI vs. AI",
+}
+RESOURCES = {"live": "Live demos", "prompt": "Prompts & excerpts", "source": "Open source"}
 GROUPS = {
     "challenge": "Set an unusual constraint",
     "make": "Ask for a working artifact",
@@ -41,7 +52,8 @@ PROMPTS = {
     "excerpt": "Prompt excerpt",
     "prompt_idea": "Prompt idea",
 }
-FACETS = {"task": TASKS, "pattern": GROUPS, "evidence": EVIDENCE, "prompt": PROMPTS}
+FACETS = {"task": TASKS, "pattern": GROUPS, "evidence": EVIDENCE, "prompt": PROMPTS,
+          "interest": INTERESTS, "resource": {**RESOURCES, "remix": "Remixed by others", "video": "Inline videos"}}
 
 
 def checked_text(value):
@@ -96,6 +108,11 @@ def validate(cases, now, review_day=None):
         if review_day > keep_through(published.date()):
             raise ValueError(f"expired X post: {key}. Run scripts/render.py --prune")
         checked_text(case["author"])
+        for field, choices in (("interests", INTERESTS), ("resources", RESOURCES)):
+            tags = case.get(field)
+            if (not isinstance(tags, list) or any(not isinstance(t, str) or t not in choices for t in tags)
+                    or len(set(tags)) != len(tags) or (field == "interests" and not 1 <= len(tags) <= 2)):
+                raise ValueError(f"invalid {field}: {key}")
         if case["group"] not in GROUPS or case["evidence"] not in EVIDENCE:
             raise ValueError(f"invalid category: {key}")
         if "task" in case and case["task"] not in TASKS:
@@ -177,6 +194,15 @@ def validate(cases, now, review_day=None):
 
 
 def tags_for(case, facet):
+    if facet == "interest":
+        return case["interests"]
+    if facet == "resource":
+        tags = list(case["resources"])
+        if case.get("reuse"):
+            tags.append("remix")
+        if case.get("result", {}).get("github_video"):
+            tags.append("video")
+        return tags
     if facet == "prompt":
         return [key for key in PROMPTS if key in case]
     field = "group" if facet == "pattern" else facet
@@ -297,28 +323,42 @@ def featured_cases(cases):
     return lines
 
 
+def case_index(label, cases):
+    lines = [f"<details><summary>{escape(label)} ({len(cases)})</summary>", "<ul>"]
+    for case in cases:
+        link = html_link(case["title"], f'#case-{case["id"]}')
+        lines.append(f"<li>{link}</li>")
+    return lines + ["</ul></details>"]
+
+
+def navigation(cases):
+    lines = case_index("Quick scan · All titles", cases)
+    lines += ["", "<table>", "<thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>",
+              "<tbody><tr>"]
+    for facet in ("interest", "resource"):
+        lines.append('<td valign="top">')
+        for tag, label in FACETS[facet].items():
+            matches = [c for c in cases if tag in tags_for(c, facet)]
+            if matches:
+                lines += case_index(label, matches)
+        lines.append("</td>")
+    return lines + ["</tr></tbody></table>", ""]
+
+
 def render(cases):
     submit = ISSUES + "?template=case.yml"
     lines = ["# Awesome Insane Prompts", "",
-             "**Find a new way to use AI.** See what people tried and how it turned out, with demos and original posts.", ""]
+             "**Discover things you didn’t know you could do with AI.** See real experiments, demos and original posts.", ""]
+    cases = sorted(cases, key=lambda c: (c["added_on"], c["source_date"]), reverse=True)
     if cases:
+        lines += ["### Editor’s picks", ""]
         lines += featured_cases(cases)
-        navigation = ["**[Browse all cases](#cases)**"]
-        tasks = {case.get("task") for case in cases}
-        for task, label in TASKS.items():
-            if task in tasks:
-                anchor = label.lower().replace("&", "").replace(" ", "-")
-                navigation.append(f"[{label}](#{anchor})")
-        lines += [" · ".join(navigation), ""]
-    lines += ['<a id="cases"></a>', ""]
+        lines += navigation(cases)
+    lines += ['<a id="cases"></a>', "", "## All cases", ""]
     if not cases:
-        lines += ["No current cases. New experiments are reviewed daily.", ""]
-    for task, label in [*TASKS.items(), (None, "Other tasks")]:
-        items = [case for case in cases if case.get("task") == task]
-        if items:
-            lines += ["## " + label, ""]
-            for case in sorted(items, key=lambda c: c["source_date"], reverse=True):
-                lines += case_item(case)
+        lines += ["No current cases.", ""]
+    for case in cases:
+        lines += case_item(case)
     lines += ["## Contribute", "",
               f"Seen an experiment that made you think, “I could use AI for that”? [Share the case]({submit}). Link the author’s X post from the past two weeks. Show the new use or workflow with a demo, a comparison, or a specific failure. For a rerun, link the entry and show what changed. Cases stay listed for three months from the original post.", "",
               f"[Suggest a correction]({ISSUES}) · [Case data](data/cases.json)"]

@@ -268,3 +268,32 @@ class SupplementalReviewTest(unittest.TestCase):
         self.rows[14]["x_searches"] = ["too soon"]
         with self.assertRaisesRegex(ValueError, "cooldown"):
             self.brief(14)
+
+
+class CatalogueNavigationTest(unittest.TestCase):
+    def test_index_membership(self):
+        from render import navigation
+        case = dict(id="demo", title="Test & compare", interests=["critic", "experiments"],
+                    resources=["live"], result={"github_video": "example"}, reuse=[{}])
+        index = "\n".join(navigation([case]))
+        self.assertEqual(index.count('href="#case-demo"'), 6)
+        self.assertEqual(index.count("Test &amp; compare"), 6)
+        self.assertNotIn("Open source", index)
+        self.assertIn("Remixed by others (1)", index)
+        self.assertIn("Inline videos (1)", index)
+        self.assertEqual(case["resources"], ["live"])
+
+    def test_case_order_and_links(self):
+        from render import render
+        cases = json.loads((ROOT / "data/cases.json").read_text())
+        index, body = render(list(reversed(cases))).split("## All cases\n")
+        quick = index.partition("Quick scan")[2].partition("</details>")[0]
+        positions = []
+        for case in cases:
+            target = "case-" + case["id"]
+            self.assertEqual(quick.count(f'href="#{target}"'), 1)
+            self.assertEqual(body.count(f'id="{target}"'), 1)
+            positions.append((body.index(f'id="{target}"'), quick.index(f'href="#{target}"'), case["added_on"]))
+        _, links, dates = zip(*sorted(positions)) if positions else ([], [], [])
+        self.assertEqual(list(links), sorted(links))
+        self.assertEqual(list(dates), sorted(dates, reverse=True))
