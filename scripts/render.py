@@ -328,7 +328,7 @@ def case_index(label, cases):
 
 
 def navigation(cases):
-    lines = case_index("Quick scan · All titles", cases)
+    lines = case_index("Quick scan · Latest cases", cases[:20])
     lines += ["", "<table>", "<thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>",
               "<tbody><tr>"]
     for facet in ("interest", "resource"):
@@ -343,8 +343,9 @@ def navigation(cases):
 
 def render(cases):
     submit = ISSUES + "?template=case.yml"
-    lines = ["# Awesome Insane Prompts", "",
-             "**Discover things you didn’t know you could do with AI.** See real experiments, demos and original posts.", ""]
+    lines = ["# Brave New Ideas with AI", "",
+             "**Wait, AI can do that?**", "",
+             "Explore real projects, interactive demos and ideas worth stealing.", ""]
     cases = sorted(cases, key=lambda c: (c["added_on"], c["source_date"]), reverse=True)
     if cases:
         lines += ["### Editor’s picks", ""]

@@ -288,12 +288,22 @@ class CatalogueNavigationTest(unittest.TestCase):
         cases = json.loads((ROOT / "data/cases.json").read_text())
         index, body = render(list(reversed(cases))).split("## All cases\n")
         quick = index.partition("Quick scan")[2].partition("</details>")[0]
-        positions = []
-        for case in cases:
-            target = "case-" + case["id"]
-            self.assertEqual(quick.count(f'href="#{target}"'), 1)
-            self.assertEqual(body.count(f'id="{target}"'), 1)
-            positions.append((body.index(f'id="{target}"'), quick.index(f'href="#{target}"'), case["added_on"]))
-        _, links, dates = zip(*sorted(positions)) if positions else ([], [], [])
-        self.assertEqual(list(links), sorted(links))
-        self.assertEqual(list(dates), sorted(dates, reverse=True))
+        ordered = sorted(reversed(cases), key=lambda c: (c["added_on"], c["source_date"]), reverse=True)
+        for case in ordered:
+            self.assertEqual(body.count(f'id="case-{case["id"]}"'), 1)
+        self.assertEqual(body.count('id="case-'), len(cases))
+        positions = [body.index(f'id="case-{c["id"]}"') for c in ordered]
+        self.assertEqual(positions, sorted(positions))
+        self.assertEqual(quick.count('href="#case-'), min(20, len(cases)))
+        for case in ordered[:20]:
+            self.assertIn(f'href="#case-{case["id"]}"', quick)
+
+    def test_quick_scan_limits_only_the_shortlist(self):
+        from render import navigation
+        cases = [dict(id=str(i), title=str(i), interests=["critic"], resources=[]) for i in range(200)]
+        quick, rest = "\n".join(navigation(cases)).split("</details>", 1)
+        self.assertEqual(quick.count("<li>"), 20)
+        self.assertIn('href="#case-19"', quick)
+        self.assertNotIn('href="#case-20"', quick)
+        self.assertEqual(rest.count("<li>"), 200)
+        self.assertIn('href="#case-199"', rest)

@@ -1,6 +1,8 @@
-# Awesome Insane Prompts
+# Brave New Ideas with AI
 
-**Discover things you didn’t know you could do with AI.** See real experiments, demos and original posts.
+**Wait, AI can do that?**
+
+Explore real projects, interactive demos and ideas worth stealing.
 
 ### Editor’s picks
 
@@ -8,7 +10,7 @@
 - <a href="#case-sheep-gate">Claude puts four sheep to bed</a>
 - <a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a>
 
-<details><summary>Quick scan · All titles (20)</summary>
+<details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
