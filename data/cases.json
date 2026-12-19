@@ -46,7 +46,7 @@
       "url": "https://tools.simonwillison.net/fits-in-grand-canyon",
       "label": "Try the terrain demo",
       "video": "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4",
-      "github_video": "https://github.com/user-attachments/assets/725a3955-9ecf-47f3-b5c0-d7f9472a46aa"
+      "github_video": "https://github.com/user-attachments/assets/4e4b6ea1-4d45-46be-8762-4f5062ee92a4"
     },
     "followup": {
       "url": "https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6",
@@ -72,7 +72,7 @@
       "label": "Read the output",
       "video": "https://video.twimg.com/amplify_video/2133458636609609729/vid/avc1/1280x720/S4VvomWAXTajzEvm.mp4?tag=29",
       "video_seconds": 41,
-      "github_video": "https://github.com/user-attachments/assets/e9b78407-39a2-4fe5-8e04-0abb6034c439"
+      "github_video": "https://github.com/user-attachments/assets/5421b719-133a-4128-99a2-f5fc7a7b3bd1"
     },
     "followup": {
       "url": "https://x.com/tdinh_me/status/2133447306611700168",
@@ -152,43 +152,13 @@
       "label": "Read Walker’s reply",
       "video": "https://video.twimg.com/amplify_video/2132591988385939456/vid/avc1/1280x720/G2ergHEyw5Z8dM9e.mp4?tag=29",
       "video_seconds": 270,
-      "github_video": "https://github.com/user-attachments/assets/7a2351c7-5ee1-426e-a72f-cdcba614a270"
+      "github_video": "https://github.com/user-attachments/assets/8faa4c83-1dad-4655-a2d7-7dadd154d129"
     },
     "followup": {
       "url": "https://x.com/kyle_e_walker/status/2132610272552739177",
       "label": "Read Walker’s account of the extra save"
     },
     "preview": "Walker made an interactive Census map in R by voice. He says the agent started typing the map-boundary option before he finished asking."
-  },
-  {
-    "id": "fork-a-word",
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@deepfates",
-    "source_language": "en",
-    "source_date": "2026-12-12",
-    "added_on": "2026-12-15",
-    "url": "https://x.com/deepfates/status/2131596417621967294",
-    "title": "Branch an AI story from one word",
-    "significance": "In Inky’s sample draft, the writer can click “gimbal” and pick “casing” or “ring.” Inky keeps the original ending on one branch and asks the model to continue from the replacement on another.",
-    "summary": "We tested the draft editor’s word selection code with both alternatives and stopped at the generation request. Each kept the original text and its child branch. We did not run the model or test the separate prediction tree.",
-    "result": {
-      "url": "https://github.com/deepfates/inky#click-any-word-to-fork-history",
-      "label": "Try Inky",
-      "image": "https://raw.githubusercontent.com/deepfates/inky/c94de7e0831f600759fb13725a71277d2e24d05c/docs/screenshots/theme-paper.png",
-      "image_width": 720,
-      "alt": "An Inky draft with gimbal selected, alternatives including casing and ring, and a map of the branches",
-      "image_size": [
-        2560,
-        1600
-      ]
-    },
-    "followup": {
-      "url": "https://github.com/deepfates/inky/blob/c94de7e0831f600759fb13725a71277d2e24d05c/frontend/src/App.tsx#L808-L869",
-      "label": "How the editor preserves the original ending"
-    },
-    "preview": "Pick “casing” or “ring” in place of “gimbal.” Inky keeps the old ending and starts a new branch where the model can continue the story."
   },
   {
     "id": "walk-beyond-the-camera",
@@ -208,7 +178,7 @@
       "label": "Walk down the street",
       "video": "https://video.twimg.com/amplify_video/2132194232295436288/vid/avc1/1080x960/QpaHnIoemANvxhCV.mp4?tag=29",
       "video_seconds": 20,
-      "github_video": "https://github.com/user-attachments/assets/2b2c83eb-eea6-49d6-ab76-46989c9137f5"
+      "github_video": "https://github.com/user-attachments/assets/856e1f0a-be41-480b-b4d9-f505b145daa7"
     },
     "followup": {
       "url": "https://x.com/iVinay/status/2132196699594768424",
@@ -234,7 +204,7 @@
       "label": "Inspect the source art",
       "video": "https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4",
       "video_seconds": 21,
-      "github_video": "https://github.com/user-attachments/assets/8650cf87-ec26-416f-aaea-a33f07b2f3aa"
+      "github_video": "https://github.com/user-attachments/assets/cd89a488-b6bc-4ecd-a1e2-5aaef335c60d"
     },
     "followup": {
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
@@ -260,43 +230,13 @@
       "label": "Compare heights",
       "video": "https://video.twimg.com/amplify_video/2131931866307670016/vid/avc1/1200x1200/pRcEIjuuLBteFH7L.mp4?tag=29",
       "video_seconds": 17,
-      "github_video": "https://github.com/user-attachments/assets/43c387cf-1a70-4a82-a13f-2a22b7d231de"
+      "github_video": "https://github.com/user-attachments/assets/d3418782-dd56-472e-94ce-2755cb5edb50"
     },
     "followup": {
       "url": "https://x.com/_hansonw/status/2131932922471207216",
       "label": "Why could the blind go back up at noon?"
     },
     "preview": "In the simulation, lowering the blind 37 cm kept the sun off the screens and out of Wen’s eyes. Shading the whole desk took 133 cm."
-  },
-  {
-    "id": "footage-story-beats",
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@hitmanhabibi",
-    "source_language": "en",
-    "source_date": "2026-12-13",
-    "added_on": "2026-12-13",
-    "url": "https://x.com/hitmanhabibi/status/2131858411608260750",
-    "title": "Find story beats in gameplay",
-    "significance": "A possible joke about failing a quest starts at 38:29. The failure shows up on screen 82 seconds later. An AI searching the footage grouped those moments with the retry and win, then flagged the mic lines for the editor to check by ear.",
-    "summary": "The archive report lists 177 hours and 29 minutes of footage, 32,625 sampled frames and 76 timestamped moments across 29 stories. The streamer authorized video uploads only for short, prechecked excerpts.",
-    "result": {
-      "url": "https://pbs.twimg.com/media/HZXh7KCW4AAbRIg?format=jpg&name=medium",
-      "label": "See the footage sample",
-      "image": "https://pbs.twimg.com/media/HZXh7KOWQAAl5K9?format=jpg&name=large",
-      "image_link": "https://x.com/hitmanhabibi/status/2131858411608260750/photo/1",
-      "alt": "Footage library with four story beats, source timestamps and separate microphone and team chat tracks",
-      "image_size": [
-        1633,
-        1378
-      ]
-    },
-    "followup": {
-      "url": "https://x.com/hitmanhabibi/status/2131858411608260750/photo/2",
-      "label": "How much footage did the AI review?"
-    },
-    "preview": "AI linked a possible quest joke to the failure 82 seconds later, grouped the retry and win, and flagged the mic audio for an editor to check."
   },
   {
     "id": "mechanical-finger-travel",
@@ -316,7 +256,7 @@
       "label": "Try Analysis (press 2)",
       "video": "https://r05-kinetic-hand.j15.chatgpt.site/R05-Furnace.mp4",
       "video_seconds": 10,
-      "github_video": "https://github.com/user-attachments/assets/82eaa82a-7b4f-45f0-b19f-f84a9ea67b6d"
+      "github_video": "https://github.com/user-attachments/assets/225767e0-40e4-446f-a982-d401cb0e586a"
     },
     "preview": "Curl the virtual finger and watch the piston rod travel 19.9 mm. The simulator tracks three joint angles through the same motion."
   },
@@ -338,7 +278,7 @@
       "label": "See the model’s guess",
       "video": "https://video.twimg.com/amplify_video/2131600183926697984/vid/avc1/1282x720/I6RdP0-8zDPCGpFI.mp4?tag=29",
       "video_seconds": 54,
-      "github_video": "https://github.com/user-attachments/assets/fc0ce02f-f40d-4060-b3ab-bbdaa34270d5"
+      "github_video": "https://github.com/user-attachments/assets/72376688-5ef5-471a-8456-df903c3637b2"
     },
     "followup": {
       "url": "https://pbs.twimg.com/media/HZT3DO6boAAHFbf?format=jpg&name=small",
@@ -365,7 +305,7 @@
       "label": "Full prompt",
       "video": "https://video.twimg.com/amplify_video/2131669413120397312/vid/avc1/1600x1402/8lXvlutUMK1Gcav9.mp4?tag=29",
       "video_seconds": 20,
-      "github_video": "https://github.com/user-attachments/assets/8969877a-55d9-4d46-8d5d-0c4f17248866"
+      "github_video": "https://github.com/user-attachments/assets/6b80f21f-7608-422d-84d0-7916c0b0315e"
     },
     "followup": {
       "url": "https://x.com/toyxyz3/status/2131839433884438846",
@@ -465,7 +405,7 @@
       "label": "Watch the replay",
       "video": "https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/1440x720/kVJX0mP9Nd6ifT6X.mp4?tag=29",
       "video_seconds": 90,
-      "github_video": "https://github.com/user-attachments/assets/3f6678f8-1808-4513-b107-6076ccb1ebc5"
+      "github_video": "https://github.com/user-attachments/assets/35d3f610-fcae-4c8d-82b2-2441cd03f509"
     },
     "followup": {
       "url": "https://x.com/mathburritos/status/2131493455021150717",
@@ -587,7 +527,7 @@
       "label": "Open the storefront",
       "video": "https://pub-1e5b4001b36b47e28e6a2fb775966a79.r2.dev/previews/naiade.mp4",
       "video_seconds": 31,
-      "github_video": "https://github.com/user-attachments/assets/ac78ed32-8570-424e-8b83-2bc7565f68ca"
+      "github_video": "https://github.com/user-attachments/assets/4c82e404-f7e0-44b2-8cc9-37392ddffcf1"
     },
     "followup": {
       "url": "https://github.com/scrolltide/ai-studio-skill/blob/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/skills/scrolltide-ai-studio/scripts/scrollshot.mjs",
@@ -701,7 +641,7 @@
       "label": "Compare the jellyfish",
       "video": "https://video.twimg.com/amplify_video/2129598674145832960/vid/avc1/1920x1080/UBac6FCbzhoZi5Sw.mp4",
       "video_seconds": 8,
-      "github_video": "https://github.com/user-attachments/assets/e8186c7c-d291-4e1c-8423-6ee1372a9e18"
+      "github_video": "https://github.com/user-attachments/assets/225df7ce-f985-4207-9244-726ad3d68636"
     },
     "followup": {
       "url": "https://x.com/MinLiBuilds/status/2129966661851824261",
@@ -853,7 +793,7 @@
       "alt": "A fishing boat under peach trees reflected in the river",
       "video": "https://video.twimg.com/amplify_video/2124080520585998337/vid/avc1/1280x720/fIaviGhCA-GDh40_.mp4?tag=14",
       "video_seconds": 100,
-      "github_video": "https://github.com/user-attachments/assets/8c7c4f13-d323-4771-b30a-249a8325387a"
+      "github_video": "https://github.com/user-attachments/assets/aa54bb39-5a58-44b5-9bdc-3048b6aa5381"
     },
     "followup": {
       "url": "https://x.com/abdussamad22940/status/2124081895663399413",
@@ -882,7 +822,7 @@
       "video": "https://video.twimg.com/amplify_video/2125775560517570561/vid/avc1/1280x720/yACmfVI05_1cfkBl.mp4?tag=29",
       "video_seconds": 30,
       "alt": "US cities on hexagonal terrain with game icons for economic resources",
-      "github_video": "https://github.com/user-attachments/assets/7adb1055-0568-44bb-834e-f694c1058e29"
+      "github_video": "https://github.com/user-attachments/assets/3668e77b-a57e-4fd9-b092-122cb737b95d"
     },
     "reuse": [
       {
@@ -910,7 +850,7 @@
       "alt": "A woman at a warmly lit ramen counter beside a rainy neon alley",
       "video": "https://video.twimg.com/amplify_video/2123466356586868736/vid/avc1/1280x720/i_HrSFrZ_3_36J5H.mp4",
       "video_seconds": 49,
-      "github_video": "https://github.com/user-attachments/assets/d3efa7ea-bcb4-4f80-a0e2-032332fec88b"
+      "github_video": "https://github.com/user-attachments/assets/d5f7bc16-a925-4975-932f-76ab61ae02fb"
     },
     "evidence": "artifact",
     "author": "@ai_for_success",
@@ -934,7 +874,7 @@
       "alt": "11-hour city scoreboard comparing population, happiness, traffic and transit across three models",
       "video": "https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4",
       "video_seconds": 37,
-      "github_video": "https://github.com/user-attachments/assets/ef667bf0-7633-43f8-949a-eba119391d71"
+      "github_video": "https://github.com/user-attachments/assets/b6f7c205-2b09-4185-abdc-3e46c06c4661"
     },
     "evidence": "artifact",
     "author": "@radshaan",
@@ -966,7 +906,7 @@
       "image_link": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
       "video": "https://nyxera-anatomy.vercel.app/triceps.mp4",
       "video_seconds": 10,
-      "github_video": "https://github.com/user-attachments/assets/3a82d133-eea5-4b38-93fc-c8b6114a5eaf"
+      "github_video": "https://github.com/user-attachments/assets/2c99edcb-3e86-450b-9045-e26b672466db"
     },
     "followup": {
       "url": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
@@ -1002,7 +942,7 @@
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/amplify_video/2118756049909882880/vid/avc1/810x720/bOkfDazLbJp04OkG.mp4?tag=29",
       "video_seconds": 24,
-      "github_video": "https://github.com/user-attachments/assets/5310ba3e-9e68-44df-9ac9-e53ac0e54424"
+      "github_video": "https://github.com/user-attachments/assets/644b771e-aa99-4a90-b16d-c7995561b04d"
     },
     "preview": "The builder says Claude mixed missing shades, checked them with a camera and finished the autumn tree in 303 brushstrokes."
   },
@@ -1054,7 +994,7 @@
       "label": "See the blind tests",
       "video": "https://video.twimg.com/amplify_video/2125907186266365952/vid/avc1/1280x720/HP9rbCGSWCgDwP6s.mp4?tag=29",
       "video_seconds": 65,
-      "github_video": "https://github.com/user-attachments/assets/8338d38e-4d45-4400-beff-4c2c008c067b"
+      "github_video": "https://github.com/user-attachments/assets/1110db84-0108-40f1-b852-366b1b48c645"
     },
     "preview": "Dighouse checks LiDAR against cross-sections and public records. In the author’s blind test it found 67 of 105 known features."
   },
@@ -1107,7 +1047,7 @@
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/ext_tw_video/2123098918477312000/pu/vid/avc1/1280x720/90IUc0w-PE31PtXf.mp4?tag=12",
       "video_seconds": 26,
-      "github_video": "https://github.com/user-attachments/assets/2d995fb1-7f32-4a76-a325-40a58f3fa843"
+      "github_video": "https://github.com/user-attachments/assets/7d737f76-93fc-4a2a-871a-a50404379358"
     },
     "followup": {
       "url": "https://x.com/SidraMiconi/status/2123099824862216312",
@@ -1133,7 +1073,7 @@
       "label": "Play Fast & Fable",
       "video": "https://video.twimg.com/amplify_video/2127400856030978048/vid/avc1/1468x720/rtltv27D6S3hS3QS.mp4?tag=29",
       "video_seconds": 60,
-      "github_video": "https://github.com/user-attachments/assets/6d5e0483-6e2b-43de-9253-caba1c80ad61"
+      "github_video": "https://github.com/user-attachments/assets/b599750c-dab7-4074-bc0f-a279f62f8346"
     },
     "evidence": "artifact",
     "source_language": "en",

@@ -13,8 +13,8 @@ from collect import SGT, WINDOW_DAYS, keep_through, post_parts, post_time, recen
 
 ROOT = Path(__file__).resolve().parents[1]
 ISSUES = "https://github.com/wzhang35/awesome-insane-prompts/issues/new"
-MEDIA_MAX_WIDTH = 528
-MEDIA_MAX_HEIGHT = 312
+MEDIA_MAX_WIDTH = 608
+MEDIA_MAX_HEIGHT = 360
 PREVIEW_MAX_LENGTH = 150
 TASKS = {
     "create": "Creative work",
@@ -229,8 +229,10 @@ def case_item(case):
     lines = [lead + escape(preview), ""]
     actions = []
     if result.get("github_video"):
-        # GitHub turns an attachment URL in its own paragraph into a video player.
-        lines += ["  " + result["github_video"], ""]
+        # GitHub replaces the video with its native player and sizes block anchors to their contents.
+        attachment = escape(result["github_video"], quote=True)
+        lines += [f'  <div><a id="media-{case["id"]}"><div>'
+                  f'<video src="{attachment}" controls></video></div></a></div>', ""]
     elif video:
         actions.append(html_link("Watch video", video))
     elif image:
