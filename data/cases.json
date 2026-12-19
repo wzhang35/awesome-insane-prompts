@@ -64,9 +64,9 @@
     "source_date": "2026-12-17",
     "added_on": "2026-12-18",
     "url": "https://x.com/tdinh_me/status/2133458888548925917",
-    "title": "Vietnamese typed on a bare table",
-    "significance": "Tony Dinh tapped his fingers on a bare table. The model identified Vietnamese typed in Telex on a Dvorak layout and produced two paragraphs with accents. Dinh said it matched what he typed.",
-    "summary": "Dinh says he switched languages without telling the model and mistyped several keys. The screenshot shows 16 minutes and 11 seconds of work in an ongoing chat. He reports a perfect match. We could not check it against a transcript made before the test.",
+    "title": "AI reads Vietnamese from desk taps",
+    "significance": "Dinh used Vietnamese Telex on a Dvorak layout. He said he switched languages without telling Astra and mistyped several keys.",
+    "summary": "The screenshot shows 16 minutes and 11 seconds of work in an ongoing chat. Dinh reported a perfect match without publishing a prewritten transcript for comparison.",
     "result": {
       "url": "https://pbs.twimg.com/media/HZuRU5HaoAArdEb?format=jpg&name=large",
       "label": "Read the output",
@@ -75,10 +75,17 @@
       "github_video": "https://github.com/user-attachments/assets/5421b719-133a-4128-99a2-f5fc7a7b3bd1"
     },
     "followup": {
-      "url": "https://x.com/tdinh_me/status/2133447306611700168",
-      "label": "Watch the short input clip"
+      "url": "https://x.com/tdinh_me/status/2133394138439819530",
+      "label": "Read the retest thread"
     },
-    "preview": "The model read taps on a bare table as Vietnamese typed in Telex and returned two paragraphs with accents."
+    "preview": "Tony Dinh doubted a keyboard-free typing demo. He tried it in Vietnamese, and Astra returned two paragraphs with accents.",
+    "reuse": [
+      {
+        "author": "@andrepiske",
+        "url": "https://x.com/andrepiske/status/2133630609649975694",
+        "summary": "André Piske tried it in Portuguese. He reported a near match after telling the model which language he had used."
+      }
+    ]
   },
   {
     "id": "walk-beyond-the-camera",

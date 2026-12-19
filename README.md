@@ -354,7 +354,7 @@
 
 ## Everyday life
 
-- <a id="case-desk-typing-vietnamese"></a><strong>Vietnamese typed on a bare table</strong> ·&nbsp;<a href="https://x.com/tdinh_me/status/2133458888548925917">@tdinh_me</a><br>The model read taps on a bare table as Vietnamese typed in Telex and returned two paragraphs with accents.
+- <a id="case-desk-typing-vietnamese"></a><strong>AI reads Vietnamese from desk taps</strong> ·&nbsp;<a href="https://x.com/tdinh_me/status/2133458888548925917">@tdinh_me</a><br>Tony Dinh doubted a keyboard-free typing demo. He tried it in Vietnamese, and Astra returned two paragraphs with accents.
 
   <div><a id="media-desk-typing-vietnamese"><div><video src="https://github.com/user-attachments/assets/5421b719-133a-4128-99a2-f5fc7a7b3bd1" controls></video></div></a></div>
 
@@ -363,11 +363,13 @@
 
   <p><a href="https://pbs.twimg.com/media/HZuRU5HaoAArdEb?format=jpg&amp;name=large">Read the output</a></p>
 
-  <p>Tony Dinh tapped his fingers on a bare table. The model identified Vietnamese typed in Telex on a Dvorak layout and produced two paragraphs with accents. Dinh said it matched what he typed.</p>
+  <p>Dinh used Vietnamese Telex on a Dvorak layout. He said he switched languages without telling Astra and mistyped several keys.</p>
 
-  <p>Dinh says he switched languages without telling the model and mistyped several keys. The screenshot shows 16 minutes and 11 seconds of work in an ongoing chat. He reports a perfect match. We could not check it against a transcript made before the test.</p>
+  <p>The screenshot shows 16 minutes and 11 seconds of work in an ongoing chat. Dinh reported a perfect match without publishing a prewritten transcript for comparison.</p>
 
-  <p><a href="https://x.com/tdinh_me/status/2133447306611700168">Watch the short input clip</a></p>
+  <p><a href="https://x.com/tdinh_me/status/2133394138439819530">Read the retest thread</a></p>
+
+  <p>André Piske tried it in Portuguese. He reported a near match after telling the model which language he had used. · <a href="https://x.com/andrepiske/status/2133630609649975694">@andrepiske</a></p>
 
   <p>2026-12-17 · <a href="https://video.twimg.com/amplify_video/2133458636609609729/vid/avc1/1280x720/S4VvomWAXTajzEvm.mp4?tag=29">Original video</a></p>
 
