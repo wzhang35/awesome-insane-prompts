@@ -14,9 +14,9 @@
 
 ## Creative work
 
-- <a id="case-walk-beyond-the-camera"></a><strong>iPhone video to walkable 3D street</strong><br>The final 3 seconds show a route the iPhone never filmed.
+- <a id="case-walk-beyond-the-camera"></a><strong>iPhone video to walkable 3D street</strong> ·&nbsp;<a href="https://x.com/iVinay/status/2132196698084807115">@iVinay</a><br>One prompt turned a 29.5-second iPhone clip into a walkable San Francisco street. The last three seconds show a route the camera never filmed.
 
-  https://github.com/user-attachments/assets/291ab080-ed0f-4660-85a5-7704228dbdc9
+  https://github.com/user-attachments/assets/2b2c83eb-eea6-49d6-ab76-46989c9137f5
 
   <details>
   <summary><a href="https://duboce-walk.layerpath.chatgpt.site/">Walk down the street</a> · Notes</summary>
@@ -27,13 +27,13 @@
 
   <p><a href="https://x.com/iVinay/status/2132196699594768424">See the prompt and the author’s camera estimates</a></p>
 
-  <p><a href="https://x.com/iVinay/status/2132196698084807115">@iVinay</a> · 2026-12-14 · <a href="https://video.twimg.com/amplify_video/2132194232295436288/vid/avc1/1080x960/QpaHnIoemANvxhCV.mp4?tag=29">Original video</a></p>
+  <p>2026-12-14 · <a href="https://video.twimg.com/amplify_video/2132194232295436288/vid/avc1/1080x960/QpaHnIoemANvxhCV.mp4?tag=29">Original video</a></p>
 
   </details>
 
-- <a id="case-animation-layer-breakdown"></a><strong>AI animation, layer by layer</strong><br>A cat lifts off on a banana. See the cutout and patched background.
+- <a id="case-animation-layer-breakdown"></a><strong>AI animation, layer by layer</strong> ·&nbsp;<a href="https://x.com/simonw/status/2132238660703842669">@simonw</a><br>A cat lifts off on a banana. The AI that made the shot shows the original drawing, moving cutout and patched background side by side.
 
-  https://github.com/user-attachments/assets/62c1855e-9f5a-4607-9acf-42ccb50ae242
+  https://github.com/user-attachments/assets/8650cf87-ec26-416f-aaea-a33f07b2f3aa
 
   <details>
   <summary><a href="https://github.com/simonw/zero-likes/tree/e73f43fb6e965c35ea1dc71b767d479785b93286">Inspect the source art</a> · Notes</summary>
@@ -44,13 +44,13 @@
 
   <p><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Watch the original short and read the walkthrough</a></p>
 
-  <p><a href="https://x.com/simonw/status/2132238660703842669">@simonw</a> · 2026-12-14 · <a href="https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4">Original video</a></p>
+  <p>2026-12-14 · <a href="https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4">Original video</a></p>
 
   </details>
 
-- <a id="case-footage-story-beats"></a><strong>Find story beats in gameplay</strong><br>AI linked a possible quest joke to the failure shown 82 seconds later.
+- <a id="case-footage-story-beats"></a><strong>Find story beats in gameplay</strong> ·&nbsp;<a href="https://x.com/hitmanhabibi/status/2131858411608260750">@hitmanhabibi</a><br>AI linked a possible quest joke to the failure 82 seconds later, grouped the retry and win, and flagged the mic audio for an editor to check.
 
-  <img src="https://pbs.twimg.com/media/HZXh7KOWQAAl5K9?format=jpg&amp;name=large" alt="Footage library with four story beats, source timestamps and separate microphone and team chat tracks" width="308" height="260">
+  <img src="https://pbs.twimg.com/media/HZXh7KOWQAAl5K9?format=jpg&amp;name=large" alt="Footage library with four story beats, source timestamps and separate microphone and team chat tracks" width="370" height="312">
 
   <details>
   <summary><a href="https://pbs.twimg.com/media/HZXh7KCW4AAbRIg?format=jpg&amp;name=medium">See the footage sample</a> · Notes</summary>
@@ -61,13 +61,13 @@
 
   <p><a href="https://x.com/hitmanhabibi/status/2131858411608260750/photo/2">How much footage did the AI review?</a></p>
 
-  <p><a href="https://x.com/hitmanhabibi/status/2131858411608260750">@hitmanhabibi</a> · 2026-12-13</p>
+  <p>2026-12-13</p>
 
   </details>
 
-- <a id="case-fork-a-word"></a><strong>Branch an AI story from one word</strong><br>Swap “gimbal” for “casing” and keep the original ending.
+- <a id="case-fork-a-word"></a><strong>Branch an AI story from one word</strong> ·&nbsp;<a href="https://x.com/deepfates/status/2131596417621967294">@deepfates</a><br>Pick “casing” or “ring” in place of “gimbal.” Inky keeps the old ending and starts a new branch where the model can continue the story.
 
-  <img src="https://raw.githubusercontent.com/deepfates/inky/c94de7e0831f600759fb13725a71277d2e24d05c/docs/screenshots/theme-paper.png" alt="An Inky draft with gimbal selected, alternatives including casing and ring, and a map of the branches" width="416" height="260">
+  <img src="https://raw.githubusercontent.com/deepfates/inky/c94de7e0831f600759fb13725a71277d2e24d05c/docs/screenshots/theme-paper.png" alt="An Inky draft with gimbal selected, alternatives including casing and ring, and a map of the branches" width="499" height="312">
 
   <details>
   <summary><a href="https://github.com/deepfates/inky#click-any-word-to-fork-history">Try Inky</a> · Notes</summary>
@@ -78,13 +78,13 @@
 
   <p><a href="https://github.com/deepfates/inky/blob/c94de7e0831f600759fb13725a71277d2e24d05c/frontend/src/App.tsx#L808-L869">How the editor preserves the original ending</a></p>
 
-  <p><a href="https://x.com/deepfates/status/2131596417621967294">@deepfates</a> · 2026-12-12</p>
+  <p>2026-12-12</p>
 
   </details>
 
-- <a id="case-drawing-timelapse-evidence"></a><strong>AI drawing timelapse</strong><br>AI invented the sketch, ink, shading and layers from a finished image.
+- <a id="case-drawing-timelapse-evidence"></a><strong>AI drawing timelapse</strong> ·&nbsp;<a href="https://x.com/toyxyz3/status/2131669576094249384">@toyxyz3</a><br>From a finished illustration, AI invents the sketch, ink and shading as if you were watching the artist work. Even the layer panel is generated.
 
-  https://github.com/user-attachments/assets/49e104d8-1101-4679-b618-7d4c68f2784f
+  https://github.com/user-attachments/assets/8969877a-55d9-4d46-8d5d-0c4f17248866
 
   <details>
   <summary><a href="https://x.com/toyxyz3/status/2131839953026072838">Full prompt</a> · Prompt excerpt</summary>
@@ -97,13 +97,13 @@
 
   <p><a href="https://x.com/toyxyz3/status/2131839433884438846">How the reference image was used</a></p>
 
-  <p><a href="https://x.com/toyxyz3/status/2131669576094249384">@toyxyz3</a> · 2026-12-12 · <a href="https://video.twimg.com/amplify_video/2131669413120397312/vid/avc1/1600x1402/8lXvlutUMK1Gcav9.mp4?tag=29">Original video</a></p>
+  <p>2026-12-12 · <a href="https://video.twimg.com/amplify_video/2131669413120397312/vid/avc1/1600x1402/8lXvlutUMK1Gcav9.mp4?tag=29">Original video</a></p>
 
   </details>
 
-- <a id="case-qingming-shot-review"></a><strong>Review a 3D scene shot by shot</strong><br>The AI flagged tidy noodles and flour with no palm marks.
+- <a id="case-qingming-shot-review"></a><strong>Review a 3D scene shot by shot</strong> ·&nbsp;<a href="https://x.com/Khazix0918/status/2131543712190837060">@Khazix0918</a><br>An AI reviewing a Blender scene spotted two details at a noodle stall. The strips were too evenly spaced and the flour had no palm marks.
 
-  <img src="https://pbs.twimg.com/media/HZTC554bIAAa4Vn?format=jpg&amp;name=medium" alt="Blender close-up of a noodle stall with a sheet of dough and parallel strips on a wooden board" width="440" height="248">
+  <img src="https://pbs.twimg.com/media/HZTC554bIAAa4Vn?format=jpg&amp;name=medium" alt="Blender close-up of a noodle stall with a sheet of dough and parallel strips on a wooden board" width="528" height="297">
 
   <details>
   <summary><a href="https://x.com/Khazix0918/status/2131535183144996911">1-min city walk</a> · Prompt excerpt</summary>
@@ -122,13 +122,13 @@
 
   <p>A viewer asked Astra to line up the reconstruction with recent photos of the site. A second viewer shared an older photograph for comparison. · <a href="https://x.com/reachjalil/status/2131475577723039919">@reachjalil</a> · <a href="https://x.com/mathburritos/status/2131484753941708814">Compare the pool layout</a></p>
 
-  <p><a href="https://x.com/Khazix0918/status/2131543712190837060">@Khazix0918</a> · 2026-12-12</p>
+  <p>2026-12-12</p>
 
   </details>
 
-- <a id="case-compose-ai-bouquets"></a><strong>Bouquets from AI-painted flowers</strong><br>Two vase layers put the stems behind the glass.
+- <a id="case-compose-ai-bouquets"></a><strong>Bouquets from AI-painted flowers</strong> ·&nbsp;<a href="https://x.com/gefei55/status/2131052653723660760">@gefei55</a><br>Friends add flowers to the same bouquet. The browser reuses AI-painted parts, and two vase layers tuck the stems behind the glass.
 
-  <img src="https://img.decoratemycake.com/s_6c206g0y6t4b1w/blog-flowers-07-vase-mouth-final.7c6725c550.webp" alt="Four painted flower arrangements with their stems passing behind the front lip of each vase" width="440" height="120">
+  <img src="https://img.decoratemycake.com/s_6c206g0y6t4b1w/blog-flowers-07-vase-mouth-final.7c6725c550.webp" alt="Four painted flower arrangements with their stems passing behind the front lip of each vase" width="528" height="144">
 
   <details>
   <summary><a href="https://decoratemycake.com/flowers">Try the bouquet maker</a> · Notes</summary>
@@ -139,13 +139,13 @@
 
   <p><a href="https://decoratemycake.com/blog/how-we-made-the-flower-bouquet">See the failed versions and the vase fix</a></p>
 
-  <p><a href="https://x.com/gefei55/status/2131052653723660760">@gefei55</a> · 2026-12-10</p>
+  <p>2026-12-10</p>
 
   </details>
 
-- <a id="case-poster-to-editable-layers"></a><strong>Flat poster to editable layers</strong><br>Edit the Chinese headline without touching the burger art.
+- <a id="case-poster-to-editable-layers"></a><strong>Flat poster to editable layers</strong> ·&nbsp;<a href="https://x.com/linlin454136/status/2130738282782969989">@linlin454136</a><br>Google Flow’s SVG Editor shows the burger, background and banner as separate layers. The Chinese headline is selected as editable text.
 
-  <img src="https://pbs.twimg.com/media/HZHnKzUasAAjW6w?format=jpg&amp;name=medium" alt="Burger poster with a selected Chinese headline, a layer tree, and text and font controls" width="389" height="260">
+  <img src="https://pbs.twimg.com/media/HZHnKzUasAAjW6w?format=jpg&amp;name=medium" alt="Burger poster with a selected Chinese headline, a layer tree, and text and font controls" width="467" height="312">
 
   <details>
   <summary><a href="https://support.google.com/flow/answer/16729550?hl=en-0">Open Flow Tools</a> · Notes</summary>
@@ -156,13 +156,13 @@
 
   <p><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/">How the flat poster becomes editable</a></p>
 
-  <p><a href="https://x.com/linlin454136/status/2130738282782969989">@linlin454136</a> · 2026-12-10</p>
+  <p>2026-12-10</p>
 
   </details>
 
-- <a id="case-creature-geometry-spec"></a><strong>Two jellyfish from one 3D spec</strong><br>One spec made two jellyfish. One is dotted, one translucent.
+- <a id="case-creature-geometry-spec"></a><strong>Two jellyfish from one 3D spec</strong> ·&nbsp;<a href="https://x.com/MinLiBuilds/status/2129599511073116492">@MinLiBuilds</a><br>Claude extracted a 3D spec from video. Two models built different jellyfish from it, one with a dotted bell and one with broad ruffles.
 
-  https://github.com/user-attachments/assets/31158706-bf59-41ed-a28f-6d4ae512d8af
+  https://github.com/user-attachments/assets/e8186c7c-d291-4e1c-8423-6ee1372a9e18
 
   <details>
   <summary>Notes</summary>
@@ -173,13 +173,13 @@
 
   <p><a href="https://x.com/MinLiBuilds/status/2129966661851824261">Read the geometry and animation spec</a></p>
 
-  <p><a href="https://x.com/MinLiBuilds/status/2129599511073116492">@MinLiBuilds</a> · 2026-12-06 · <a href="https://video.twimg.com/amplify_video/2129598674145832960/vid/avc1/1920x1080/UBac6FCbzhoZi5Sw.mp4">Original video</a></p>
+  <p>2026-12-06 · <a href="https://video.twimg.com/amplify_video/2129598674145832960/vid/avc1/1920x1080/UBac6FCbzhoZi5Sw.mp4">Original video</a></p>
 
   </details>
 
-- <a id="case-style-json"></a><strong>Transfer a style with text</strong><br>In the author’s test, a written style guide passed 12 of 12 images.
+- <a id="case-style-json"></a><strong>Transfer a style with text</strong> ·&nbsp;<a href="https://x.com/kajaykumarr_/status/2129497321083974062">@kajaykumarr_</a><br>In the author’s test, a written JSON style guide met the rubric in 12 of 12 images. Using the reference image alone passed 9 of 12.
 
-  <img src="https://pbs.twimg.com/media/HY1-dd0akAAI75A?format=jpg&amp;name=medium" alt="A halftone temple reference and a generated lighthouse beside the pass counts for four methods" width="440" height="247">
+  <img src="https://pbs.twimg.com/media/HY1-dd0akAAI75A?format=jpg&amp;name=medium" alt="A halftone temple reference and a generated lighthouse beside the pass counts for four methods" width="528" height="297">
 
   <details>
   <summary><a href="https://x.com/kajaykumarr_/status/2129498219315143079">Compare the prompts</a> · Notes</summary>
@@ -190,15 +190,13 @@
 
   <p><a href="https://x.com/EXM7777/status/2127039133256478962">See the style extraction tip that prompted the test</a></p>
 
-  <p><a href="https://x.com/kajaykumarr_/status/2129497321083974062">@kajaykumarr_</a> · 2026-12-06</p>
+  <p>2026-12-06</p>
 
   </details>
 
-- <a id="case-game-map-palette"></a><strong>Redraw a city map in GTA VI colors</strong><br>Claude reused GTA VI colors for map streets, rooftops and water.
+- <a id="case-game-map-palette"></a><strong>Redraw a city map in GTA VI colors</strong> ·&nbsp;<a href="https://x.com/juliusgehrig/status/2127043937592611280">@juliusgehrig</a><br>Claude sampled the colors of a GTA VI map and applied them to OpenStreetMap. See which colors it used for rooftops, streets and water.
 
-  <img src="https://pbs.twimg.com/media/HYTHLqSW4AAFFEA?format=jpg&amp;name=900x900" alt="A map of central Berlin with turquoise water, green parks and blue rooftops" width="260" height="260">
-
-  <p>A second mapmaker took the idea to Vancouver. · <a href="https://x.com/tokifyi/status/2127953577507529040">@tokifyi</a> · <a href="https://x.com/tokifyi/status/2127953239836626977">See Vancouver</a></p>
+  <img src="https://pbs.twimg.com/media/HYTHLqSW4AAFFEA?format=jpg&amp;name=900x900" alt="A map of central Berlin with turquoise water, green parks and blue rooftops" width="312" height="312">
 
   <details>
   <summary><a href="https://x.com/juliusgehrig/status/2127072265699262902/photo/1">See the color palette</a> · Notes</summary>
@@ -207,13 +205,15 @@
 
   <p>Gehrig matched colors to map features so the same palette could travel across cities.</p>
 
-  <p><a href="https://x.com/juliusgehrig/status/2127043937592611280">@juliusgehrig</a> · 2026-11-29</p>
+  <p>A second mapmaker took the idea to Vancouver. · <a href="https://x.com/tokifyi/status/2127953577507529040">@tokifyi</a> · <a href="https://x.com/tokifyi/status/2127953239836626977">See Vancouver</a></p>
+
+  <p>2026-11-29</p>
 
   </details>
 
-- <a id="case-peach-blossom-film"></a><strong>Playable 3D world from a film set</strong><br>Steer a boat through the same peach grove shown in the 4K short.
+- <a id="case-peach-blossom-film"></a><strong>Playable 3D world from a film set</strong> ·&nbsp;<a href="https://x.com/abdussamad22940/status/2124081138432131161">@abdussamad22940</a><br>A boat glides under peach trees in the 4K short. The team says it reused the Blender set Claude built to make a browser scene you can steer through.
 
-  https://github.com/user-attachments/assets/f8509212-e004-4030-8cf9-b6f30ec2c70b
+  https://github.com/user-attachments/assets/8c7c4f13-d323-4771-b30a-249a8325387a
 
   <details>
   <summary><a href="https://taoyuan.byocc.cc/">Explore by boat</a> · Notes</summary>
@@ -224,13 +224,13 @@
 
   <p><a href="https://x.com/abdussamad22940/status/2124081895663399413">How the shots were directed</a></p>
 
-  <p><a href="https://x.com/abdussamad22940/status/2124081138432131161">@abdussamad22940</a> · 2026-11-21 · <a href="https://video.twimg.com/amplify_video/2124080520585998337/vid/avc1/1280x720/fIaviGhCA-GDh40_.mp4?tag=14">Original video</a></p>
+  <p>2026-11-21 · <a href="https://video.twimg.com/amplify_video/2124080520585998337/vid/avc1/1280x720/fIaviGhCA-GDh40_.mp4?tag=14">Original video</a></p>
 
   </details>
 
-- <a id="case-rainy-ramen"></a><strong>Interactive ramen stall</strong><br>Swipe a curtain or splash a puddle in a scene made from one JPEG.
+- <a id="case-rainy-ramen"></a><strong>Interactive ramen stall</strong> ·&nbsp;<a href="https://x.com/ai_for_success/status/2123467103110078747">@ai_for_success</a><br>A single JPEG became a ramen stall with a movable curtain and puddles you can splash. Drag the slider to see the original drawing.
 
-  https://github.com/user-attachments/assets/6d846680-17b0-4be9-8d44-010b8f75266c
+  https://github.com/user-attachments/assets/d3efa7ea-bcb4-4f80-a0e2-032332fec88b
 
   <details>
   <summary><a href="https://ashutoshai.com/showcase/d/shinya-ramen">Try the scene</a> · Notes</summary>
@@ -239,13 +239,13 @@
 
   <p>Gemini ran a depth model locally to separate the curtain from the street. Region masks tell the renderer where rain and puddles belong.</p>
 
-  <p><a href="https://x.com/ai_for_success/status/2123467103110078747">@ai_for_success</a> · 2026-11-20 · <a href="https://video.twimg.com/amplify_video/2123466356586868736/vid/avc1/1280x720/i_HrSFrZ_3_36J5H.mp4">Original video</a></p>
+  <p>2026-11-20 · <a href="https://video.twimg.com/amplify_video/2123466356586868736/vid/avc1/1280x720/i_HrSFrZ_3_36J5H.mp4">Original video</a></p>
 
   </details>
 
-- <a id="case-watercolor-tree"></a><strong>Claude paints with a robot</strong><br>The builder counted 303 strokes. Claude checked colors by camera.
+- <a id="case-watercolor-tree"></a><strong>Claude paints with a robot</strong> ·&nbsp;<a href="https://x.com/dhvanil/status/2118756173721575767">@dhvanil</a><br>The builder says Claude mixed missing shades, checked them with a camera and finished the autumn tree in 303 brushstrokes.
 
-  https://github.com/user-attachments/assets/de903907-8037-43bd-aeb0-0f804887f187
+  https://github.com/user-attachments/assets/5310ba3e-9e68-44df-9ac9-e53ac0e54424
 
   <details>
   <summary>Notes</summary>
@@ -254,15 +254,15 @@
 
   <p>The builder says the finished watercolor took about four and a half hours.</p>
 
-  <p><a href="https://x.com/dhvanil/status/2118756173721575767">@dhvanil</a> · 2026-11-07 · <a href="https://video.twimg.com/amplify_video/2118756049909882880/vid/avc1/810x720/bOkfDazLbJp04OkG.mp4?tag=29">Original video</a></p>
+  <p>2026-11-07 · <a href="https://video.twimg.com/amplify_video/2118756049909882880/vid/avc1/810x720/bOkfDazLbJp04OkG.mp4?tag=29">Original video</a></p>
 
   </details>
 
 ## Learning & teaching
 
-- <a id="case-mountains-in-a-canyon"></a><strong>Welsh peaks in the Grand Canyon</strong><br>Upside down, the range fit 58 m below the rim in a terrain model.
+- <a id="case-mountains-in-a-canyon"></a><strong>Welsh peaks in the Grand Canyon</strong> ·&nbsp;<a href="https://x.com/simonw/status/2133702879563465154">@simonw</a><br>In the terrain model, a section of the Brecon Beacons rises 499 m above the rim upright, but fits with 58 m to spare upside down.
 
-  https://github.com/user-attachments/assets/75d5d934-c71f-49e9-85b6-d3e8c36abb8c
+  https://github.com/user-attachments/assets/725a3955-9ecf-47f3-b5c0-d7f9472a46aa
 
   <details>
   <summary><a href="https://tools.simonwillison.net/fits-in-grand-canyon">Try the terrain demo</a> · Notes</summary>
@@ -273,13 +273,13 @@
 
   <p><a href="https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6">Read the prompts and terrain assumptions</a></p>
 
-  <p><a href="https://x.com/simonw/status/2133702879563465154">@simonw</a> · 2026-12-18 · <a href="https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4">Original video</a></p>
+  <p>2026-12-18 · <a href="https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4">Original video</a></p>
 
   </details>
 
-- <a id="case-mechanical-finger-travel"></a><strong>Measure a robot finger’s stroke</strong><br>Curl the virtual finger and watch its piston rod move 19.9 mm.
+- <a id="case-mechanical-finger-travel"></a><strong>Measure a robot finger’s stroke</strong> ·&nbsp;<a href="https://x.com/dun4ev/status/2131879443375239465">@dun4ev</a><br>Curl the virtual finger and watch the piston rod travel 19.9 mm. The simulator tracks three joint angles through the same motion.
 
-  https://github.com/user-attachments/assets/595cbdef-f020-4a0a-b6ef-74a8a41b2b96
+  https://github.com/user-attachments/assets/82eaa82a-7b4f-45f0-b19f-f84a9ea67b6d
 
   <details>
   <summary><a href="https://r05-kinetic-hand.j15.chatgpt.site/en/">Try Analysis (press 2)</a> · Notes</summary>
@@ -288,13 +288,13 @@
 
   <p>Open Analysis and press 2 to curl the index finger. At full curl the virtual model shows joint angles of 77°, 95° and 57°.</p>
 
-  <p><a href="https://x.com/dun4ev/status/2131879443375239465">@dun4ev</a> · 2026-12-13 · <a href="https://r05-kinetic-hand.j15.chatgpt.site/R05-Furnace.mp4">Original video</a></p>
+  <p>2026-12-13 · <a href="https://r05-kinetic-hand.j15.chatgpt.site/R05-Furnace.mp4">Original video</a></p>
 
   </details>
 
-- <a id="case-hidden-pen-motion"></a><strong>Can AI read hidden handwriting?</strong><br>The model guessed all four words in the notebook, with low confidence.
+- <a id="case-hidden-pen-motion"></a><strong>Can AI read hidden handwriting?</strong> ·&nbsp;<a href="https://x.com/techguyver/status/2131599554143510807">@techguyver</a><br>The pen tip stayed out of sight. From video and audio, the model guessed all four words in the notebook and gave the guess low confidence.
 
-  https://github.com/user-attachments/assets/2ccbbde9-bc0a-42fb-8ad3-be885fc1662b
+  https://github.com/user-attachments/assets/fc0ce02f-f40d-4060-b3ab-bbdaa34270d5
 
   <details>
   <summary><a href="https://x.com/techguyver/status/2131599554143510807/photo/1">See the model’s guess</a> · Notes</summary>
@@ -305,13 +305,13 @@
 
   <p><a href="https://pbs.twimg.com/media/HZT3DO6boAAHFbf?format=jpg&amp;name=small">Check the four handwritten lines</a></p>
 
-  <p><a href="https://x.com/techguyver/status/2131599554143510807">@techguyver</a> · 2026-12-12 · <a href="https://video.twimg.com/amplify_video/2131600183926697984/vid/avc1/1282x720/I6RdP0-8zDPCGpFI.mp4?tag=29">Original video</a></p>
+  <p>2026-12-12 · <a href="https://video.twimg.com/amplify_video/2131600183926697984/vid/avc1/1282x720/I6RdP0-8zDPCGpFI.mp4?tag=29">Original video</a></p>
 
   </details>
 
-- <a id="case-tennis-rally-sound"></a><strong>Reconstruct a tennis rally in 3D</strong><br>Racket sounds help trace the ball in an AI-generated clip.
+- <a id="case-tennis-rally-sound"></a><strong>Reconstruct a tennis rally in 3D</strong> ·&nbsp;<a href="https://x.com/SadAlbert10/status/2131475030559293931">@SadAlbert10</a><br>OpenAI’s demo uses motion and racket sounds in an AI-generated clip to estimate where the ball crossed the net and bounced.
 
-  <img src="https://pbs.twimg.com/media/HZTSf4PWAAAvc0Y?format=jpg&amp;name=medium" alt="A yellow ball trail on a tennis clip beside perspective and overhead views, with separate markers for racket hits and bounces" width="398" height="260">
+  <img src="https://pbs.twimg.com/media/HZTSf4PWAAAvc0Y?format=jpg&amp;name=medium" alt="A yellow ball trail on a tennis clip beside perspective and overhead views, with separate markers for racket hits and bounces" width="478" height="312">
 
   <details>
   <summary><a href="https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence">Try the rally demo</a> · Notes</summary>
@@ -322,15 +322,13 @@
 
   <p><a href="https://x.com/TweetsA91248/status/2131560185814487060/photo/1">See the source of this image</a></p>
 
-  <p><a href="https://x.com/SadAlbert10/status/2131475030559293931">@SadAlbert10</a> · 2026-12-12</p>
+  <p>2026-12-12</p>
 
   </details>
 
-- <a id="case-football-replay-analysis"></a><strong>A tactical replay of Messi’s goal</strong><br>The replay freezes Messi’s goal and annotates Egypt’s defense.
+- <a id="case-football-replay-analysis"></a><strong>A tactical replay of Messi’s goal</strong> ·&nbsp;<a href="https://x.com/TheMoustafa_/status/2131471102853722370">@TheMoustafa_</a><br>The replay freezes Messi’s goal and marks Egypt’s defenders. Viewers disagreed about whether one arrow showed a real run or a suggested one.
 
-  https://github.com/user-attachments/assets/97ffe52a-e5bf-411e-964e-196100b864d7
-
-  <p>Another creator broke a different play into short chapters with Chinese captions, player markers and arrows. · <a href="https://x.com/TqMiracle18260/status/2131562369449161098">@TqMiracle18260</a> · <a href="https://x.com/TqMiracle18260/status/2131562434871820662">Read the Chinese prompt</a></p>
+  https://github.com/user-attachments/assets/3f6678f8-1808-4513-b107-6076ccb1ebc5
 
   <details>
   <summary>Notes</summary>
@@ -341,13 +339,15 @@
 
   <p><a href="https://x.com/mathburritos/status/2131493455021150717">What did the arrow mean?</a></p>
 
-  <p><a href="https://x.com/TheMoustafa_/status/2131471102853722370">@TheMoustafa_</a> · 2026-12-12 · <a href="https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/1440x720/kVJX0mP9Nd6ifT6X.mp4?tag=29">Original video</a></p>
+  <p>Another creator broke a different play into short chapters with Chinese captions, player markers and arrows. · <a href="https://x.com/TqMiracle18260/status/2131562369449161098">@TqMiracle18260</a> · <a href="https://x.com/TqMiracle18260/status/2131562434871820662">Read the Chinese prompt</a></p>
+
+  <p>2026-12-12 · <a href="https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/1440x720/kVJX0mP9Nd6ifT6X.mp4?tag=29">Original video</a></p>
 
   </details>
 
-- <a id="case-classroom-feedback"></a><strong>Sync EEG with quiz feedback</strong><br>In one session, the EEG dipped further after a wrong answer.
+- <a id="case-classroom-feedback"></a><strong>Sync EEG with quiz feedback</strong> ·&nbsp;<a href="https://x.com/gdrpaul/status/2127824193475797355">@gdrpaul</a><br>Claude Code synced quiz feedback with the EEG clock. In one session with one student, the trace dipped further after “wrong.”
 
-  <img src="https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&amp;name=medium" alt="EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared." width="267" height="260">
+  <img src="https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&amp;name=medium" alt="EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared." width="320" height="312">
 
   <details>
   <summary><a href="https://hsmu-quiz.vercel.app/chicken">Try the first task (Korean)</a> · Notes</summary>
@@ -360,15 +360,13 @@
 
   <p><a href="https://x.com/gdrpaul/status/2127824209812611525/photo/1">See the source of this image</a></p>
 
-  <p><a href="https://x.com/gdrpaul/status/2127824193475797355">@gdrpaul</a> · 2026-12-02</p>
+  <p>2026-12-02</p>
 
   </details>
 
-- <a id="case-push-up-cutaway"></a><strong>Elbow motion in a push-up</strong><br>The AI put a kneecap at the elbow. Motion exposed another error.
+- <a id="case-push-up-cutaway"></a><strong>Elbow motion in a push-up</strong> ·&nbsp;<a href="https://x.com/Nyxera0x/status/2127409127081087229">@Nyxera0x</a><br>The first AI drawing put a kneecap at the elbow. Tracking the animation revealed a second mistake in how it estimated the tendon’s leverage.
 
-  https://github.com/user-attachments/assets/c6a0cc96-d871-482b-a591-ed31daa77cb6
-
-  <p>The same slider works for a hand. Drag it to close the fingers into a fist. · <a href="https://x.com/elvar_official/status/2127473573359186220">@elvar_official</a> · <a href="https://video.twimg.com/amplify_video/2127472469942419456/vid/avc1/720x900/psVlGccaxWr3ZhZR.mp4?tag=29">▶ Hand demo (0:30)</a></p>
+  https://github.com/user-attachments/assets/3a82d133-eea5-4b38-93fc-c8b6114a5eaf
 
   <details>
   <summary><a href="https://nyxera-anatomy.vercel.app/push-up">Try the slider</a> · Prompt excerpt</summary>
@@ -381,13 +379,15 @@
 
   <p><a href="https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624">Compare the first drawing with the corrected elbow</a></p>
 
-  <p><a href="https://x.com/Nyxera0x/status/2127409127081087229">@Nyxera0x</a> · 2026-11-30 · <a href="https://nyxera-anatomy.vercel.app/triceps.mp4">Original video</a></p>
+  <p>The same slider works for a hand. Drag it to close the fingers into a fist. · <a href="https://x.com/elvar_official/status/2127473573359186220">@elvar_official</a> · <a href="https://video.twimg.com/amplify_video/2127472469942419456/vid/avc1/720x900/psVlGccaxWr3ZhZR.mp4?tag=29">▶ Hand demo (0:30)</a></p>
+
+  <p>2026-11-30 · <a href="https://nyxera-anatomy.vercel.app/triceps.mp4">Original video</a></p>
 
   </details>
 
-- <a id="case-black-hole-ring"></a><strong>Model a black hole from its ring</strong><br>The ring was measured. The disk and colors are simulated.
+- <a id="case-black-hole-ring"></a><strong>Model a black hole from its ring</strong> ·&nbsp;<a href="https://x.com/SidraMiconi/status/2123098987817497062">@SidraMiconi</a><br>The Event Horizon Telescope measured the ring’s size. Gemini modeled the disk and colors around it to depict the Milky Way’s black hole.
 
-  https://github.com/user-attachments/assets/4e36aaf0-238b-49a7-a628-7d0a635aa369
+  https://github.com/user-attachments/assets/2d995fb1-7f32-4a76-a325-40a58f3fa843
 
   <details>
   <summary>Notes</summary>
@@ -398,15 +398,15 @@
 
   <p><a href="https://x.com/SidraMiconi/status/2123099824862216312">See a forecast contradicted by real flight data</a></p>
 
-  <p><a href="https://x.com/SidraMiconi/status/2123098987817497062">@SidraMiconi</a> · 2026-11-19 · <a href="https://video.twimg.com/ext_tw_video/2123098918477312000/pu/vid/avc1/1280x720/90IUc0w-PE31PtXf.mp4?tag=12">Original video</a></p>
+  <p>2026-11-19 · <a href="https://video.twimg.com/ext_tw_video/2123098918477312000/pu/vid/avc1/1280x720/90IUc0w-PE31PtXf.mp4?tag=12">Original video</a></p>
 
   </details>
 
 ## Product & knowledge work
 
-- <a id="case-clean-a-copy"></a><strong>Clean a database in a sandbox</strong><br>A sandboxed AI cleaned a copy and returned CSV and SQLite files.
+- <a id="case-clean-a-copy"></a><strong>Clean a database in a sandbox</strong> ·&nbsp;<a href="https://x.com/simonw/status/2133026223786012790">@simonw</a><br>A sandboxed agent cleaned a copy of Willison’s table with outbound internet off. It returned CSV and SQLite files for comparison.
 
-  <img src="https://datasette.io/static/videos/day-15-fly-sprites/frame-175.jpg" alt="Python cleanup rules followed by download links for the cleaned CSV and SQLite database" width="440" height="248">
+  <img src="https://datasette.io/static/videos/day-15-fly-sprites/frame-175.jpg" alt="Python cleanup rules followed by download links for the cleaned CSV and SQLite database" width="528" height="297">
 
   <details>
   <summary><a href="https://www.youtube.com/watch?v=qYDOK5alwy8&amp;t=125s">Watch from 2:05</a> · Notes</summary>
@@ -417,13 +417,13 @@
 
   <p><a href="https://datasette.io/videos/day-15-fly-sprites">Read the timestamped walkthrough</a></p>
 
-  <p><a href="https://x.com/simonw/status/2133026223786012790">@simonw</a> · 2026-12-16</p>
+  <p>2026-12-16</p>
 
   </details>
 
-- <a id="case-spoken-map-handoff"></a><strong>Map Census data in R by voice</strong><br>Walker says the agent typed code before he finished asking.
+- <a id="case-spoken-map-handoff"></a><strong>Map Census data in R by voice</strong> ·&nbsp;<a href="https://x.com/kyle_e_walker/status/2132592022380745062">@kyle_e_walker</a><br>Walker made an interactive Census map in R by voice. He says the agent started typing the map-boundary option before he finished asking.
 
-  https://github.com/user-attachments/assets/56b2d4a6-b19e-4f8c-93b9-ab25370f1c26
+  https://github.com/user-attachments/assets/7a2351c7-5ee1-426e-a72f-cdcba614a270
 
   <details>
   <summary><a href="https://x.com/kyle_e_walker/status/2132596051693723948">Read Walker’s reply</a> · Notes</summary>
@@ -434,13 +434,13 @@
 
   <p><a href="https://x.com/kyle_e_walker/status/2132610272552739177">Read Walker’s account of the extra save</a></p>
 
-  <p><a href="https://x.com/kyle_e_walker/status/2132592022380745062">@kyle_e_walker</a> · 2026-12-15 · <a href="https://video.twimg.com/amplify_video/2132591988385939456/vid/avc1/1280x720/G2ergHEyw5Z8dM9e.mp4?tag=29">Original video</a></p>
+  <p>2026-12-15 · <a href="https://video.twimg.com/amplify_video/2132591988385939456/vid/avc1/1280x720/G2ergHEyw5Z8dM9e.mp4?tag=29">Original video</a></p>
 
   </details>
 
-- <a id="case-adaptive-ai-interviews"></a><strong>AI asks survey follow-ups</strong><br>Claude adapted its follow-ups. You can read 187,098 shared interviews.
+- <a id="case-adaptive-ai-interviews"></a><strong>AI asks survey follow-ups</strong> ·&nbsp;<a href="https://x.com/AnthropicAI/status/2131077830750732795">@AnthropicAI</a><br>Anthropic’s interviewer adapted its follow-ups to each answer. You can browse 187,098 interviews that participants agreed to share.
 
-  <img src="https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png" alt="Illustrated cover for Anthropic’s Your Thoughts on AI study" width="440" height="231">
+  <img src="https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png" alt="Illustrated cover for Anthropic’s Your Thoughts on AI study" width="528" height="277">
 
   <details>
   <summary><a href="https://www.anthropic.com/institute/your-thoughts-on-ai/explore/">Browse interviews</a> · Notes</summary>
@@ -451,13 +451,13 @@
 
   <p><a href="https://institute.anthropic.com/your-thoughts-on-ai/about/">Read how interviews were collected and analysed</a></p>
 
-  <p><a href="https://x.com/AnthropicAI/status/2131077830750732795">@AnthropicAI</a> · 2026-12-11</p>
+  <p>2026-12-11</p>
 
   </details>
 
-- <a id="case-microscope-data-reconstruction"></a><strong>A protein map from microscopy</strong><br>The team reports a 2.2 Å density map, matching expert resolution.
+- <a id="case-microscope-data-reconstruction"></a><strong>A protein map from microscopy</strong> ·&nbsp;<a href="https://x.com/OpenAI/status/2131129311134650805">@OpenAI</a><br>The team reports that AI wrote analysis code and produced a 2.2 Å density map from raw microscope recordings, matching expert resolution.
 
-  <img src="https://images.ctfassets.net/kftzwdyauwt9/4I8M94UEHzVfttYAZ7ncyc/97431cc80bc7eda188d03ecb86101621/cryo-em-proteasome-workflow-desktop-light.png?w=1080&amp;fm=webp" alt="The published workflow shows raw microscopy images and the reconstructed 20S proteasome density map" width="144" height="260">
+  <img src="https://images.ctfassets.net/kftzwdyauwt9/4I8M94UEHzVfttYAZ7ncyc/97431cc80bc7eda188d03ecb86101621/cryo-em-proteasome-workflow-desktop-light.png?w=1080&amp;fm=webp" alt="The published workflow shows raw microscopy images and the reconstructed 20S proteasome density map" width="173" height="312">
 
   <details>
   <summary><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/#results">See benchmarks</a> · Notes</summary>
@@ -468,13 +468,13 @@
 
   <p><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/">See what the agent reconstructed and where it fell short</a></p>
 
-  <p><a href="https://x.com/OpenAI/status/2131129311134650805">@OpenAI</a> · 2026-12-11</p>
+  <p>2026-12-11</p>
 
   </details>
 
-- <a id="case-paper-claim-verification"></a><strong>Check paper claims against code</strong><br>The paper says every ten steps. The default config says every step.
+- <a id="case-paper-claim-verification"></a><strong>Check paper claims against code</strong> ·&nbsp;<a href="https://x.com/CommunismHaruh1/status/2130687171107668111">@CommunismHaruh1</a><br>A paper says the model replays examples every ten steps. The default config says every step, and the review flags the mismatch for checking.
 
-  <img src="https://paperdoctor.github.io/assets/interface.png" alt="PaperDoctor highlights the paper’s replay schedule next to the default config and a warning about a possible experiment override" width="440" height="247">
+  <img src="https://paperdoctor.github.io/assets/interface.png" alt="PaperDoctor highlights the paper’s replay schedule next to the default config and a warning about a possible experiment override" width="528" height="297">
 
   <details>
   <summary><a href="https://paperdoctor.github.io/#interface">See the review</a> · Notes</summary>
@@ -485,15 +485,13 @@
 
   <p><a href="https://github.com/QinghongLin/paperdoctor">Read the authors’ verification and rerun workflow</a></p>
 
-  <p><a href="https://x.com/CommunismHaruh1/status/2130687171107668111">@CommunismHaruh1</a> · 2026-12-09</p>
+  <p>2026-12-09</p>
 
   </details>
 
-- <a id="case-census-game-map"></a><strong>US economy as a strategy map</strong><br>GDP becomes gold. San Jose gets a Campus. Detroit is Motor City.
+- <a id="case-census-game-map"></a><strong>US economy as a strategy map</strong> ·&nbsp;<a href="https://x.com/karpathy/status/2125779541952246039">@karpathy</a><br>Claude mapped 31 public data sources onto a hex grid. GDP becomes gold, San Jose gets a Campus, and Detroit becomes Motor City.
 
-  https://github.com/user-attachments/assets/b1b42b89-04ea-4c19-9b0a-e6c95c71b87d
-
-  <p>The India version adds a time slider for comparing districts. · <a href="https://x.com/shankar_aca/status/2126262215124910522">@shankar_aca</a> · <a href="https://jupitex.ai/bharat/">Explore the India map</a></p>
+  https://github.com/user-attachments/assets/7adb1055-0568-44bb-834e-f694c1058e29
 
   <details>
   <summary><a href="https://karpathy.ai/usaciv/">Explore the US map</a> · Notes</summary>
@@ -502,13 +500,15 @@
 
   <p>Pick a city, switch map layers and open the almanac to see what each game statistic measures.</p>
 
-  <p><a href="https://x.com/karpathy/status/2125779541952246039">@karpathy</a> · 2026-11-26 · <a href="https://video.twimg.com/amplify_video/2125775560517570561/vid/avc1/1280x720/yACmfVI05_1cfkBl.mp4?tag=29">Original video</a></p>
+  <p>The India version adds a time slider for comparing districts. · <a href="https://x.com/shankar_aca/status/2126262215124910522">@shankar_aca</a> · <a href="https://jupitex.ai/bharat/">Explore the India map</a></p>
+
+  <p>2026-11-26 · <a href="https://video.twimg.com/amplify_video/2125775560517570561/vid/avc1/1280x720/yACmfVI05_1cfkBl.mp4?tag=29">Original video</a></p>
 
   </details>
 
-- <a id="case-lidar-earthworks"></a><strong>Find earthworks under tree cover</strong><br>The author says AI found 67 of 105 sites, missing low mounds.
+- <a id="case-lidar-earthworks"></a><strong>Find earthworks under tree cover</strong> ·&nbsp;<a href="https://x.com/chrissotraidis/status/2125907797653209488">@chrissotraidis</a><br>Dighouse checks LiDAR against cross-sections and public records. In the author’s blind test it found 67 of 105 known features.
 
-  https://github.com/user-attachments/assets/82d36303-abb2-48b9-9f16-9790a939f28d
+  https://github.com/user-attachments/assets/8338d38e-4d45-4400-beff-4c2c008c067b
 
   <details>
   <summary><a href="https://github.com/chrissotraidis/dighouse#benchmarks">See the blind tests</a> · Notes</summary>
@@ -517,13 +517,13 @@
 
   <p>The agent scans bare-earth terrain, cuts across a candidate feature and checks maps and records. A person decides what the evidence supports. The author reports blind tests on 13 known sites and no confirmed new site.</p>
 
-  <p><a href="https://x.com/chrissotraidis/status/2125907797653209488">@chrissotraidis</a> · 2026-11-26 · <a href="https://video.twimg.com/amplify_video/2125907186266365952/vid/avc1/1280x720/HP9rbCGSWCgDwP6s.mp4?tag=29">Original video</a></p>
+  <p>2026-11-26 · <a href="https://video.twimg.com/amplify_video/2125907186266365952/vid/avc1/1280x720/HP9rbCGSWCgDwP6s.mp4?tag=29">Original video</a></p>
 
   </details>
 
-- <a id="case-renaissance-letter"></a><strong>Read a coded letter from 1466</strong><br>The viewer lines up the manuscript, symbols and matching key entries.
+- <a id="case-renaissance-letter"></a><strong>Read a coded letter from 1466</strong> ·&nbsp;<a href="https://x.com/fofrAI/status/2122745728359403942">@fofrAI</a><br>A viewer pairs the 1466 manuscript with its historical key so readers can inspect the proposed reading of 18 lines.
 
-  <img src="https://pbs.twimg.com/media/HXbAdqNX0AAy2sq.jpg?name=medium" alt="A word from the manuscript opened beside the historical key, with the matching symbols highlighted" width="405" height="260">
+  <img src="https://pbs.twimg.com/media/HXbAdqNX0AAy2sq.jpg?name=medium" alt="A word from the manuscript opened beside the historical key, with the matching symbols highlighted" width="486" height="312">
 
   <details>
   <summary><a href="https://www.fofr.ai/bianco-1466-cipher/inspect">Inspect the manuscript</a> · Notes</summary>
@@ -534,15 +534,15 @@
 
   <p><a href="https://x.com/fofrAI/status/2123097273618006072">How to read a word against the key</a></p>
 
-  <p><a href="https://x.com/fofrAI/status/2122745728359403942">@fofrAI</a> · 2026-11-18</p>
+  <p>2026-11-18</p>
 
   </details>
 
 ## Software & evaluation
 
-- <a id="case-pelican-playtest"></a><strong>25 AI playtesters in one game</strong><br>One bug blurred the bike in X-Ray mode. Watch the agents’ fix.
+- <a id="case-pelican-playtest"></a><strong>25 AI playtesters in one game</strong> ·&nbsp;<a href="https://x.com/GoogleDeepMind/status/2134045838598893973">@GoogleDeepMind</a><br>Google gave 25 AI playtesters distinct jobs in a 3D cycling game. The demo shows four fixes, including one for X-Ray mode that blurred the bike.
 
-  <img src="https://i.ytimg.com/vi_webp/D_KMlyXzBtQ/maxresdefault.webp" alt="Google’s second fix shows the bike in X-Ray mode with the opening blur removed" width="440" height="248">
+  <img src="https://i.ytimg.com/vi_webp/D_KMlyXzBtQ/maxresdefault.webp" alt="Google’s second fix shows the bike in X-Ray mode with the opening blur removed" width="528" height="297">
 
   <details>
   <summary><a href="https://www.youtube.com/watch?v=D_KMlyXzBtQ">Watch the playtests</a> · Notes</summary>
@@ -553,11 +553,11 @@
 
   <p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Find Pelican Swarm QA in Google’s demos</a></p>
 
-  <p><a href="https://x.com/GoogleDeepMind/status/2134045838598893973">@GoogleDeepMind</a> · 2026-12-19</p>
+  <p>2026-12-19</p>
 
   </details>
 
-- <a id="case-silent-teammates"></a><strong>Solo training vs. AI teamwork</strong><br>Solo accuracy rose 3.7 points. In teams of four, it fell 9.2.
+- <a id="case-silent-teammates"></a><strong>Solo training vs. AI teamwork</strong> ·&nbsp;<a href="https://x.com/Thom_Wolf/status/2133692071576023145">@Thom_Wolf</a><br>Solo training raised individual math accuracy from 50.5% to 54.2%. For agents working in fours, accuracy fell from 69.8% to 60.6%.
 
   <details>
   <summary><a href="https://huggingface.co/blog/smolswarm">Compare training runs</a> · Notes</summary>
@@ -570,13 +570,13 @@
 
   <p><a href="https://github.com/huggingface/smol-swarm/blob/0777379572dbd3eda7d0545d2c8dfa2472e0db42/data/filter/clean_collab.py#L116-L147">Check which training examples pass the filter</a></p>
 
-  <p><a href="https://x.com/Thom_Wolf/status/2133692071576023145">@Thom_Wolf</a> · 2026-12-18</p>
+  <p>2026-12-18</p>
 
   </details>
 
-- <a id="case-ancient-atlas-id-audit"></a><strong>Check map pins by place name</strong><br>The audit found 14 wrong matches in 47 IDs, including Tyre at Tricomia.
+- <a id="case-ancient-atlas-id-audit"></a><strong>Check map pins by place name</strong> ·&nbsp;<a href="https://x.com/BenchStack/status/2131202616873099555">@BenchStack</a><br>All 47 AI-suggested place IDs returned a successful response. The atlas maker found 14 wrong matches, including a pin for Tyre at Tricomia.
 
-  <img src="https://pbs.twimg.com/media/HZONdQGaMAAJdTY?format=jpg&amp;name=medium" alt="The author’s audit map shows mistaken AI-suggested locations and their corrected pins" width="435" height="260">
+  <img src="https://pbs.twimg.com/media/HZONdQGaMAAJdTY?format=jpg&amp;name=medium" alt="The author’s audit map shows mistaken AI-suggested locations and their corrected pins" width="522" height="312">
 
   <details>
   <summary><a href="https://mare-nostrum-atlas.pages.dev/?year=172CE&amp;place=Carnuntum">Open the atlas</a> · Notes</summary>
@@ -587,13 +587,13 @@
 
   <p><a href="https://mare-nostrum-atlas.pages.dev/llms.txt">See how the atlas accepts place names and dates</a></p>
 
-  <p><a href="https://x.com/BenchStack/status/2131202616873099555">@BenchStack</a> · 2026-12-11</p>
+  <p>2026-12-11</p>
 
   </details>
 
-- <a id="case-scroll-animation-checkpoints"></a><strong>Test scroll animations</strong><br>Five scroll checkpoints can flag where a 481-frame film stalls.
+- <a id="case-scroll-animation-checkpoints"></a><strong>Test scroll animations</strong> ·&nbsp;<a href="https://x.com/amananimates/status/2130557239794794876">@amananimates</a><br>A storefront plays a 481-frame film as you scroll. Screenshots at five positions on desktop and phone help flag where the animation stalls.
 
-  https://github.com/user-attachments/assets/43645c87-97ae-4f3f-b1ac-0d75e9a0cee3
+  https://github.com/user-attachments/assets/ac78ed32-8570-424e-8b83-2bc7565f68ca
 
   <details>
   <summary><a href="https://www.scrolltide.co/templates/naiade">Open the storefront</a> · Notes</summary>
@@ -604,13 +604,13 @@
 
   <p><a href="https://github.com/scrolltide/ai-studio-skill/blob/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/skills/scrolltide-ai-studio/scripts/scrollshot.mjs">Read the scroll checkpoint script</a></p>
 
-  <p><a href="https://x.com/amananimates/status/2130557239794794876">@amananimates</a> · 2026-12-09 · <a href="https://pub-1e5b4001b36b47e28e6a2fb775966a79.r2.dev/previews/naiade.mp4">Original video</a></p>
+  <p>2026-12-09 · <a href="https://pub-1e5b4001b36b47e28e6a2fb775966a79.r2.dev/previews/naiade.mp4">Original video</a></p>
 
   </details>
 
-- <a id="case-brick-builder"></a><strong>Claude’s LEGO flower market</strong><br>Claude used parts from four copies of the same LEGO set.
+- <a id="case-brick-builder"></a><strong>Claude’s LEGO flower market</strong> ·&nbsp;<a href="https://x.com/maxiujun/status/2128977075709390999">@maxiujun</a><br>Ma asked Claude Code to design a digital flower market with parts from four copies of one LEGO set. The preview shows the model and its parts.
 
-  <img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="351" height="260">
+  <img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="421" height="312">
 
   <details>
   <summary><a href="https://app.brickbench.app/">Try the brick editor</a> · Notes</summary>
@@ -623,13 +623,13 @@
 
   <p><a href="https://x.com/maxiujun/status/2122027197066285526">See the source of this image</a></p>
 
-  <p><a href="https://x.com/maxiujun/status/2128977075709390999">@maxiujun</a> · 2026-12-05</p>
+  <p>2026-12-05</p>
 
   </details>
 
-- <a id="case-racing-by-feedback"></a><strong>A 15-level racing game in 492 KiB</strong><br>Claude coded models and music. The author gave 443 comments.
+- <a id="case-racing-by-feedback"></a><strong>A 15-level racing game in 492 KiB</strong> ·&nbsp;<a href="https://x.com/Benjaminsen/status/2127404688232550591">@Benjaminsen</a><br>Six cars, 15 levels and a soundtrack fit in 492 KiB. Claude coded the 3D models and music, and the author gave it 443 comments.
 
-  https://github.com/user-attachments/assets/bfc1fb11-a4fd-47e3-811e-399ee83a495f
+  https://github.com/user-attachments/assets/6d5e0483-6e2b-43de-9253-caba1c80ad61
 
   <details>
   <summary><a href="https://compo.tv/w/fast-fable?theater">Play Fast &amp; Fable</a> · Prompt excerpt</summary>
@@ -642,13 +642,13 @@
 
   <p><a href="https://x.com/Benjaminsen/status/2127404691327696925">Feedback, token counts and game size</a></p>
 
-  <p><a href="https://x.com/Benjaminsen/status/2127404688232550591">@Benjaminsen</a> · 2026-11-30 · <a href="https://video.twimg.com/amplify_video/2127400856030978048/vid/avc1/1468x720/rtltv27D6S3hS3QS.mp4?tag=29">Original video</a></p>
+  <p>2026-11-30 · <a href="https://video.twimg.com/amplify_video/2127400856030978048/vid/avc1/1468x720/rtltv27D6S3hS3QS.mp4?tag=29">Original video</a></p>
 
   </details>
 
-- <a id="case-three-cities"></a><strong>Bridge previews in Cities: Skylines</strong><br>A grid let agents see where a bridge would land before building.
+- <a id="case-three-cities"></a><strong>Bridge previews in Cities: Skylines</strong> ·&nbsp;<a href="https://x.com/radshaan/status/2126737836208693490">@radshaan</a><br>Three agents started on the same coastline. A grid let them preview where bridges would land. After 11 hours, they had built different cities.
 
-  https://github.com/user-attachments/assets/9819cf00-f8aa-42bd-ae3b-b84817dbc6b4
+  https://github.com/user-attachments/assets/ef667bf0-7633-43f8-949a-eba119391d71
 
   <details>
   <summary><a href="https://ishanr.ai/writing/cities-skylines-ai/">See the bridge preview</a> · Notes</summary>
@@ -657,15 +657,15 @@
 
   <p>The runs lasted 11 hours and produced different cities. The author found that the game masked some mistakes, such as removing vehicles that stayed stuck in traffic.</p>
 
-  <p><a href="https://x.com/radshaan/status/2126737836208693490">@radshaan</a> · 2026-11-29 · <a href="https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4">Original video</a></p>
+  <p>2026-11-29 · <a href="https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4">Original video</a></p>
 
   </details>
 
 ## Everyday life
 
-- <a id="case-desk-typing-vietnamese"></a><strong>Vietnamese typed on a bare table</strong><br>AI read Vietnamese from taps. Dinh says the text matched.
+- <a id="case-desk-typing-vietnamese"></a><strong>Vietnamese typed on a bare table</strong> ·&nbsp;<a href="https://x.com/tdinh_me/status/2133458888548925917">@tdinh_me</a><br>The model turned taps on a bare table into two paragraphs of accented Vietnamese. Tony Dinh says the result matched what he typed.
 
-  https://github.com/user-attachments/assets/9f3f2813-a870-4db2-97ca-d978a8e72d86
+  https://github.com/user-attachments/assets/e9b78407-39a2-4fe5-8e04-0abb6034c439
 
   <details>
   <summary><a href="https://pbs.twimg.com/media/HZuRU5HaoAArdEb?format=jpg&amp;name=large">Read the output</a> · Notes</summary>
@@ -676,13 +676,13 @@
 
   <p><a href="https://x.com/tdinh_me/status/2133447306611700168">Watch the short input clip</a></p>
 
-  <p><a href="https://x.com/tdinh_me/status/2133458888548925917">@tdinh_me</a> · 2026-12-17 · <a href="https://video.twimg.com/amplify_video/2133458636609609729/vid/avc1/1280x720/S4VvomWAXTajzEvm.mp4?tag=29">Original video</a></p>
+  <p>2026-12-17 · <a href="https://video.twimg.com/amplify_video/2133458636609609729/vid/avc1/1280x720/S4VvomWAXTajzEvm.mp4?tag=29">Original video</a></p>
 
   </details>
 
-- <a id="case-desk-glare"></a><strong>Simulate glare to set blind height</strong><br>In the model, 37 cm shades the screens and 133 cm the desk.
+- <a id="case-desk-glare"></a><strong>Simulate glare to set blind height</strong> ·&nbsp;<a href="https://x.com/_hansonw/status/2131932917278654816">@_hansonw</a><br>In the simulation, lowering the blind 37 cm kept the sun off the screens and out of Wen’s eyes. Shading the whole desk took 133 cm.
 
-  https://github.com/user-attachments/assets/e09d8ccd-8ece-4344-b493-4e57d470c69c
+  https://github.com/user-attachments/assets/43c387cf-1a70-4a82-a13f-2a22b7d231de
 
   <details>
   <summary><a href="https://x.com/_hansonw/status/2131932920793403749">Compare heights</a> · Notes</summary>
@@ -693,13 +693,13 @@
 
   <p><a href="https://x.com/_hansonw/status/2131932922471207216">Why could the blind go back up at noon?</a></p>
 
-  <p><a href="https://x.com/_hansonw/status/2131932917278654816">@_hansonw</a> · 2026-12-13 · <a href="https://video.twimg.com/amplify_video/2131931866307670016/vid/avc1/1200x1200/pRcEIjuuLBteFH7L.mp4?tag=29">Original video</a></p>
+  <p>2026-12-13 · <a href="https://video.twimg.com/amplify_video/2131931866307670016/vid/avc1/1200x1200/pRcEIjuuLBteFH7L.mp4?tag=29">Original video</a></p>
 
   </details>
 
-- <a id="case-sheep-gate"></a><strong>Claude runs the sheep gate</strong><br>Four sheep are in. Claude shuts the gate and checks the camera again.
+- <a id="case-sheep-gate"></a><strong>Claude runs the sheep gate</strong> ·&nbsp;<a href="https://x.com/tlrobinson/status/2123594585503068273">@tlrobinson</a><br>Claude closed the gate once four sheep were inside, then checked the camera again. The owner says it tries again if one slips out.
 
-  <img src="https://pbs.twimg.com/media/HXiFUWLa4AALoS-.jpg?name=medium" alt="The owner’s camera log showing sheep at the enclosure and Claude’s checks on the gate" width="120" height="260">
+  <img src="https://pbs.twimg.com/media/HXiFUWLa4AALoS-.jpg?name=medium" alt="The owner’s camera log showing sheep at the enclosure and Claude’s checks on the gate" width="144" height="312">
 
   <details>
   <summary><a href="https://x.com/tlrobinson/status/2123594585503068273/photo/1">See the camera log</a> · Notes</summary>
@@ -710,7 +710,7 @@
 
   <p><a href="https://x.com/tlrobinson/status/2123680194305352188">What happens when a sheep walks back out</a></p>
 
-  <p><a href="https://x.com/tlrobinson/status/2123594585503068273">@tlrobinson</a> · 2026-11-20</p>
+  <p>2026-11-20</p>
 
   </details>
 

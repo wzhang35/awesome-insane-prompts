@@ -27,7 +27,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "label": "Find Pelican Swarm QA in Google’s demos"
     },
-    "preview": "One bug blurred the bike in X-Ray mode. Watch the agents’ fix."
+    "preview": "Google gave 25 AI playtesters distinct jobs in a 3D cycling game. The demo shows four fixes, including one for X-Ray mode that blurred the bike."
   },
   {
     "id": "mountains-in-a-canyon",
@@ -46,13 +46,13 @@
       "url": "https://tools.simonwillison.net/fits-in-grand-canyon",
       "label": "Try the terrain demo",
       "video": "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4",
-      "github_video": "https://github.com/user-attachments/assets/75d5d934-c71f-49e9-85b6-d3e8c36abb8c"
+      "github_video": "https://github.com/user-attachments/assets/725a3955-9ecf-47f3-b5c0-d7f9472a46aa"
     },
     "followup": {
       "url": "https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6",
       "label": "Read the prompts and terrain assumptions"
     },
-    "preview": "Upside down, the range fit 58 m below the rim in a terrain model."
+    "preview": "In the terrain model, a section of the Brecon Beacons rises 499 m above the rim upright, but fits with 58 m to spare upside down."
   },
   {
     "id": "desk-typing-vietnamese",
@@ -72,13 +72,13 @@
       "label": "Read the output",
       "video": "https://video.twimg.com/amplify_video/2133458636609609729/vid/avc1/1280x720/S4VvomWAXTajzEvm.mp4?tag=29",
       "video_seconds": 41,
-      "github_video": "https://github.com/user-attachments/assets/9f3f2813-a870-4db2-97ca-d978a8e72d86"
+      "github_video": "https://github.com/user-attachments/assets/e9b78407-39a2-4fe5-8e04-0abb6034c439"
     },
     "followup": {
       "url": "https://x.com/tdinh_me/status/2133447306611700168",
       "label": "Watch the short input clip"
     },
-    "preview": "AI read Vietnamese from taps. Dinh says the text matched."
+    "preview": "The model turned taps on a bare table into two paragraphs of accented Vietnamese. Tony Dinh says the result matched what he typed."
   },
   {
     "id": "silent-teammates",
@@ -102,7 +102,7 @@
       "url": "https://github.com/huggingface/smol-swarm/blob/0777379572dbd3eda7d0545d2c8dfa2472e0db42/data/filter/clean_collab.py#L116-L147",
       "label": "Check which training examples pass the filter"
     },
-    "preview": "Solo accuracy rose 3.7 points. In teams of four, it fell 9.2."
+    "preview": "Solo training raised individual math accuracy from 50.5% to 54.2%. For agents working in fours, accuracy fell from 69.8% to 60.6%."
   },
   {
     "id": "clean-a-copy",
@@ -132,7 +132,7 @@
       "url": "https://datasette.io/videos/day-15-fly-sprites",
       "label": "Read the timestamped walkthrough"
     },
-    "preview": "A sandboxed AI cleaned a copy and returned CSV and SQLite files."
+    "preview": "A sandboxed agent cleaned a copy of Willison’s table with outbound internet off. It returned CSV and SQLite files for comparison."
   },
   {
     "id": "spoken-map-handoff",
@@ -152,13 +152,13 @@
       "label": "Read Walker’s reply",
       "video": "https://video.twimg.com/amplify_video/2132591988385939456/vid/avc1/1280x720/G2ergHEyw5Z8dM9e.mp4?tag=29",
       "video_seconds": 270,
-      "github_video": "https://github.com/user-attachments/assets/56b2d4a6-b19e-4f8c-93b9-ab25370f1c26"
+      "github_video": "https://github.com/user-attachments/assets/7a2351c7-5ee1-426e-a72f-cdcba614a270"
     },
     "followup": {
       "url": "https://x.com/kyle_e_walker/status/2132610272552739177",
       "label": "Read Walker’s account of the extra save"
     },
-    "preview": "Walker says the agent typed code before he finished asking."
+    "preview": "Walker made an interactive Census map in R by voice. He says the agent started typing the map-boundary option before he finished asking."
   },
   {
     "id": "fork-a-word",
@@ -188,7 +188,7 @@
       "url": "https://github.com/deepfates/inky/blob/c94de7e0831f600759fb13725a71277d2e24d05c/frontend/src/App.tsx#L808-L869",
       "label": "How the editor preserves the original ending"
     },
-    "preview": "Swap “gimbal” for “casing” and keep the original ending."
+    "preview": "Pick “casing” or “ring” in place of “gimbal.” Inky keeps the old ending and starts a new branch where the model can continue the story."
   },
   {
     "id": "walk-beyond-the-camera",
@@ -208,13 +208,13 @@
       "label": "Walk down the street",
       "video": "https://video.twimg.com/amplify_video/2132194232295436288/vid/avc1/1080x960/QpaHnIoemANvxhCV.mp4?tag=29",
       "video_seconds": 20,
-      "github_video": "https://github.com/user-attachments/assets/291ab080-ed0f-4660-85a5-7704228dbdc9"
+      "github_video": "https://github.com/user-attachments/assets/2b2c83eb-eea6-49d6-ab76-46989c9137f5"
     },
     "followup": {
       "url": "https://x.com/iVinay/status/2132196699594768424",
       "label": "See the prompt and the author’s camera estimates"
     },
-    "preview": "The final 3 seconds show a route the iPhone never filmed."
+    "preview": "One prompt turned a 29.5-second iPhone clip into a walkable San Francisco street. The last three seconds show a route the camera never filmed."
   },
   {
     "id": "animation-layer-breakdown",
@@ -234,13 +234,13 @@
       "label": "Inspect the source art",
       "video": "https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4",
       "video_seconds": 21,
-      "github_video": "https://github.com/user-attachments/assets/62c1855e-9f5a-4607-9acf-42ccb50ae242"
+      "github_video": "https://github.com/user-attachments/assets/8650cf87-ec26-416f-aaea-a33f07b2f3aa"
     },
     "followup": {
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "label": "Watch the original short and read the walkthrough"
     },
-    "preview": "A cat lifts off on a banana. See the cutout and patched background."
+    "preview": "A cat lifts off on a banana. The AI that made the shot shows the original drawing, moving cutout and patched background side by side."
   },
   {
     "id": "desk-glare",
@@ -260,13 +260,13 @@
       "label": "Compare heights",
       "video": "https://video.twimg.com/amplify_video/2131931866307670016/vid/avc1/1200x1200/pRcEIjuuLBteFH7L.mp4?tag=29",
       "video_seconds": 17,
-      "github_video": "https://github.com/user-attachments/assets/e09d8ccd-8ece-4344-b493-4e57d470c69c"
+      "github_video": "https://github.com/user-attachments/assets/43c387cf-1a70-4a82-a13f-2a22b7d231de"
     },
     "followup": {
       "url": "https://x.com/_hansonw/status/2131932922471207216",
       "label": "Why could the blind go back up at noon?"
     },
-    "preview": "In the model, 37 cm shades the screens and 133 cm the desk."
+    "preview": "In the simulation, lowering the blind 37 cm kept the sun off the screens and out of Wen’s eyes. Shading the whole desk took 133 cm."
   },
   {
     "id": "footage-story-beats",
@@ -296,7 +296,7 @@
       "url": "https://x.com/hitmanhabibi/status/2131858411608260750/photo/2",
       "label": "How much footage did the AI review?"
     },
-    "preview": "AI linked a possible quest joke to the failure shown 82 seconds later."
+    "preview": "AI linked a possible quest joke to the failure 82 seconds later, grouped the retry and win, and flagged the mic audio for an editor to check."
   },
   {
     "id": "mechanical-finger-travel",
@@ -316,9 +316,9 @@
       "label": "Try Analysis (press 2)",
       "video": "https://r05-kinetic-hand.j15.chatgpt.site/R05-Furnace.mp4",
       "video_seconds": 10,
-      "github_video": "https://github.com/user-attachments/assets/595cbdef-f020-4a0a-b6ef-74a8a41b2b96"
+      "github_video": "https://github.com/user-attachments/assets/82eaa82a-7b4f-45f0-b19f-f84a9ea67b6d"
     },
-    "preview": "Curl the virtual finger and watch its piston rod move 19.9 mm."
+    "preview": "Curl the virtual finger and watch the piston rod travel 19.9 mm. The simulator tracks three joint angles through the same motion."
   },
   {
     "id": "hidden-pen-motion",
@@ -338,13 +338,13 @@
       "label": "See the model’s guess",
       "video": "https://video.twimg.com/amplify_video/2131600183926697984/vid/avc1/1282x720/I6RdP0-8zDPCGpFI.mp4?tag=29",
       "video_seconds": 54,
-      "github_video": "https://github.com/user-attachments/assets/2ccbbde9-bc0a-42fb-8ad3-be885fc1662b"
+      "github_video": "https://github.com/user-attachments/assets/fc0ce02f-f40d-4060-b3ab-bbdaa34270d5"
     },
     "followup": {
       "url": "https://pbs.twimg.com/media/HZT3DO6boAAHFbf?format=jpg&name=small",
       "label": "Check the four handwritten lines"
     },
-    "preview": "The model guessed all four words in the notebook, with low confidence."
+    "preview": "The pen tip stayed out of sight. From video and audio, the model guessed all four words in the notebook and gave the guess low confidence."
   },
   {
     "id": "drawing-timelapse-evidence",
@@ -365,13 +365,13 @@
       "label": "Full prompt",
       "video": "https://video.twimg.com/amplify_video/2131669413120397312/vid/avc1/1600x1402/8lXvlutUMK1Gcav9.mp4?tag=29",
       "video_seconds": 20,
-      "github_video": "https://github.com/user-attachments/assets/49e104d8-1101-4679-b618-7d4c68f2784f"
+      "github_video": "https://github.com/user-attachments/assets/8969877a-55d9-4d46-8d5d-0c4f17248866"
     },
     "followup": {
       "url": "https://x.com/toyxyz3/status/2131839433884438846",
       "label": "How the reference image was used"
     },
-    "preview": "AI invented the sketch, ink, shading and layers from a finished image."
+    "preview": "From a finished illustration, AI invents the sketch, ink and shading as if you were watching the artist work. Even the layer panel is generated."
   },
   {
     "id": "qingming-shot-review",
@@ -418,7 +418,7 @@
         "result_label": "Compare the pool layout"
       }
     ],
-    "preview": "The AI flagged tidy noodles and flour with no palm marks."
+    "preview": "An AI reviewing a Blender scene spotted two details at a noodle stall. The strips were too evenly spaced and the flour had no palm marks."
   },
   {
     "id": "tennis-rally-sound",
@@ -445,7 +445,7 @@
         783
       ]
     },
-    "preview": "Racket sounds help trace the ball in an AI-generated clip."
+    "preview": "OpenAI’s demo uses motion and racket sounds in an AI-generated clip to estimate where the ball crossed the net and bounced."
   },
   {
     "id": "football-replay-analysis",
@@ -465,7 +465,7 @@
       "label": "Watch the replay",
       "video": "https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/1440x720/kVJX0mP9Nd6ifT6X.mp4?tag=29",
       "video_seconds": 90,
-      "github_video": "https://github.com/user-attachments/assets/97ffe52a-e5bf-411e-964e-196100b864d7"
+      "github_video": "https://github.com/user-attachments/assets/3f6678f8-1808-4513-b107-6076ccb1ebc5"
     },
     "followup": {
       "url": "https://x.com/mathburritos/status/2131493455021150717",
@@ -477,11 +477,10 @@
         "url": "https://x.com/TqMiracle18260/status/2131562369449161098",
         "summary": "Another creator broke a different play into short chapters with Chinese captions, player markers and arrows.",
         "result_url": "https://x.com/TqMiracle18260/status/2131562434871820662",
-        "result_label": "Read the Chinese prompt",
-        "highlight": true
+        "result_label": "Read the Chinese prompt"
       }
     ],
-    "preview": "The replay freezes Messi’s goal and annotates Egypt’s defense."
+    "preview": "The replay freezes Messi’s goal and marks Egypt’s defenders. Viewers disagreed about whether one arrow showed a real run or a suggested one."
   },
   {
     "id": "ancient-atlas-id-audit",
@@ -510,7 +509,7 @@
       "url": "https://mare-nostrum-atlas.pages.dev/llms.txt",
       "label": "See how the atlas accepts place names and dates"
     },
-    "preview": "The audit found 14 wrong matches in 47 IDs, including Tyre at Tricomia."
+    "preview": "All 47 AI-suggested place IDs returned a successful response. The atlas maker found 14 wrong matches, including a pin for Tyre at Tricomia."
   },
   {
     "id": "adaptive-ai-interviews",
@@ -539,7 +538,7 @@
       "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/",
       "label": "Read how interviews were collected and analysed"
     },
-    "preview": "Claude adapted its follow-ups. You can read 187,098 shared interviews."
+    "preview": "Anthropic’s interviewer adapted its follow-ups to each answer. You can browse 187,098 interviews that participants agreed to share."
   },
   {
     "id": "compose-ai-bouquets",
@@ -568,7 +567,7 @@
       "url": "https://decoratemycake.com/blog/how-we-made-the-flower-bouquet",
       "label": "See the failed versions and the vase fix"
     },
-    "preview": "Two vase layers put the stems behind the glass."
+    "preview": "Friends add flowers to the same bouquet. The browser reuses AI-painted parts, and two vase layers tuck the stems behind the glass."
   },
   {
     "id": "scroll-animation-checkpoints",
@@ -588,13 +587,13 @@
       "label": "Open the storefront",
       "video": "https://pub-1e5b4001b36b47e28e6a2fb775966a79.r2.dev/previews/naiade.mp4",
       "video_seconds": 31,
-      "github_video": "https://github.com/user-attachments/assets/43645c87-97ae-4f3f-b1ac-0d75e9a0cee3"
+      "github_video": "https://github.com/user-attachments/assets/ac78ed32-8570-424e-8b83-2bc7565f68ca"
     },
     "followup": {
       "url": "https://github.com/scrolltide/ai-studio-skill/blob/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/skills/scrolltide-ai-studio/scripts/scrollshot.mjs",
       "label": "Read the scroll checkpoint script"
     },
-    "preview": "Five scroll checkpoints can flag where a 481-frame film stalls."
+    "preview": "A storefront plays a 481-frame film as you scroll. Screenshots at five positions on desktop and phone help flag where the animation stalls."
   },
   {
     "id": "microscope-data-reconstruction",
@@ -623,7 +622,7 @@
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
       "label": "See what the agent reconstructed and where it fell short"
     },
-    "preview": "The team reports a 2.2 Å density map, matching expert resolution."
+    "preview": "The team reports that AI wrote analysis code and produced a 2.2 Å density map from raw microscope recordings, matching expert resolution."
   },
   {
     "id": "poster-to-editable-layers",
@@ -653,7 +652,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
       "label": "How the flat poster becomes editable"
     },
-    "preview": "Edit the Chinese headline without touching the burger art."
+    "preview": "Google Flow’s SVG Editor shows the burger, background and banner as separate layers. The Chinese headline is selected as editable text."
   },
   {
     "id": "paper-claim-verification",
@@ -682,7 +681,7 @@
       "url": "https://github.com/QinghongLin/paperdoctor",
       "label": "Read the authors’ verification and rerun workflow"
     },
-    "preview": "The paper says every ten steps. The default config says every step."
+    "preview": "A paper says the model replays examples every ten steps. The default config says every step, and the review flags the mismatch for checking."
   },
   {
     "id": "creature-geometry-spec",
@@ -702,13 +701,13 @@
       "label": "Compare the jellyfish",
       "video": "https://video.twimg.com/amplify_video/2129598674145832960/vid/avc1/1920x1080/UBac6FCbzhoZi5Sw.mp4",
       "video_seconds": 8,
-      "github_video": "https://github.com/user-attachments/assets/31158706-bf59-41ed-a28f-6d4ae512d8af"
+      "github_video": "https://github.com/user-attachments/assets/e8186c7c-d291-4e1c-8423-6ee1372a9e18"
     },
     "followup": {
       "url": "https://x.com/MinLiBuilds/status/2129966661851824261",
       "label": "Read the geometry and animation spec"
     },
-    "preview": "One spec made two jellyfish. One is dotted, one translucent."
+    "preview": "Claude extracted a 3D spec from video. Two models built different jellyfish from it, one with a dotted bell and one with broad ruffles."
   },
   {
     "id": "style-json",
@@ -738,7 +737,7 @@
       "url": "https://x.com/EXM7777/status/2127039133256478962",
       "label": "See the style extraction tip that prompted the test"
     },
-    "preview": "In the author’s test, a written style guide passed 12 of 12 images."
+    "preview": "In the author’s test, a written JSON style guide met the rubric in 12 of 12 images. Using the reference image alone passed 9 of 12."
   },
   {
     "id": "brick-builder",
@@ -768,7 +767,7 @@
       "url": "https://brickbench.app/agents/",
       "label": "See Claude edit Garden cottage"
     },
-    "preview": "Claude used parts from four copies of the same LEGO set."
+    "preview": "Ma asked Claude Code to design a digital flower market with parts from four copies of one LEGO set. The preview shows the model and its parts."
   },
   {
     "id": "game-map-palette",
@@ -800,11 +799,10 @@
         "url": "https://x.com/tokifyi/status/2127953577507529040",
         "summary": "A second mapmaker took the idea to Vancouver.",
         "result_url": "https://x.com/tokifyi/status/2127953239836626977",
-        "result_label": "See Vancouver",
-        "highlight": true
+        "result_label": "See Vancouver"
       }
     ],
-    "preview": "Claude reused GTA VI colors for map streets, rooftops and water."
+    "preview": "Claude sampled the colors of a GTA VI map and applied them to OpenStreetMap. See which colors it used for rooftops, streets and water."
   },
   {
     "id": "classroom-feedback",
@@ -834,7 +832,7 @@
       "url": "https://x.com/gdrpaul/status/2127824225323086085",
       "label": "How the two tasks differed"
     },
-    "preview": "In one session, the EEG dipped further after a wrong answer."
+    "preview": "Claude Code synced quiz feedback with the EEG clock. In one session with one student, the trace dipped further after “wrong.”"
   },
   {
     "id": "peach-blossom-film",
@@ -855,14 +853,14 @@
       "alt": "A fishing boat under peach trees reflected in the river",
       "video": "https://video.twimg.com/amplify_video/2124080520585998337/vid/avc1/1280x720/fIaviGhCA-GDh40_.mp4?tag=14",
       "video_seconds": 100,
-      "github_video": "https://github.com/user-attachments/assets/f8509212-e004-4030-8cf9-b6f30ec2c70b"
+      "github_video": "https://github.com/user-attachments/assets/8c7c4f13-d323-4771-b30a-249a8325387a"
     },
     "followup": {
       "url": "https://x.com/abdussamad22940/status/2124081895663399413",
       "label": "How the shots were directed"
     },
     "added_on": "2026-12-02",
-    "preview": "Steer a boat through the same peach grove shown in the 4K short."
+    "preview": "A boat glides under peach trees in the 4K short. The team says it reused the Blender set Claude built to make a browser scene you can steer through."
   },
   {
     "id": "census-game-map",
@@ -884,7 +882,7 @@
       "video": "https://video.twimg.com/amplify_video/2125775560517570561/vid/avc1/1280x720/yACmfVI05_1cfkBl.mp4?tag=29",
       "video_seconds": 30,
       "alt": "US cities on hexagonal terrain with game icons for economic resources",
-      "github_video": "https://github.com/user-attachments/assets/b1b42b89-04ea-4c19-9b0a-e6c95c71b87d"
+      "github_video": "https://github.com/user-attachments/assets/7adb1055-0568-44bb-834e-f694c1058e29"
     },
     "reuse": [
       {
@@ -892,12 +890,11 @@
         "url": "https://x.com/shankar_aca/status/2126262215124910522",
         "summary": "The India version adds a time slider for comparing districts.",
         "result_url": "https://jupitex.ai/bharat/",
-        "highlight": true,
         "result_label": "Explore the India map"
       }
     ],
     "added_on": "2026-12-02",
-    "preview": "GDP becomes gold. San Jose gets a Campus. Detroit is Motor City."
+    "preview": "Claude mapped 31 public data sources onto a hex grid. GDP becomes gold, San Jose gets a Campus, and Detroit becomes Motor City."
   },
   {
     "id": "rainy-ramen",
@@ -913,7 +910,7 @@
       "alt": "A woman at a warmly lit ramen counter beside a rainy neon alley",
       "video": "https://video.twimg.com/amplify_video/2123466356586868736/vid/avc1/1280x720/i_HrSFrZ_3_36J5H.mp4",
       "video_seconds": 49,
-      "github_video": "https://github.com/user-attachments/assets/6d846680-17b0-4be9-8d44-010b8f75266c"
+      "github_video": "https://github.com/user-attachments/assets/d3efa7ea-bcb4-4f80-a0e2-032332fec88b"
     },
     "evidence": "artifact",
     "author": "@ai_for_success",
@@ -921,7 +918,7 @@
     "source_language": "en",
     "source_date": "2026-11-20",
     "added_on": "2026-12-02",
-    "preview": "Swipe a curtain or splash a puddle in a scene made from one JPEG."
+    "preview": "A single JPEG became a ramen stall with a movable curtain and puddles you can splash. Drag the slider to see the original drawing."
   },
   {
     "id": "three-cities",
@@ -937,7 +934,7 @@
       "alt": "11-hour city scoreboard comparing population, happiness, traffic and transit across three models",
       "video": "https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4",
       "video_seconds": 37,
-      "github_video": "https://github.com/user-attachments/assets/9819cf00-f8aa-42bd-ae3b-b84817dbc6b4"
+      "github_video": "https://github.com/user-attachments/assets/ef667bf0-7633-43f8-949a-eba119391d71"
     },
     "evidence": "artifact",
     "author": "@radshaan",
@@ -945,7 +942,7 @@
     "source_language": "en",
     "source_date": "2026-11-29",
     "added_on": "2026-12-02",
-    "preview": "A grid let agents see where a bridge would land before building."
+    "preview": "Three agents started on the same coastline. A grid let them preview where bridges would land. After 11 hours, they had built different cities."
   },
   {
     "id": "push-up-cutaway",
@@ -969,7 +966,7 @@
       "image_link": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
       "video": "https://nyxera-anatomy.vercel.app/triceps.mp4",
       "video_seconds": 10,
-      "github_video": "https://github.com/user-attachments/assets/c6a0cc96-d871-482b-a591-ed31daa77cb6"
+      "github_video": "https://github.com/user-attachments/assets/3a82d133-eea5-4b38-93fc-c8b6114a5eaf"
     },
     "followup": {
       "url": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
@@ -981,11 +978,10 @@
         "url": "https://x.com/elvar_official/status/2127473573359186220",
         "summary": "The same slider works for a hand. Drag it to close the fingers into a fist.",
         "result_url": "https://video.twimg.com/amplify_video/2127472469942419456/vid/avc1/720x900/psVlGccaxWr3ZhZR.mp4?tag=29",
-        "result_label": "▶ Hand demo (0:30)",
-        "highlight": true
+        "result_label": "▶ Hand demo (0:30)"
       }
     ],
-    "preview": "The AI put a kneecap at the elbow. Motion exposed another error."
+    "preview": "The first AI drawing put a kneecap at the elbow. Tracking the animation revealed a second mistake in how it estimated the tendon’s leverage."
   },
   {
     "id": "watercolor-tree",
@@ -1006,9 +1002,9 @@
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/amplify_video/2118756049909882880/vid/avc1/810x720/bOkfDazLbJp04OkG.mp4?tag=29",
       "video_seconds": 24,
-      "github_video": "https://github.com/user-attachments/assets/de903907-8037-43bd-aeb0-0f804887f187"
+      "github_video": "https://github.com/user-attachments/assets/5310ba3e-9e68-44df-9ac9-e53ac0e54424"
     },
-    "preview": "The builder counted 303 strokes. Claude checked colors by camera."
+    "preview": "The builder says Claude mixed missing shades, checked them with a camera and finished the autumn tree in 303 brushstrokes."
   },
   {
     "id": "renaissance-letter",
@@ -1038,7 +1034,7 @@
       "url": "https://x.com/fofrAI/status/2123097273618006072",
       "label": "How to read a word against the key"
     },
-    "preview": "The viewer lines up the manuscript, symbols and matching key entries."
+    "preview": "A viewer pairs the 1466 manuscript with its historical key so readers can inspect the proposed reading of 18 lines."
   },
   {
     "id": "lidar-earthworks",
@@ -1058,9 +1054,9 @@
       "label": "See the blind tests",
       "video": "https://video.twimg.com/amplify_video/2125907186266365952/vid/avc1/1280x720/HP9rbCGSWCgDwP6s.mp4?tag=29",
       "video_seconds": 65,
-      "github_video": "https://github.com/user-attachments/assets/82d36303-abb2-48b9-9f16-9790a939f28d"
+      "github_video": "https://github.com/user-attachments/assets/8338d38e-4d45-4400-beff-4c2c008c067b"
     },
-    "preview": "The author says AI found 67 of 105 sites, missing low mounds."
+    "preview": "Dighouse checks LiDAR against cross-sections and public records. In the author’s blind test it found 67 of 105 known features."
   },
   {
     "id": "sheep-gate",
@@ -1090,7 +1086,7 @@
       "url": "https://x.com/tlrobinson/status/2123680194305352188",
       "label": "What happens when a sheep walks back out"
     },
-    "preview": "Four sheep are in. Claude shuts the gate and checks the camera again."
+    "preview": "Claude closed the gate once four sheep were inside, then checked the camera again. The owner says it tries again if one slips out."
   },
   {
     "id": "black-hole-ring",
@@ -1111,13 +1107,13 @@
       "label": "Watch the demonstration",
       "video": "https://video.twimg.com/ext_tw_video/2123098918477312000/pu/vid/avc1/1280x720/90IUc0w-PE31PtXf.mp4?tag=12",
       "video_seconds": 26,
-      "github_video": "https://github.com/user-attachments/assets/4e36aaf0-238b-49a7-a628-7d0a635aa369"
+      "github_video": "https://github.com/user-attachments/assets/2d995fb1-7f32-4a76-a325-40a58f3fa843"
     },
     "followup": {
       "url": "https://x.com/SidraMiconi/status/2123099824862216312",
       "label": "See a forecast contradicted by real flight data"
     },
-    "preview": "The ring was measured. The disk and colors are simulated."
+    "preview": "The Event Horizon Telescope measured the ring’s size. Gemini modeled the disk and colors around it to depict the Milky Way’s black hole."
   },
   {
     "id": "racing-by-feedback",
@@ -1137,13 +1133,13 @@
       "label": "Play Fast & Fable",
       "video": "https://video.twimg.com/amplify_video/2127400856030978048/vid/avc1/1468x720/rtltv27D6S3hS3QS.mp4?tag=29",
       "video_seconds": 60,
-      "github_video": "https://github.com/user-attachments/assets/bfc1fb11-a4fd-47e3-811e-399ee83a495f"
+      "github_video": "https://github.com/user-attachments/assets/6d5e0483-6e2b-43de-9253-caba1c80ad61"
     },
     "evidence": "artifact",
     "source_language": "en",
     "source_date": "2026-11-30",
     "added_on": "2026-12-03",
     "excerpt": "flesh it out to a full racing game with all the features still staying below the 1mb limit of compo.tv",
-    "preview": "Claude coded models and music. The author gave 443 comments."
+    "preview": "Six cars, 15 levels and a soundtrack fit in 492 KiB. Claude coded the 3D models and music, and the author gave it 443 comments."
   }
 ]

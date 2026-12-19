@@ -13,9 +13,9 @@ from collect import SGT, WINDOW_DAYS, keep_through, post_parts, post_time, recen
 
 ROOT = Path(__file__).resolve().parents[1]
 ISSUES = "https://github.com/wzhang35/awesome-insane-prompts/issues/new"
-MEDIA_MAX_WIDTH = 440
-MEDIA_MAX_HEIGHT = 260
-PREVIEW_MAX_LENGTH = 82
+MEDIA_MAX_WIDTH = 528
+MEDIA_MAX_HEIGHT = 312
+PREVIEW_MAX_LENGTH = 150
 TASKS = {
     "create": "Creative work",
     "learn": "Learning & teaching",
@@ -171,8 +171,6 @@ def validate(cases, now, review_day=None):
                 checked_url(report["result_url"])
             if "result_label" in report:
                 checked_text(report["result_label"])
-            if "highlight" in report and not isinstance(report["highlight"], bool):
-                raise ValueError(f"expected a boolean highlight flag: {key}")
             if report["url"] in reports:
                 raise ValueError(f"duplicate reader report: {key}")
             reports.add(report["url"])
@@ -218,7 +216,8 @@ def source_credit(record):
 
 def case_item(case):
     title = escape(case["title"])
-    lead = f'- <a id="case-{case["id"]}"></a><strong>{title}</strong><br>'
+    lead = (f'- <a id="case-{case["id"]}"></a><strong>{title}</strong>'
+            f' ·&nbsp;{source_credit(case)}<br>')
     significance = case.get("significance", case["summary"])
     preview = case.get("preview") or shorten(significance, width=PREVIEW_MAX_LENGTH, placeholder="…")
     result = case.get("result", {})
@@ -263,12 +262,8 @@ def case_item(case):
     for report in case.get("reuse", []):
         credit = source_credit(report)
         more = " · " + html_link(report.get("result_label", "Open result"), report["result_url"]) if "result_url" in report else ""
-        note = f'<p>{escape(report["summary"])} · {credit}{more}</p>'
-        if report.get("highlight"):
-            lines += ["  " + note, ""]
-        else:
-            details.append(note)
-    credit = f'{source_credit(case)} · {case["source_date"]}'
+        details.append(f'<p>{escape(report["summary"])} · {credit}{more}</p>')
+    credit = case["source_date"]
     if result.get("github_video") and video != case["url"]:
         credit += f' · {html_link("Original video", video)}'
     details.append(f'<p>{credit}</p>')
