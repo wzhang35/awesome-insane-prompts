@@ -105,32 +105,6 @@
     "preview": "Solo training raised individual math accuracy from 50.5% to 54.2%. For agents working in fours, accuracy fell from 69.8% to 60.6%."
   },
   {
-    "id": "spoken-map-handoff",
-    "group": "ask",
-    "task": "work",
-    "evidence": "account",
-    "author": "@kyle_e_walker",
-    "source_language": "en",
-    "source_date": "2026-12-15",
-    "added_on": "2026-12-15",
-    "url": "https://x.com/kyle_e_walker/status/2132592022380745062",
-    "title": "Map Census data in R by voice",
-    "significance": "Kyle Walker pulled US Census data into R and made an interactive map by talking to his computer. He says the agent started typing the option to include map boundaries before he finished asking. Jump to around 3:45 for the map walkthrough.",
-    "summary": "Walker’s replies describe when the code appeared and say the agent saved the R script on its own.",
-    "result": {
-      "url": "https://x.com/kyle_e_walker/status/2132596051693723948",
-      "label": "Read Walker’s reply",
-      "video": "https://video.twimg.com/amplify_video/2132591988385939456/vid/avc1/1280x720/G2ergHEyw5Z8dM9e.mp4?tag=29",
-      "video_seconds": 270,
-      "github_video": "https://github.com/user-attachments/assets/8faa4c83-1dad-4655-a2d7-7dadd154d129"
-    },
-    "followup": {
-      "url": "https://x.com/kyle_e_walker/status/2132610272552739177",
-      "label": "Read Walker’s account of the extra save"
-    },
-    "preview": "Speaking aloud, Kyle Walker had the agent pull Census data into R and build an interactive map with geographic boundaries."
-  },
-  {
     "id": "walk-beyond-the-camera",
     "group": "make",
     "task": "create",

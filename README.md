@@ -221,25 +221,6 @@
 
 ## Product & knowledge work
 
-- <a id="case-spoken-map-handoff"></a><strong>Map Census data in R by voice</strong> ·&nbsp;<a href="https://x.com/kyle_e_walker/status/2132592022380745062">@kyle_e_walker</a><br>Speaking aloud, Kyle Walker had the agent pull Census data into R and build an interactive map with geographic boundaries.
-
-  <div><a id="media-spoken-map-handoff"><div><video src="https://github.com/user-attachments/assets/8faa4c83-1dad-4655-a2d7-7dadd154d129" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://x.com/kyle_e_walker/status/2132596051693723948">Read Walker’s reply</a></p>
-
-  <p>Kyle Walker pulled US Census data into R and made an interactive map by talking to his computer. He says the agent started typing the option to include map boundaries before he finished asking. Jump to around 3:45 for the map walkthrough.</p>
-
-  <p>Walker’s replies describe when the code appeared and say the agent saved the R script on its own.</p>
-
-  <p><a href="https://x.com/kyle_e_walker/status/2132610272552739177">Read Walker’s account of the extra save</a></p>
-
-  <p>2026-12-15 · <a href="https://video.twimg.com/amplify_video/2132591988385939456/vid/avc1/1280x720/G2ergHEyw5Z8dM9e.mp4?tag=29">Original video</a></p>
-
-  </details>
-
 - <a id="case-adaptive-ai-interviews"></a><strong>AI asks survey follow-ups</strong> ·&nbsp;<a href="https://x.com/AnthropicAI/status/2131077830750732795">@AnthropicAI</a><br>Anthropic’s interviewer adapted its follow-ups to each answer. You can browse 187,098 interviews that participants agreed to share.
 
   <img src="https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png" alt="Illustrated cover for Anthropic’s Your Thoughts on AI study" width="608" height="319">
