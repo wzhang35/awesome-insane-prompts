@@ -219,31 +219,6 @@
 
   </details>
 
-- <a id="case-push-up-cutaway"></a><strong>Elbow motion in a push-up</strong> ·&nbsp;<a href="https://x.com/Nyxera0x/status/2127409127081087229">@Nyxera0x</a><br>The first AI drawing put a kneecap at the elbow. Tracking the animation revealed a second mistake in how it estimated the tendon’s leverage.
-
-  <div><a id="media-push-up-cutaway"><div><video src="https://github.com/user-attachments/assets/2c99edcb-3e86-450b-9045-e26b672466db" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://nyxera-anatomy.vercel.app/push-up">Try the slider</a></p>
-
-  <p><strong>Prompt excerpt</strong></p>
-
-  <blockquote>The forearm stays still. The elbow smoothly straightens, the triceps contracts and bulges, then the elbow bends back.</blockquote>
-
-  <p>The first AI image put a kneecap at the elbow. The author locked the forearm across two poses, then tracked the animation and caught a second error in how it measured the tendon’s leverage.</p>
-
-  <p>A reference image fixed the knee-for-elbow error. Tracking two rigid segments in the generated clip exposed a line of pull that cut under the tendon’s wrap. The author revised that geometry and compared the estimate with a textbook value. The numbers come from the animation.</p>
-
-  <p><a href="https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624">Compare the first drawing with the corrected elbow</a></p>
-
-  <p>The same slider works for a hand. Drag it to close the fingers into a fist. · <a href="https://x.com/elvar_official/status/2127473573359186220">@elvar_official</a> · <a href="https://video.twimg.com/amplify_video/2127472469942419456/vid/avc1/720x900/psVlGccaxWr3ZhZR.mp4?tag=29">▶ Hand demo (0:30)</a></p>
-
-  <p>2026-11-30 · <a href="https://nyxera-anatomy.vercel.app/triceps.mp4">Original video</a></p>
-
-  </details>
-
 - <a id="case-black-hole-ring"></a><strong>Model a black hole from its ring</strong> ·&nbsp;<a href="https://x.com/SidraMiconi/status/2123098987817497062">@SidraMiconi</a><br>The Event Horizon Telescope measured the ring’s size. Gemini modeled the disk and colors around it to depict the Milky Way’s black hole.
 
   <div><a id="media-black-hole-ring"><div><video src="https://github.com/user-attachments/assets/7d737f76-93fc-4a2a-871a-a50404379358" controls></video></div></a></div>

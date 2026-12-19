@@ -654,45 +654,6 @@
     "preview": "Three agents started on the same coastline. A grid let them preview where bridges would land. After 11 hours, they had built different cities."
   },
   {
-    "id": "push-up-cutaway",
-    "group": "explain",
-    "task": "learn",
-    "evidence": "artifact",
-    "author": "@Nyxera0x",
-    "url": "https://x.com/Nyxera0x/status/2127409127081087229",
-    "source_language": "en",
-    "source_date": "2026-11-30",
-    "added_on": "2026-12-02",
-    "title": "Elbow motion in a push-up",
-    "significance": "The first AI image put a kneecap at the elbow. The author locked the forearm across two poses, then tracked the animation and caught a second error in how it measured the tendon’s leverage.",
-    "summary": "A reference image fixed the knee-for-elbow error. Tracking two rigid segments in the generated clip exposed a line of pull that cut under the tendon’s wrap. The author revised that geometry and compared the estimate with a textbook value. The numbers come from the animation.",
-    "excerpt": "The forearm stays still. The elbow smoothly straightens, the triceps contracts and bulges, then the elbow bends back.",
-    "result": {
-      "url": "https://nyxera-anatomy.vercel.app/push-up",
-      "label": "Try the slider",
-      "image": "https://pbs.twimg.com/media/HYYPrqJW4AAuEXB?format=jpg&name=medium",
-      "alt": "Two attempts at an elbow cutaway, without and with a reference image",
-      "image_link": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
-      "video": "https://nyxera-anatomy.vercel.app/triceps.mp4",
-      "video_seconds": 10,
-      "github_video": "https://github.com/user-attachments/assets/2c99edcb-3e86-450b-9045-e26b672466db"
-    },
-    "followup": {
-      "url": "https://x.com/Nyxera0x/article/2127409127081087229/media/2127405116701466624",
-      "label": "Compare the first drawing with the corrected elbow"
-    },
-    "reuse": [
-      {
-        "author": "@elvar_official",
-        "url": "https://x.com/elvar_official/status/2127473573359186220",
-        "summary": "The same slider works for a hand. Drag it to close the fingers into a fist.",
-        "result_url": "https://video.twimg.com/amplify_video/2127472469942419456/vid/avc1/720x900/psVlGccaxWr3ZhZR.mp4?tag=29",
-        "result_label": "▶ Hand demo (0:30)"
-      }
-    ],
-    "preview": "The first AI drawing put a kneecap at the elbow. Tracking the animation revealed a second mistake in how it estimated the tendon’s leverage."
-  },
-  {
     "id": "watercolor-tree",
     "group": "make",
     "task": "create",
