@@ -242,14 +242,11 @@ def case_item(case):
             actions.append(html_link("Open image", image))
     if result_url and result_url not in {video, image, case["url"]}:
         actions.append(html_link(result["label"], result_url))
-    details = []
-    disclosure = "Notes"
+    details = [f"<p>{' · '.join(actions)}</p>"] if actions else []
     if "original" in case:
-        disclosure = "Original prompt"
-        details.append(f'<pre><code>{escape(case["original"])}</code></pre>')
+        details += ["<p><strong>Full prompt</strong></p>", f'<pre><code>{escape(case["original"])}</code></pre>']
     elif "excerpt" in case:
-        disclosure = "Prompt excerpt"
-        details.append(f'<blockquote>{escape(case["excerpt"])}</blockquote>')
+        details += ["<p><strong>Prompt excerpt</strong></p>", f'<blockquote>{escape(case["excerpt"])}</blockquote>']
     for note in dict.fromkeys((significance, case["summary"])):
         if note != preview:
             details.append(f'<p>{escape(note)}</p>')
@@ -269,8 +266,7 @@ def case_item(case):
     if result.get("github_video") and video != case["url"]:
         credit += f' · {html_link("Original video", video)}'
     details.append(f'<p>{credit}</p>')
-    actions.append(escape(disclosure))
-    lines += ["  <details>", f"  <summary>{' · '.join(actions)}</summary>", ""]
+    lines += ["  <details>", "  <summary>More details</summary>", ""]
     for block in details:
         lines += ["  " + line if line else "" for line in block.split("\n")]
         lines.append("")

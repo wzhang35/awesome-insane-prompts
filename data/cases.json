@@ -78,7 +78,7 @@
       "url": "https://x.com/tdinh_me/status/2133447306611700168",
       "label": "Watch the short input clip"
     },
-    "preview": "The model turned taps on a bare table into two paragraphs of accented Vietnamese. Tony Dinh says the result matched what he typed."
+    "preview": "The model read taps on a bare table as Vietnamese typed in Telex and returned two paragraphs with accents."
   },
   {
     "id": "silent-teammates",
@@ -158,7 +158,7 @@
       "url": "https://x.com/kyle_e_walker/status/2132610272552739177",
       "label": "Read Walker’s account of the extra save"
     },
-    "preview": "Walker made an interactive Census map in R by voice. He says the agent started typing the map-boundary option before he finished asking."
+    "preview": "Speaking aloud, Kyle Walker had the agent pull Census data into R and build an interactive map with geographic boundaries."
   },
   {
     "id": "walk-beyond-the-camera",
@@ -481,35 +481,6 @@
     "preview": "Anthropic’s interviewer adapted its follow-ups to each answer. You can browse 187,098 interviews that participants agreed to share."
   },
   {
-    "id": "compose-ai-bouquets",
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@gefei55",
-    "source_language": "zh",
-    "source_date": "2026-12-10",
-    "added_on": "2026-12-11",
-    "url": "https://x.com/gefei55/status/2131052653723660760",
-    "title": "Bouquets from AI-painted flowers",
-    "significance": "Friends can add flowers to the same shared bouquet. The maker painted each flower and vase once with AI and reused them in the browser. In the first version the stems floated in front of the glass. Separating the vase into two layers put them behind the rim.",
-    "summary": "The build log shows the misplaced stems and the corrected bouquets. A fixed set of artwork gives friends flowers they can arrange and share without a new image generation for each bouquet.",
-    "result": {
-      "url": "https://decoratemycake.com/flowers",
-      "label": "Try the bouquet maker",
-      "image": "https://img.decoratemycake.com/s_6c206g0y6t4b1w/blog-flowers-07-vase-mouth-final.7c6725c550.webp",
-      "alt": "Four painted flower arrangements with their stems passing behind the front lip of each vase",
-      "image_size": [
-        1648,
-        450
-      ]
-    },
-    "followup": {
-      "url": "https://decoratemycake.com/blog/how-we-made-the-flower-bouquet",
-      "label": "See the failed versions and the vase fix"
-    },
-    "preview": "Friends add flowers to the same bouquet. The browser reuses AI-painted parts, and two vase layers tuck the stems behind the glass."
-  },
-  {
     "id": "scroll-animation-checkpoints",
     "group": "make",
     "task": "build",
@@ -562,37 +533,7 @@
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
       "label": "See what the agent reconstructed and where it fell short"
     },
-    "preview": "The team reports that AI wrote analysis code and produced a 2.2 Å density map from raw microscope recordings, matching expert resolution."
-  },
-  {
-    "id": "poster-to-editable-layers",
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@linlin454136",
-    "source_language": "zh",
-    "source_date": "2026-12-10",
-    "added_on": "2026-12-10",
-    "url": "https://x.com/linlin454136/status/2130738282782969989",
-    "title": "Flat poster to editable layers",
-    "significance": "The author imported a burger poster into Google Flow’s SVG Editor. The screenshot shows separate burger, background and banner layers, with the Chinese headline selected as editable text.",
-    "summary": "Import the poster using Add Image in the SVG Editor. Keeping the copy as text lets you change a price, font or language while keeping the rest of the artwork. The SVG Editor requires a paid Google AI plan.",
-    "result": {
-      "url": "https://support.google.com/flow/answer/16729550?hl=en-0",
-      "label": "Open Flow Tools",
-      "image": "https://pbs.twimg.com/media/HZHnKzUasAAjW6w?format=jpg&name=medium",
-      "image_link": "https://x.com/linlin454136/status/2130738282782969989/photo/2",
-      "alt": "Burger poster with a selected Chinese headline, a layer tree, and text and font controls",
-      "image_size": [
-        1200,
-        802
-      ]
-    },
-    "followup": {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
-      "label": "How the flat poster becomes editable"
-    },
-    "preview": "Google Flow’s SVG Editor shows the burger, background and banner as separate layers. The Chinese headline is selected as editable text."
+    "preview": "In a published test, AI wrote analysis code and reconstructed a 2.2 Å protein density map, matching the expert result’s resolution."
   },
   {
     "id": "paper-claim-verification",
@@ -633,8 +574,8 @@
     "source_date": "2026-12-06",
     "added_on": "2026-12-08",
     "url": "https://x.com/MinLiBuilds/status/2129599511073116492",
-    "title": "Two jellyfish from one 3D spec",
-    "significance": "One jellyfish has a dark, dotted bell and thin strands. The other is translucent with broad ruffles. Two models each built a Three.js version from the same spec, which Claude extracted from a video.",
+    "title": "A 3D modeling spec from video",
+    "significance": "Claude turned a video of an imaginary sea creature into a modeling spec for its shape, layered details and motion. Two models used that same spec to build distinct Three.js jellyfish.",
     "summary": "The published spec attaches details to coordinates on one moving surface so they can follow the bell as it contracts. The video shows a dark, dotted bell with thin dangling strands on one side and a translucent bell with broad ruffles on the other. The runs shown used different model setups.",
     "result": {
       "url": "https://x.com/MinLiBuilds/status/2129599511073116492",
@@ -647,37 +588,7 @@
       "url": "https://x.com/MinLiBuilds/status/2129966661851824261",
       "label": "Read the geometry and animation spec"
     },
-    "preview": "Claude extracted a 3D spec from video. Two models built different jellyfish from it, one with a dotted bell and one with broad ruffles."
-  },
-  {
-    "id": "style-json",
-    "group": "challenge",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@kajaykumarr_",
-    "source_language": "en",
-    "source_date": "2026-12-06",
-    "added_on": "2026-12-07",
-    "url": "https://x.com/kajaykumarr_/status/2129497321083974062",
-    "title": "Transfer a style with text",
-    "significance": "Can a halftone temple print teach an AI to draw a lighthouse in the same style? In AKR’s 48-image test, a written JSON style guide passed the author’s rubric in 12 of 12 images. The reference image alone passed 9 of 12.",
-    "summary": "Combining the guide and reference passed 11 of 12. A one-line description passed none. The test covered two styles on one model and varied the amount of detail as well as the format.",
-    "result": {
-      "url": "https://x.com/kajaykumarr_/status/2129498219315143079",
-      "label": "Compare the prompts",
-      "image": "https://pbs.twimg.com/media/HY1-dd0akAAI75A?format=jpg&name=medium",
-      "image_link": "https://x.com/kajaykumarr_/status/2129497321083974062/photo/1",
-      "alt": "A halftone temple reference and a generated lighthouse beside the pass counts for four methods",
-      "image_size": [
-        1200,
-        675
-      ]
-    },
-    "followup": {
-      "url": "https://x.com/EXM7777/status/2127039133256478962",
-      "label": "See the style extraction tip that prompted the test"
-    },
-    "preview": "In the author’s test, a written JSON style guide met the rubric in 12 of 12 images. Using the reference image alone passed 9 of 12."
+    "preview": "Claude turned a creature video into rules for shape and motion. Two models used those rules to build different 3D jellyfish."
   },
   {
     "id": "brick-builder",
@@ -742,7 +653,7 @@
         "result_label": "See Vancouver"
       }
     ],
-    "preview": "Claude sampled the colors of a GTA VI map and applied them to OpenStreetMap. See which colors it used for rooftops, streets and water."
+    "preview": "Claude redrew Berlin in GTA VI’s colors using real map data, down to the city’s blue rooftops and turquoise waterways."
   },
   {
     "id": "classroom-feedback",
@@ -773,34 +684,6 @@
       "label": "How the two tasks differed"
     },
     "preview": "Claude Code synced quiz feedback with the EEG clock. In one session with one student, the trace dipped further after “wrong.”"
-  },
-  {
-    "id": "peach-blossom-film",
-    "group": "challenge",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@abdussamad22940",
-    "source_language": "zh",
-    "source_date": "2026-11-21",
-    "url": "https://x.com/abdussamad22940/status/2124081138432131161",
-    "title": "Playable 3D world from a film set",
-    "significance": "A fishing boat glides under peach trees in the 4K short. The team says it reused the Blender world Claude built in Python to make a browser scene where you can steer the boat yourself.",
-    "summary": "The author directed the shots, lighting and color. After a batch spent seven hours rendering the same still frame, the author began checking three low-resolution frames before launching each batch.",
-    "result": {
-      "url": "https://taoyuan.byocc.cc/",
-      "label": "Explore by boat",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2124080520585998337/img/XMZfs4bKCDDrQvcv?format=jpg&name=small",
-      "alt": "A fishing boat under peach trees reflected in the river",
-      "video": "https://video.twimg.com/amplify_video/2124080520585998337/vid/avc1/1280x720/fIaviGhCA-GDh40_.mp4?tag=14",
-      "video_seconds": 100,
-      "github_video": "https://github.com/user-attachments/assets/aa54bb39-5a58-44b5-9bdc-3048b6aa5381"
-    },
-    "followup": {
-      "url": "https://x.com/abdussamad22940/status/2124081895663399413",
-      "label": "How the shots were directed"
-    },
-    "added_on": "2026-12-02",
-    "preview": "The team says it reused the 4K short’s Blender set in a browser scene where you can steer a boat under peach trees."
   },
   {
     "id": "census-game-map",
@@ -840,8 +723,8 @@
     "id": "rainy-ramen",
     "group": "make",
     "task": "create",
-    "title": "Interactive ramen stall",
-    "significance": "Brush aside the ramen stall’s curtain or splash a puddle outside. Gemini used a depth map to turn one JPEG into this interactive scene. Drag the slider back to see the original drawing.",
+    "title": "One JPEG to an interactive scene",
+    "significance": "Drag the comparison slider to see the original still illustration next to the interactive scene.",
     "summary": "Gemini ran a depth model locally to separate the curtain from the street. Region masks tell the renderer where rain and puddles belong.",
     "result": {
       "url": "https://ashutoshai.com/showcase/d/shinya-ramen",
@@ -858,7 +741,7 @@
     "source_language": "en",
     "source_date": "2026-11-20",
     "added_on": "2026-12-02",
-    "preview": "A single JPEG became a ramen stall with a movable curtain and puddles you can splash. Drag the slider to see the original drawing."
+    "preview": "Gemini turned one ramen-stall illustration into a scene you can play with. Brush the curtain aside or click a puddle to make it ripple."
   },
   {
     "id": "three-cities",
@@ -935,8 +818,8 @@
     "collection": "initial-2026-12-03",
     "url": "https://x.com/dhvanil/status/2118756173721575767",
     "title": "Claude paints with a robot",
-    "significance": "At 4 a.m., Claude was missing some of the shades it needed. The builder says it mixed them on a second palette, checked the colors with a camera and finished the autumn tree in 303 brushstrokes.",
-    "summary": "The builder says the finished watercolor took about four and a half hours.",
+    "significance": "Between painting passes, the robot diluted three pigments with water to make two lighter shades of each. Claude measured the six shades’ lightness from a photograph.",
+    "summary": "The robot painted the autumn tree in 303 brushstrokes. The first stroke to the last took 4 hours and 13 minutes.",
     "result": {
       "url": "https://x.com/dhvanil/status/2118756173721575767",
       "label": "Watch the demonstration",
@@ -944,7 +827,11 @@
       "video_seconds": 24,
       "github_video": "https://github.com/user-attachments/assets/644b771e-aa99-4a90-b16d-c7995561b04d"
     },
-    "preview": "The builder says Claude mixed missing shades, checked them with a camera and finished the autumn tree in 303 brushstrokes."
+    "preview": "Around 4 a.m., Claude mixed six shades and checked them with a camera. By morning, the robot had finished an autumn watercolor.",
+    "followup": {
+      "url": "https://dhvanil.com/pb27/work/autumn-crown",
+      "label": "See the brushstroke replay and palette record"
+    }
   },
   {
     "id": "renaissance-letter",
@@ -1026,7 +913,7 @@
       "url": "https://x.com/tlrobinson/status/2123680194305352188",
       "label": "What happens when a sheep walks back out"
     },
-    "preview": "Claude closed the gate once four sheep were inside, then checked the camera again. The owner says it tries again if one slips out."
+    "preview": "Claude closed the gate once four sheep were inside, then checked the camera again to make sure they stayed put."
   },
   {
     "id": "black-hole-ring",
