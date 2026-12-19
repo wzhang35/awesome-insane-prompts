@@ -338,35 +338,6 @@
     "preview": "A storefront plays a 481-frame film as you scroll. Screenshots at five positions on desktop and phone help flag where the animation stalls."
   },
   {
-    "id": "microscope-data-reconstruction",
-    "group": "make",
-    "task": "work",
-    "evidence": "artifact",
-    "author": "@OpenAI",
-    "source_language": "en",
-    "source_date": "2026-12-11",
-    "added_on": "2026-12-11",
-    "url": "https://x.com/OpenAI/status/2131129311134650805",
-    "title": "A protein map from microscopy",
-    "significance": "OpenAI and Ligo Biosciences report that an AI wrote its own analysis code and turned raw microscope recordings of a 20S proteasome into a 2.2 Å density map, matching the experts’ reported resolution in that run.",
-    "summary": "The agent used intermediate outputs to guide its analysis. The benchmark plot compares the final maps with expert references. Some are close to the reference while others miss by a wide margin. The authors report that early decisions sometimes degraded the result.",
-    "result": {
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/#results",
-      "label": "See benchmarks",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4I8M94UEHzVfttYAZ7ncyc/97431cc80bc7eda188d03ecb86101621/cryo-em-proteasome-workflow-desktop-light.png?w=1080&fm=webp",
-      "alt": "The published workflow shows raw microscopy images and the reconstructed 20S proteasome density map",
-      "image_size": [
-        1080,
-        1950
-      ]
-    },
-    "followup": {
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
-      "label": "See what the agent reconstructed and where it fell short"
-    },
-    "preview": "In a published test, AI wrote analysis code and reconstructed a 2.2 Å protein density map, matching the expert result’s resolution."
-  },
-  {
     "id": "paper-claim-verification",
     "group": "explain",
     "task": "work",

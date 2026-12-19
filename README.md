@@ -221,25 +221,6 @@
 
 ## Product & knowledge work
 
-- <a id="case-microscope-data-reconstruction"></a><strong>A protein map from microscopy</strong> ·&nbsp;<a href="https://x.com/OpenAI/status/2131129311134650805">@OpenAI</a><br>In a published test, AI wrote analysis code and reconstructed a 2.2 Å protein density map, matching the expert result’s resolution.
-
-  <img src="https://images.ctfassets.net/kftzwdyauwt9/4I8M94UEHzVfttYAZ7ncyc/97431cc80bc7eda188d03ecb86101621/cryo-em-proteasome-workflow-desktop-light.png?w=1080&amp;fm=webp" alt="The published workflow shows raw microscopy images and the reconstructed 20S proteasome density map" width="199" height="360">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/#results">See benchmarks</a></p>
-
-  <p>OpenAI and Ligo Biosciences report that an AI wrote its own analysis code and turned raw microscope recordings of a 20S proteasome into a 2.2 Å density map, matching the experts’ reported resolution in that run.</p>
-
-  <p>The agent used intermediate outputs to guide its analysis. The benchmark plot compares the final maps with expert references. Some are close to the reference while others miss by a wide margin. The authors report that early decisions sometimes degraded the result.</p>
-
-  <p><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/">See what the agent reconstructed and where it fell short</a></p>
-
-  <p>2026-12-11</p>
-
-  </details>
-
 - <a id="case-paper-claim-verification"></a><strong>Check paper claims against code</strong> ·&nbsp;<a href="https://x.com/CommunismHaruh1/status/2130687171107668111">@CommunismHaruh1</a><br>A paper says the model replays examples every ten steps. The default config says every step, and the review flags the mismatch for checking.
 
   <img src="https://paperdoctor.github.io/assets/interface.png" alt="PaperDoctor highlights the paper’s replay schedule next to the default config and a warning about a possible experiment override" width="608" height="342">
