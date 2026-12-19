@@ -19,11 +19,7 @@ TASKS = {
     "build": "Software & evaluation",
     "life": "Everyday life",
 }
-FEATURED_CASES = {
-    "brick-builder": "Have Claude build a LEGO flower market",
-    "lidar-earthworks": "Search beneath tree cover for ancient earthworks",
-    "sheep-gate": "Give Claude the night shift at a sheep pen",
-}
+FEATURED_CASES = ("brick-builder", "lidar-earthworks", "sheep-gate")
 GROUPS = {
     "challenge": "Set an unusual constraint",
     "make": "Ask for a working artifact",
@@ -286,8 +282,7 @@ def featured_cases(cases):
     if preview:
         lines += [image_tag(preview["result"], "23%", align_right=True), ""]
     for case in featured:
-        title = FEATURED_CASES.get(case["id"], case["title"])
-        lines.append("- " + html_link(title, f'#case-{case["id"]}'))
+        lines.append("- " + html_link(case["title"], f'#case-{case["id"]}'))
     if featured:
         lines.append("")
     return lines
