@@ -219,23 +219,6 @@
 
   </details>
 
-- <a id="case-black-hole-ring"></a><strong>Model a black hole from its ring</strong> ·&nbsp;<a href="https://x.com/SidraMiconi/status/2123098987817497062">@SidraMiconi</a><br>The Event Horizon Telescope measured the ring’s size. Gemini modeled the disk and colors around it to depict the Milky Way’s black hole.
-
-  <div><a id="media-black-hole-ring"><div><video src="https://github.com/user-attachments/assets/7d737f76-93fc-4a2a-871a-a50404379358" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p>Sidra Miconi asked Gemini to visualize Sagittarius A*, the black hole at the center of our galaxy. In the video, the ring size comes from the Event Horizon Telescope. The disk and colors come from the simulation.</p>
-
-  <p>The measured ring provides a check on the depiction. The author used the same principle on a flight-backlog forecast: the predicted rebound was absent in the public flight data.</p>
-
-  <p><a href="https://x.com/SidraMiconi/status/2123099824862216312">See a forecast contradicted by real flight data</a></p>
-
-  <p>2026-11-19 · <a href="https://video.twimg.com/ext_tw_video/2123098918477312000/pu/vid/avc1/1280x720/90IUc0w-PE31PtXf.mp4?tag=12">Original video</a></p>
-
-  </details>
-
 ## Product & knowledge work
 
 - <a id="case-clean-a-copy"></a><strong>Clean a database in a sandbox</strong> ·&nbsp;<a href="https://x.com/simonw/status/2133026223786012790">@simonw</a><br>A sandboxed agent cleaned a copy of Willison’s table with outbound internet off. It returned CSV and SQLite files for comparison.

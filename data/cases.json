@@ -763,33 +763,6 @@
     "preview": "Claude closed the gate once four sheep were inside, then checked the camera again to make sure they stayed put."
   },
   {
-    "id": "black-hole-ring",
-    "group": "explain",
-    "task": "learn",
-    "evidence": "artifact",
-    "author": "@SidraMiconi",
-    "source_language": "en",
-    "source_date": "2026-11-19",
-    "added_on": "2026-12-03",
-    "collection": "initial-2026-12-03",
-    "url": "https://x.com/SidraMiconi/status/2123098987817497062",
-    "title": "Model a black hole from its ring",
-    "significance": "Sidra Miconi asked Gemini to visualize Sagittarius A*, the black hole at the center of our galaxy. In the video, the ring size comes from the Event Horizon Telescope. The disk and colors come from the simulation.",
-    "summary": "The measured ring provides a check on the depiction. The author used the same principle on a flight-backlog forecast: the predicted rebound was absent in the public flight data.",
-    "result": {
-      "url": "https://x.com/SidraMiconi/status/2123098987817497062",
-      "label": "Watch the demonstration",
-      "video": "https://video.twimg.com/ext_tw_video/2123098918477312000/pu/vid/avc1/1280x720/90IUc0w-PE31PtXf.mp4?tag=12",
-      "video_seconds": 26,
-      "github_video": "https://github.com/user-attachments/assets/7d737f76-93fc-4a2a-871a-a50404379358"
-    },
-    "followup": {
-      "url": "https://x.com/SidraMiconi/status/2123099824862216312",
-      "label": "See a forecast contradicted by real flight data"
-    },
-    "preview": "The Event Horizon Telescope measured the ring’s size. Gemini modeled the disk and colors around it to depict the Milky Way’s black hole."
-  },
-  {
     "id": "racing-by-feedback",
     "group": "make",
     "task": "build",
