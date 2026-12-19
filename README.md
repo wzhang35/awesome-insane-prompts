@@ -316,25 +316,6 @@
 
   </details>
 
-- <a id="case-ancient-atlas-id-audit"></a><strong>Check map pins by place name</strong> ·&nbsp;<a href="https://x.com/BenchStack/status/2131202616873099555">@BenchStack</a><br>All 47 AI-suggested place IDs returned a successful response. The atlas maker found 14 wrong matches, including a pin for Tyre at Tricomia.
-
-  <img src="https://pbs.twimg.com/media/HZONdQGaMAAJdTY?format=jpg&amp;name=medium" alt="The author’s audit map shows mistaken AI-suggested locations and their corrected pins" width="603" height="360">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://mare-nostrum-atlas.pages.dev/?year=172CE&amp;place=Carnuntum">Open the atlas</a></p>
-
-  <p>A one-digit ID error put the city of Tyre at Tricomia. In the atlas maker’s audit, all 47 AI-suggested place IDs returned a successful API response, yet 14 pointed to the wrong place. Comparing the returned place names caught the mistakes.</p>
-
-  <p>The public atlas now takes a place name and year from the AI and looks up the coordinates in its own gazetteer. Open the Carnuntum example to see the pin and its database record.</p>
-
-  <p><a href="https://mare-nostrum-atlas.pages.dev/llms.txt">See how the atlas accepts place names and dates</a></p>
-
-  <p>2026-12-11</p>
-
-  </details>
-
 - <a id="case-scroll-animation-checkpoints"></a><strong>Test scroll animations</strong> ·&nbsp;<a href="https://x.com/amananimates/status/2130557239794794876">@amananimates</a><br>A storefront plays a 481-frame film as you scroll. Screenshots at five positions on desktop and phone help flag where the animation stalls.
 
   <div><a id="media-scroll-animation-checkpoints"><div><video src="https://github.com/user-attachments/assets/4c82e404-f7e0-44b2-8cc9-37392ddffcf1" controls></video></div></a></div>
