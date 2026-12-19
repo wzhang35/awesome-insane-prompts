@@ -276,7 +276,7 @@
 
   </details>
 
-- <a id="case-renaissance-letter"></a><strong>Read a coded letter from 1466</strong> ·&nbsp;<a href="https://x.com/fofrAI/status/2122745728359403942">@fofrAI</a><br>A viewer pairs the 1466 manuscript with its historical key so readers can inspect the proposed reading of 18 lines.
+- <a id="case-renaissance-letter"></a><strong>Read a coded letter from 1466</strong> ·&nbsp;<a href="https://x.com/fofrAI/status/2122745728359403942">@fofrAI</a><br>Open a word to compare the original handwriting with a proposed reading. The viewer covers 18 lines of the letter.
 
   <img src="https://pbs.twimg.com/media/HXbAdqNX0AAy2sq.jpg?name=medium" alt="A word from the manuscript opened beside the historical key, with the matching symbols highlighted" width="560" height="360">
 
