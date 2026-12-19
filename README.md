@@ -240,7 +240,7 @@
 
   </details>
 
-- <a id="case-census-game-map"></a><strong>US economy as a strategy map</strong> ·&nbsp;<a href="https://x.com/karpathy/status/2125779541952246039">@karpathy</a><br>Claude mapped 31 public data sources onto a hex grid. GDP becomes gold, San Jose gets a Campus, and Detroit becomes Motor City.
+- <a id="case-census-game-map"></a><strong>The US economy in Civilization VI style</strong> ·&nbsp;<a href="https://x.com/karpathy/status/2125779541952246039">@karpathy</a><br>Claude mapped 31 public data sources onto a hex grid. GDP becomes gold, San Jose gets a Campus, and Detroit becomes Motor City.
 
   <div><a id="media-census-game-map"><div><video src="https://github.com/user-attachments/assets/3668e77b-a57e-4fd9-b092-122cb737b95d" controls></video></div></a></div>
 
