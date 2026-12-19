@@ -6,13 +6,13 @@
 
 - <a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a>
 - <a href="#case-sheep-gate">Claude puts four sheep to bed</a>
-- <a href="#case-desk-typing-vietnamese">AI reads Vietnamese from desk taps</a>
+- <a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a>
 
 <details><summary>Quick scan · All titles (20)</summary>
 <ul>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
-<li><a href="#case-desk-typing-vietnamese">AI reads Vietnamese from desk taps</a></li>
+<li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
 <li><a href="#case-walk-beyond-the-camera">iPhone video to walkable 3D street</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
@@ -39,7 +39,7 @@
 <details><summary>Mind-bending experiments (6)</summary>
 <ul>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
-<li><a href="#case-desk-typing-vietnamese">AI reads Vietnamese from desk taps</a></li>
+<li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
 <li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
 <li><a href="#case-hidden-pen-motion">Can AI read hidden handwriting?</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
@@ -116,7 +116,7 @@
 </ul></details>
 <details><summary>Remixed by others (4)</summary>
 <ul>
-<li><a href="#case-desk-typing-vietnamese">AI reads Vietnamese from desk taps</a></li>
+<li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
@@ -124,7 +124,7 @@
 <details><summary>Inline videos (14)</summary>
 <ul>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
-<li><a href="#case-desk-typing-vietnamese">AI reads Vietnamese from desk taps</a></li>
+<li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
 <li><a href="#case-walk-beyond-the-camera">iPhone video to walkable 3D street</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
@@ -183,7 +183,7 @@
 
   </details>
 
-- <a id="case-desk-typing-vietnamese"></a><strong>AI reads Vietnamese from desk taps</strong> ·&nbsp;<a href="https://x.com/tdinh_me/status/2133458888548925917">@tdinh_me</a><br>Tony Dinh doubted a keyboard-free typing demo. He tried it in Vietnamese, and Astra returned two paragraphs with accents.
+- <a id="case-desk-typing-vietnamese"></a><strong>AI reads typing on a bare desk</strong> ·&nbsp;<a href="https://x.com/tdinh_me/status/2133458888548925917">@tdinh_me</a><br>Skeptical, Tony Dinh filmed his fingers typing on an imaginary keyboard. From that video, Astra reconstructed two paragraphs of text.
 
   <div><a id="media-desk-typing-vietnamese"><div><video src="https://github.com/user-attachments/assets/5421b719-133a-4128-99a2-f5fc7a7b3bd1" controls></video></div></a></div>
 
