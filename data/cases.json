@@ -606,7 +606,7 @@
     "source_date": "2026-11-26",
     "added_on": "2026-12-03",
     "url": "https://x.com/chrissotraidis/status/2125907797653209488",
-    "title": "Find earthworks under tree cover",
+    "title": "Search for ancient sites under trees",
     "significance": "Dighouse gives an agent cross-sections and public records to check its LiDAR finds. In the author’s blind test, it recovered 67 of 105 known features, often missing small, low mounds.",
     "summary": "The agent scans bare-earth terrain, cuts across a candidate feature and checks maps and records. A person decides what the evidence supports. The author reports blind tests on 13 known sites and no confirmed new site.",
     "result": {
@@ -616,7 +616,7 @@
       "video_seconds": 65,
       "github_video": "https://github.com/user-attachments/assets/1110db84-0108-40f1-b852-366b1b48c645"
     },
-    "preview": "Dighouse checks LiDAR against cross-sections and public records. In the author’s blind test it found 67 of 105 known features."
+    "preview": "AI scans laser-mapped terrain for old mounds and ditches beneath trees. In a blind test, it spotted 67 of 105 known features."
   },
   {
     "id": "sheep-gate",

@@ -5,7 +5,7 @@
 <img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="180" height="133" align="right">
 
 - <a href="#case-brick-builder">Claude’s LEGO flower market</a>
-- <a href="#case-lidar-earthworks">Find earthworks under tree cover</a>
+- <a href="#case-lidar-earthworks">Search for ancient sites under trees</a>
 - <a href="#case-sheep-gate">Claude runs the sheep gate</a>
 
 **[Browse all cases](#cases)** · [Creative work](#creative-work) · [Learning & teaching](#learning--teaching) · [Product & knowledge work](#product--knowledge-work) · [Software & evaluation](#software--evaluation) · [Everyday life](#everyday-life)
@@ -259,7 +259,7 @@
 
   </details>
 
-- <a id="case-lidar-earthworks"></a><strong>Find earthworks under tree cover</strong> ·&nbsp;<a href="https://x.com/chrissotraidis/status/2125907797653209488">@chrissotraidis</a><br>Dighouse checks LiDAR against cross-sections and public records. In the author’s blind test it found 67 of 105 known features.
+- <a id="case-lidar-earthworks"></a><strong>Search for ancient sites under trees</strong> ·&nbsp;<a href="https://x.com/chrissotraidis/status/2125907797653209488">@chrissotraidis</a><br>AI scans laser-mapped terrain for old mounds and ditches beneath trees. In a blind test, it spotted 67 of 105 known features.
 
   <div><a id="media-lidar-earthworks"><div><video src="https://github.com/user-attachments/assets/1110db84-0108-40f1-b852-366b1b48c645" controls></video></div></a></div>
 
