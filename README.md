@@ -375,7 +375,7 @@
 
   </details>
 
-- <a id="case-desk-glare"></a><strong>Simulate glare to set blind height</strong> ·&nbsp;<a href="https://x.com/_hansonw/status/2131932917278654816">@_hansonw</a><br>In the simulation, lowering the blind 37 cm kept the sun off the screens and out of Wen’s eyes. Shading the whole desk took 133 cm.
+- <a id="case-desk-glare"></a><strong>How far should I lower the blinds?</strong> ·&nbsp;<a href="https://x.com/_hansonw/status/2131932917278654816">@_hansonw</a><br>In Astra’s room simulation, a 37 cm drop kept sun off the screens and out of his eyes. Shading the whole desk took 133 cm.
 
   <div><a id="media-desk-glare"><div><video src="https://github.com/user-attachments/assets/d3418782-dd56-472e-94ce-2755cb5edb50" controls></video></div></a></div>
 
@@ -384,9 +384,9 @@
 
   <p><a href="https://x.com/_hansonw/status/2131932920793403749">Compare heights</a></p>
 
-  <p>Lowering the blind 37 cm kept the sun out of Hanson Wen’s eyes and off his screens in the simulation. Shading the whole desk took 133 cm. Watch for the desk to get tidy in his video. That’s where the simulation takes over.</p>
+  <p>Hanson Wen supplied his location, a LiDAR scan of the room and seven reference photos. Codex asked how high his eyes were while seated.</p>
 
-  <p>The photo and simulation both show a thin stripe of light beside the desk leg. Wen also tested a gap between windows across the street. When he filled it with glass in the simulation, a 40-minute break from glare around noon disappeared.</p>
+  <p>Wen filled a gap between windows across the street with glass in the simulation. A 40-minute break from glare around noon disappeared. In the video, the desk getting tidy marks the switch from real footage to the model.</p>
 
   <p><a href="https://x.com/_hansonw/status/2131932922471207216">Why could the blind go back up at noon?</a></p>
 

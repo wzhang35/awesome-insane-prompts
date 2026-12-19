@@ -149,9 +149,9 @@
     "source_date": "2026-12-13",
     "added_on": "2026-12-14",
     "url": "https://x.com/_hansonw/status/2131932917278654816",
-    "title": "Simulate glare to set blind height",
-    "significance": "Lowering the blind 37 cm kept the sun out of Hanson Wen’s eyes and off his screens in the simulation. Shading the whole desk took 133 cm. Watch for the desk to get tidy in his video. That’s where the simulation takes over.",
-    "summary": "The photo and simulation both show a thin stripe of light beside the desk leg. Wen also tested a gap between windows across the street. When he filled it with glass in the simulation, a 40-minute break from glare around noon disappeared.",
+    "title": "How far should I lower the blinds?",
+    "significance": "Hanson Wen supplied his location, a LiDAR scan of the room and seven reference photos. Codex asked how high his eyes were while seated.",
+    "summary": "Wen filled a gap between windows across the street with glass in the simulation. A 40-minute break from glare around noon disappeared. In the video, the desk getting tidy marks the switch from real footage to the model.",
     "result": {
       "url": "https://x.com/_hansonw/status/2131932920793403749",
       "label": "Compare heights",
@@ -163,7 +163,7 @@
       "url": "https://x.com/_hansonw/status/2131932922471207216",
       "label": "Why could the blind go back up at noon?"
     },
-    "preview": "In the simulation, lowering the blind 37 cm kept the sun off the screens and out of Wen’s eyes. Shading the whole desk took 133 cm."
+    "preview": "In Astra’s room simulation, a 37 cm drop kept sun off the screens and out of his eyes. Shading the whole desk took 133 cm."
   },
   {
     "id": "hidden-pen-motion",
