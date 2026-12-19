@@ -39,9 +39,9 @@
     "source_date": "2026-12-18",
     "added_on": "2026-12-18",
     "url": "https://x.com/simonw/status/2133702879563465154",
-    "title": "Welsh peaks in the Grand Canyon",
-    "significance": "Simon Willison tried fitting a section of the Brecon Beacons into the Grand Canyon. In the best placements he tested, the mountains stuck 499 m above the South Rim upright. Flipped upside down, they fit with 58 m to spare.",
-    "summary": "Choose Full range and South Rim, then open Compare fits and select the upside-down result. We checked that the top sits at 2,042 m against the 2,100 m reference. This is a geometric fit in a terrain model. The rock need not balance.",
+    "title": "Can mountains fit in the Grand Canyon?",
+    "significance": "Simon Willison used GPT-6.3 Astra and real elevation data to build the interactive model. In the best placements tested, the Brecon Beacons section rose 499 m above the South Rim upright and sat 58 m below it upside down.",
+    "summary": "Under Compare fits, choose an upright or upside-down result to see that placement. The drop-down at the top lets you try other ranges. The test measures whether the shapes fit together and leaves balance and stability aside.",
     "result": {
       "url": "https://tools.simonwillison.net/fits-in-grand-canyon",
       "label": "Try the terrain demo",
@@ -52,7 +52,7 @@
       "url": "https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6",
       "label": "Read the prompts and terrain assumptions"
     },
-    "preview": "In the terrain model, a section of the Brecon Beacons rises 499 m above the rim upright, but fits with 58 m to spare upside down."
+    "preview": "A 3D test put part of a Welsh mountain range in the Grand Canyon. Flip it upside down and it fits with 58 m to spare."
   },
   {
     "id": "desk-typing-vietnamese",
