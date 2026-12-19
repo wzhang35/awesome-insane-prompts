@@ -2,11 +2,11 @@
 
 **Find a new way to use AI.** See what people tried and how it turned out, with demos and original posts.
 
-<img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="180" height="133" align="right">
+<img src="https://pbs.twimg.com/media/HXiFUWLa4AALoS-.jpg?name=medium" alt="The owner’s camera log showing sheep at the enclosure and Claude’s checks on the gate" width="74" height="160" align="right">
 
-- <a href="#case-brick-builder">Claude’s LEGO flower market</a>
 - <a href="#case-lidar-earthworks">Search for ancient sites under trees</a>
 - <a href="#case-sheep-gate">Claude runs the sheep gate</a>
+- <a href="#case-pelican-playtest">25 AI playtesters in one game</a>
 
 **[Browse all cases](#cases)** · [Creative work](#creative-work) · [Learning & teaching](#learning--teaching) · [Product & knowledge work](#product--knowledge-work) · [Software & evaluation](#software--evaluation) · [Everyday life](#everyday-life)
 
@@ -332,27 +332,6 @@
   <p><a href="https://github.com/scrolltide/ai-studio-skill/blob/c8f31ea93ee21ffc1531f7acdcc9a76d9775f062/skills/scrolltide-ai-studio/scripts/scrollshot.mjs">Read the scroll checkpoint script</a></p>
 
   <p>2026-12-09 · <a href="https://pub-1e5b4001b36b47e28e6a2fb775966a79.r2.dev/previews/naiade.mp4">Original video</a></p>
-
-  </details>
-
-- <a id="case-brick-builder"></a><strong>Claude’s LEGO flower market</strong> ·&nbsp;<a href="https://x.com/maxiujun/status/2128977075709390999">@maxiujun</a><br>Ma asked Claude Code to design a digital flower market with parts from four copies of one LEGO set. The preview shows the model and its parts.
-
-  <img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="486" height="360">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://app.brickbench.app/">Try the brick editor</a></p>
-
-  <p>Ma asked Claude Code to design a digital flower market using bricks from four copies of the same LEGO set. The preview shows the finished market next to the parts it uses.</p>
-
-  <p>Ma’s earlier build post identifies the set as Creative Flower Shop (42693) and reports about an hour of work. A separate Garden cottage demo shows Claude using the user’s selection and camera view before and after repainting 23 roof bricks. The placement tool reports why a brick won’t fit.</p>
-
-  <p><a href="https://brickbench.app/agents/">See Claude edit Garden cottage</a></p>
-
-  <p><a href="https://x.com/maxiujun/status/2122027197066285526">See the source of this image</a></p>
-
-  <p>2026-12-05</p>
 
   </details>
 

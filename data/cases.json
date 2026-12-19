@@ -340,36 +340,6 @@
     "preview": "Claude turned a creature video into rules for shape and motion. Two models used those rules to build different 3D jellyfish."
   },
   {
-    "id": "brick-builder",
-    "group": "make",
-    "task": "build",
-    "evidence": "artifact",
-    "author": "@maxiujun",
-    "source_language": "en",
-    "source_date": "2026-12-05",
-    "added_on": "2026-12-05",
-    "url": "https://x.com/maxiujun/status/2128977075709390999",
-    "title": "Claude’s LEGO flower market",
-    "significance": "Ma asked Claude Code to design a digital flower market using bricks from four copies of the same LEGO set. The preview shows the finished market next to the parts it uses.",
-    "summary": "Ma’s earlier build post identifies the set as Creative Flower Shop (42693) and reports about an hour of work. A separate Garden cottage demo shows Claude using the user’s selection and camera view before and after repainting 23 roof bricks. The placement tool reports why a brick won’t fit.",
-    "result": {
-      "url": "https://app.brickbench.app/",
-      "label": "Try the brick editor",
-      "image": "https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&name=medium",
-      "image_link": "https://x.com/maxiujun/status/2122027197066285526",
-      "alt": "BrickBench showing a flower market beside the parts used in the model",
-      "image_size": [
-        1200,
-        889
-      ]
-    },
-    "followup": {
-      "url": "https://brickbench.app/agents/",
-      "label": "See Claude edit Garden cottage"
-    },
-    "preview": "Ma asked Claude Code to design a digital flower market with parts from four copies of one LEGO set. The preview shows the model and its parts."
-  },
-  {
     "id": "game-map-palette",
     "group": "make",
     "task": "create",
