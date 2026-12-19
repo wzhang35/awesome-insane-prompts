@@ -4,8 +4,6 @@
 
 ### Editor’s picks
 
-<img src="https://pbs.twimg.com/media/HXiFUWLa4AALoS-.jpg?name=medium" alt="The owner’s camera log showing sheep at the enclosure and Claude’s checks on the gate" width="74" height="160" align="right">
-
 - <a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a>
 - <a href="#case-sheep-gate">Claude puts four sheep to bed</a>
 - <a href="#case-desk-typing-vietnamese">AI reads Vietnamese from desk taps</a>

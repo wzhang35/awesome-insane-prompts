@@ -213,7 +213,7 @@ def html_link(label, url):
     return f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
 
 
-def image_tag(result, max_width=MEDIA_MAX_WIDTH, max_height=MEDIA_MAX_HEIGHT, *, align_right=False):
+def image_tag(result, max_width=MEDIA_MAX_WIDTH, max_height=MEDIA_MAX_HEIGHT):
     image = escape(result["image"], quote=True)
     alt = escape(result.get("alt", result["label"]), quote=True)
     preferred_width = min(result.get("image_width", max_width), max_width)
@@ -221,8 +221,7 @@ def image_tag(result, max_width=MEDIA_MAX_WIDTH, max_height=MEDIA_MAX_HEIGHT, *,
     scale = min(1, preferred_width / original_width, max_height / original_height)
     width = max(1, round(original_width * scale))
     height = max(1, round(original_height * scale))
-    alignment = ' align="right"' if align_right else ""
-    return f'<img src="{image}" alt="{alt}" width="{width}" height="{height}"{alignment}>'
+    return f'<img src="{image}" alt="{alt}" width="{width}" height="{height}">'
 
 
 def source_credit(record):
@@ -313,9 +312,6 @@ def featured_cases(cases):
         featured.extend(recent[:len(FEATURED_CASES) - len(featured)])
 
     lines = []
-    preview = next((case for case in featured if "image_size" in case.get("result", {})), None)
-    if preview:
-        lines += [image_tag(preview["result"], 180, 160, align_right=True), ""]
     for case in featured:
         lines.append("- " + html_link(case["title"], f'#case-{case["id"]}'))
     if featured:
