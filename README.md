@@ -5,8 +5,8 @@
 <img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="180" height="133" align="right">
 
 - <a href="#case-brick-builder">Claude’s LEGO flower market</a>
-- <a href="#case-lidar-earthworks">Find ancient earthworks under tree cover</a>
-- <a href="#case-sheep-gate">Claude feeds sheep and runs the gate</a>
+- <a href="#case-lidar-earthworks">Find earthworks under tree cover</a>
+- <a href="#case-sheep-gate">Claude runs the sheep gate</a>
 
 **[Browse all cases](#cases)** · [Creative work](#creative-work) · [Learning & teaching](#learning--teaching) · [Product & knowledge work](#product--knowledge-work) · [Software & evaluation](#software--evaluation) · [Everyday life](#everyday-life)
 
@@ -31,7 +31,7 @@
 
   </details>
 
-- <a id="case-animation-layer-breakdown"></a><strong>AI animation, layer by layer</strong><br>A cat lifts off on a banana. See how the cutout moves and the background fills.
+- <a id="case-animation-layer-breakdown"></a><strong>AI animation, layer by layer</strong><br>A cat lifts off on a banana. See the cutout and patched background.
 
   https://github.com/user-attachments/assets/62c1855e-9f5a-4607-9acf-42ccb50ae242
 
@@ -48,7 +48,7 @@
 
   </details>
 
-- <a id="case-footage-story-beats"></a><strong>Find story beats in hours of gameplay</strong><br>AI linked a possible quest joke to the failure shown 82 seconds later.
+- <a id="case-footage-story-beats"></a><strong>Find story beats in gameplay</strong><br>AI linked a possible quest joke to the failure shown 82 seconds later.
 
   <img src="https://pbs.twimg.com/media/HZXh7KOWQAAl5K9?format=jpg&amp;name=large" alt="Footage library with four story beats, source timestamps and separate microphone and team chat tracks" width="308" height="260">
 
@@ -65,7 +65,7 @@
 
   </details>
 
-- <a id="case-fork-a-word"></a><strong>Branch an AI story from one word</strong><br>Swap “gimbal” for “casing” and keep the original ending on its own branch.
+- <a id="case-fork-a-word"></a><strong>Branch an AI story from one word</strong><br>Swap “gimbal” for “casing” and keep the original ending.
 
   <img src="https://raw.githubusercontent.com/deepfates/inky/c94de7e0831f600759fb13725a71277d2e24d05c/docs/screenshots/theme-paper.png" alt="An Inky draft with gimbal selected, alternatives including casing and ring, and a map of the branches" width="416" height="260">
 
@@ -82,12 +82,12 @@
 
   </details>
 
-- <a id="case-drawing-timelapse-evidence"></a><strong>Drawing timelapse from a finished image</strong><br>AI invented the sketch, ink, shading and layers from a finished image.
+- <a id="case-drawing-timelapse-evidence"></a><strong>AI drawing timelapse</strong><br>AI invented the sketch, ink, shading and layers from a finished image.
 
   https://github.com/user-attachments/assets/49e104d8-1101-4679-b618-7d4c68f2784f
 
   <details>
-  <summary><a href="https://x.com/toyxyz3/status/2131839953026072838">Read the full prompt</a> · Prompt excerpt</summary>
+  <summary><a href="https://x.com/toyxyz3/status/2131839953026072838">Full prompt</a> · Prompt excerpt</summary>
 
   <blockquote>Display a list of individual layers on the right side of the video, with each layer clearly labeled in English.</blockquote>
 
@@ -101,12 +101,12 @@
 
   </details>
 
-- <a id="case-qingming-shot-review"></a><strong>Review a 3D reconstruction shot by shot</strong><br>The AI reviewer spotted evenly spaced noodles and flour without handprints.
+- <a id="case-qingming-shot-review"></a><strong>Review a 3D scene shot by shot</strong><br>The AI flagged tidy noodles and flour with no palm marks.
 
   <img src="https://pbs.twimg.com/media/HZTC554bIAAa4Vn?format=jpg&amp;name=medium" alt="Blender close-up of a noodle stall with a sheet of dough and parallel strips on a wooden board" width="440" height="248">
 
   <details>
-  <summary><a href="https://x.com/Khazix0918/status/2131535183144996911">1-min city walkthrough</a> · Prompt excerpt</summary>
+  <summary><a href="https://x.com/Khazix0918/status/2131535183144996911">1-min city walk</a> · Prompt excerpt</summary>
 
   <blockquote>使用子Agent，把视频的不同片段交给它们，让它们判断是真是假，并解释原因。</blockquote>
 
@@ -126,7 +126,7 @@
 
   </details>
 
-- <a id="case-compose-ai-bouquets"></a><strong>Bouquets from AI-painted flowers</strong><br>The stems sit behind the glass when the vase is split into two layers.
+- <a id="case-compose-ai-bouquets"></a><strong>Bouquets from AI-painted flowers</strong><br>Two vase layers put the stems behind the glass.
 
   <img src="https://img.decoratemycake.com/s_6c206g0y6t4b1w/blog-flowers-07-vase-mouth-final.7c6725c550.webp" alt="Four painted flower arrangements with their stems passing behind the front lip of each vase" width="440" height="120">
 
@@ -143,7 +143,7 @@
 
   </details>
 
-- <a id="case-poster-to-editable-layers"></a><strong>A flat poster with editable layers and text</strong><br>Edit the Chinese headline while keeping the burger art and banner intact.
+- <a id="case-poster-to-editable-layers"></a><strong>Flat poster to editable layers</strong><br>Edit the Chinese headline without touching the burger art.
 
   <img src="https://pbs.twimg.com/media/HZHnKzUasAAjW6w?format=jpg&amp;name=medium" alt="Burger poster with a selected Chinese headline, a layer tree, and text and font controls" width="389" height="260">
 
@@ -160,7 +160,7 @@
 
   </details>
 
-- <a id="case-creature-geometry-spec"></a><strong>Jellyfish animation from a written spec</strong><br>One written spec produced two jellyfish, one dotted and one translucent.
+- <a id="case-creature-geometry-spec"></a><strong>Two jellyfish from one 3D spec</strong><br>One spec made two jellyfish. One is dotted, one translucent.
 
   https://github.com/user-attachments/assets/31158706-bf59-41ed-a28f-6d4ae512d8af
 
@@ -177,7 +177,7 @@
 
   </details>
 
-- <a id="case-style-json"></a><strong>Transfer an image style with a guide</strong><br>In the author’s test, a written style guide passed 12 of 12 images.
+- <a id="case-style-json"></a><strong>Transfer a style with text</strong><br>In the author’s test, a written style guide passed 12 of 12 images.
 
   <img src="https://pbs.twimg.com/media/HY1-dd0akAAI75A?format=jpg&amp;name=medium" alt="A halftone temple reference and a generated lighthouse beside the pass counts for four methods" width="440" height="247">
 
@@ -228,7 +228,7 @@
 
   </details>
 
-- <a id="case-rainy-ramen"></a><strong>Interactive ramen stall from one drawing</strong><br>One JPEG became a ramen stall with a curtain to move and puddles to splash.
+- <a id="case-rainy-ramen"></a><strong>Interactive ramen stall</strong><br>Swipe a curtain or splash a puddle in a scene made from one JPEG.
 
   https://github.com/user-attachments/assets/6d846680-17b0-4be9-8d44-010b8f75266c
 
@@ -243,7 +243,7 @@
 
   </details>
 
-- <a id="case-watercolor-tree"></a><strong>Claude paints a watercolor with a robot</strong><br>The builder counted 303 brushstrokes and says Claude checked colors by camera.
+- <a id="case-watercolor-tree"></a><strong>Claude paints with a robot</strong><br>The builder counted 303 strokes. Claude checked colors by camera.
 
   https://github.com/user-attachments/assets/de903907-8037-43bd-aeb0-0f804887f187
 
@@ -277,7 +277,7 @@
 
   </details>
 
-- <a id="case-mechanical-finger-travel"></a><strong>Measure a robot finger’s piston travel</strong><br>Curl the virtual finger and watch its piston rod move 19.9 mm.
+- <a id="case-mechanical-finger-travel"></a><strong>Measure a robot finger’s stroke</strong><br>Curl the virtual finger and watch its piston rod move 19.9 mm.
 
   https://github.com/user-attachments/assets/595cbdef-f020-4a0a-b6ef-74a8a41b2b96
 
@@ -292,7 +292,7 @@
 
   </details>
 
-- <a id="case-hidden-pen-motion"></a><strong>Read handwriting with the pen tip hidden</strong><br>The model guessed all four words in the notebook, with low confidence.
+- <a id="case-hidden-pen-motion"></a><strong>Can AI read hidden handwriting?</strong><br>The model guessed all four words in the notebook, with low confidence.
 
   https://github.com/user-attachments/assets/2ccbbde9-bc0a-42fb-8ad3-be885fc1662b
 
@@ -309,7 +309,7 @@
 
   </details>
 
-- <a id="case-tennis-rally-sound"></a><strong>Reconstruct a tennis rally in 3D</strong><br>Motion and racket sounds help infer a 3D path from an AI-generated clip.
+- <a id="case-tennis-rally-sound"></a><strong>Reconstruct a tennis rally in 3D</strong><br>Racket sounds help trace the ball in an AI-generated clip.
 
   <img src="https://pbs.twimg.com/media/HZTSf4PWAAAvc0Y?format=jpg&amp;name=medium" alt="A yellow ball trail on a tennis clip beside perspective and overhead views, with separate markers for racket hits and bounces" width="398" height="260">
 
@@ -326,7 +326,7 @@
 
   </details>
 
-- <a id="case-football-replay-analysis"></a><strong>Messi’s goal as a narrated tactics replay</strong><br>The replay freezes Messi’s goal and annotates Egypt’s defense.
+- <a id="case-football-replay-analysis"></a><strong>A tactical replay of Messi’s goal</strong><br>The replay freezes Messi’s goal and annotates Egypt’s defense.
 
   https://github.com/user-attachments/assets/97ffe52a-e5bf-411e-964e-196100b864d7
 
@@ -345,7 +345,7 @@
 
   </details>
 
-- <a id="case-classroom-feedback"></a><strong>Sync EEG with quiz feedback</strong><br>In one session, the EEG trace dipped further after “wrong” quiz feedback.
+- <a id="case-classroom-feedback"></a><strong>Sync EEG with quiz feedback</strong><br>In one session, the EEG dipped further after a wrong answer.
 
   <img src="https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&amp;name=medium" alt="EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared." width="267" height="260">
 
@@ -364,14 +364,14 @@
 
   </details>
 
-- <a id="case-push-up-cutaway"></a><strong>Elbow motion in a push-up</strong><br>A generated elbow had a kneecap. Tracking motion exposed a second error.
+- <a id="case-push-up-cutaway"></a><strong>Elbow motion in a push-up</strong><br>The AI put a kneecap at the elbow. Motion exposed another error.
 
   https://github.com/user-attachments/assets/c6a0cc96-d871-482b-a591-ed31daa77cb6
 
   <p>The same slider works for a hand. Drag it to close the fingers into a fist. · <a href="https://x.com/elvar_official/status/2127473573359186220">@elvar_official</a> · <a href="https://video.twimg.com/amplify_video/2127472469942419456/vid/avc1/720x900/psVlGccaxWr3ZhZR.mp4?tag=29">▶ Hand demo (0:30)</a></p>
 
   <details>
-  <summary><a href="https://nyxera-anatomy.vercel.app/push-up">Try the elbow slider</a> · Prompt excerpt</summary>
+  <summary><a href="https://nyxera-anatomy.vercel.app/push-up">Try the slider</a> · Prompt excerpt</summary>
 
   <blockquote>The forearm stays still. The elbow smoothly straightens, the triceps contracts and bulges, then the elbow bends back.</blockquote>
 
@@ -385,7 +385,7 @@
 
   </details>
 
-- <a id="case-black-hole-ring"></a><strong>A black hole model with a measured ring</strong><br>The telescope measured the ring. The simulation adds the disk and colors.
+- <a id="case-black-hole-ring"></a><strong>Model a black hole from its ring</strong><br>The ring was measured. The disk and colors are simulated.
 
   https://github.com/user-attachments/assets/4e36aaf0-238b-49a7-a628-7d0a635aa369
 
@@ -404,7 +404,7 @@
 
 ## Product & knowledge work
 
-- <a id="case-clean-a-copy"></a><strong>Clean a database table in a sandbox</strong><br>A sandboxed agent cleaned a copy and returned a CSV and SQLite database.
+- <a id="case-clean-a-copy"></a><strong>Clean a database in a sandbox</strong><br>A sandboxed AI cleaned a copy and returned CSV and SQLite files.
 
   <img src="https://datasette.io/static/videos/day-15-fly-sprites/frame-175.jpg" alt="Python cleanup rules followed by download links for the cleaned CSV and SQLite database" width="440" height="248">
 
@@ -421,7 +421,7 @@
 
   </details>
 
-- <a id="case-spoken-map-handoff"></a><strong>Map Census data in R by voice</strong><br>Walker says the agent started typing map code before he finished asking.
+- <a id="case-spoken-map-handoff"></a><strong>Map Census data in R by voice</strong><br>Walker says the agent typed code before he finished asking.
 
   https://github.com/user-attachments/assets/56b2d4a6-b19e-4f8c-93b9-ab25370f1c26
 
@@ -438,7 +438,7 @@
 
   </details>
 
-- <a id="case-adaptive-ai-interviews"></a><strong>AI interviews with follow-up questions</strong><br>Claude adapted its follow-ups. You can read 187,098 shared interviews.
+- <a id="case-adaptive-ai-interviews"></a><strong>AI asks survey follow-ups</strong><br>Claude adapted its follow-ups. You can read 187,098 shared interviews.
 
   <img src="https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png" alt="Illustrated cover for Anthropic’s Your Thoughts on AI study" width="440" height="231">
 
@@ -455,12 +455,12 @@
 
   </details>
 
-- <a id="case-microscope-data-reconstruction"></a><strong>3D protein map from microscope video</strong><br>The team reports a 2.2 Å density map, matching expert resolution.
+- <a id="case-microscope-data-reconstruction"></a><strong>A protein map from microscopy</strong><br>The team reports a 2.2 Å density map, matching expert resolution.
 
   <img src="https://images.ctfassets.net/kftzwdyauwt9/4I8M94UEHzVfttYAZ7ncyc/97431cc80bc7eda188d03ecb86101621/cryo-em-proteasome-workflow-desktop-light.png?w=1080&amp;fm=webp" alt="The published workflow shows raw microscopy images and the reconstructed 20S proteasome density map" width="144" height="260">
 
   <details>
-  <summary><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/#results">See the benchmark results</a> · Notes</summary>
+  <summary><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/#results">See benchmarks</a> · Notes</summary>
 
   <p>OpenAI and Ligo Biosciences report that an AI wrote its own analysis code and turned raw microscope recordings of a 20S proteasome into a 2.2 Å density map, matching the experts’ reported resolution in that run.</p>
 
@@ -472,7 +472,7 @@
 
   </details>
 
-- <a id="case-paper-claim-verification"></a><strong>Check a paper’s claims against its code</strong><br>The paper says every ten steps. The default config says every step.
+- <a id="case-paper-claim-verification"></a><strong>Check paper claims against code</strong><br>The paper says every ten steps. The default config says every step.
 
   <img src="https://paperdoctor.github.io/assets/interface.png" alt="PaperDoctor highlights the paper’s replay schedule next to the default config and a warning about a possible experiment override" width="440" height="247">
 
@@ -489,7 +489,7 @@
 
   </details>
 
-- <a id="case-census-game-map"></a><strong>The US economy as a strategy map</strong><br>GDP becomes gold. San Jose gets a Campus and Detroit becomes Motor City.
+- <a id="case-census-game-map"></a><strong>US economy as a strategy map</strong><br>GDP becomes gold. San Jose gets a Campus. Detroit is Motor City.
 
   https://github.com/user-attachments/assets/b1b42b89-04ea-4c19-9b0a-e6c95c71b87d
 
@@ -506,7 +506,7 @@
 
   </details>
 
-- <a id="case-lidar-earthworks"></a><strong>Find ancient earthworks under tree cover</strong><br>The author says AI found 67 of 105 known features, often missing low mounds.
+- <a id="case-lidar-earthworks"></a><strong>Find earthworks under tree cover</strong><br>The author says AI found 67 of 105 sites, missing low mounds.
 
   https://github.com/user-attachments/assets/82d36303-abb2-48b9-9f16-9790a939f28d
 
@@ -574,7 +574,7 @@
 
   </details>
 
-- <a id="case-ancient-atlas-id-audit"></a><strong>Check map pins against place names</strong><br>The audit found 14 wrong matches in 47 IDs, including Tyre at Tricomia.
+- <a id="case-ancient-atlas-id-audit"></a><strong>Check map pins by place name</strong><br>The audit found 14 wrong matches in 47 IDs, including Tyre at Tricomia.
 
   <img src="https://pbs.twimg.com/media/HZONdQGaMAAJdTY?format=jpg&amp;name=medium" alt="The author’s audit map shows mistaken AI-suggested locations and their corrected pins" width="435" height="260">
 
@@ -591,7 +591,7 @@
 
   </details>
 
-- <a id="case-scroll-animation-checkpoints"></a><strong>Test scroll animations on two screens</strong><br>Five scroll checkpoints can flag where a 481-frame film stalls.
+- <a id="case-scroll-animation-checkpoints"></a><strong>Test scroll animations</strong><br>Five scroll checkpoints can flag where a 481-frame film stalls.
 
   https://github.com/user-attachments/assets/43645c87-97ae-4f3f-b1ac-0d75e9a0cee3
 
@@ -608,7 +608,7 @@
 
   </details>
 
-- <a id="case-brick-builder"></a><strong>Claude’s LEGO flower market</strong><br>Claude designed a digital market from four copies of the same LEGO set.
+- <a id="case-brick-builder"></a><strong>Claude’s LEGO flower market</strong><br>Claude used parts from four copies of the same LEGO set.
 
   <img src="https://pbs.twimg.com/media/HXLzVFGaEAAcYxe?format=jpg&amp;name=medium" alt="BrickBench showing a flower market beside the parts used in the model" width="351" height="260">
 
@@ -627,7 +627,7 @@
 
   </details>
 
-- <a id="case-racing-by-feedback"></a><strong>A 15-level racing game in 492 KiB</strong><br>Claude made the 3D models and music. The author gave it 443 comments.
+- <a id="case-racing-by-feedback"></a><strong>A 15-level racing game in 492 KiB</strong><br>Claude coded models and music. The author gave 443 comments.
 
   https://github.com/user-attachments/assets/bfc1fb11-a4fd-47e3-811e-399ee83a495f
 
@@ -663,7 +663,7 @@
 
 ## Everyday life
 
-- <a id="case-desk-typing-vietnamese"></a><strong>Vietnamese typed on a bare table</strong><br>AI turned taps into accented Vietnamese. Dinh says the text matched.
+- <a id="case-desk-typing-vietnamese"></a><strong>Vietnamese typed on a bare table</strong><br>AI read Vietnamese from taps. Dinh says the text matched.
 
   https://github.com/user-attachments/assets/9f3f2813-a870-4db2-97ca-d978a8e72d86
 
@@ -680,12 +680,12 @@
 
   </details>
 
-- <a id="case-desk-glare"></a><strong>Simulate glare to set blind height</strong><br>The simulation shaded the screens at 37 cm and the whole desk at 133 cm.
+- <a id="case-desk-glare"></a><strong>Simulate glare to set blind height</strong><br>In the model, 37 cm shades the screens and 133 cm the desk.
 
   https://github.com/user-attachments/assets/e09d8ccd-8ece-4344-b493-4e57d470c69c
 
   <details>
-  <summary><a href="https://x.com/_hansonw/status/2131932920793403749">Compare the two blind heights</a> · Notes</summary>
+  <summary><a href="https://x.com/_hansonw/status/2131932920793403749">Compare heights</a> · Notes</summary>
 
   <p>Lowering the blind 37 cm kept the sun out of Hanson Wen’s eyes and off his screens in the simulation. Shading the whole desk took 133 cm. Watch for the desk to get tidy in his video. That’s where the simulation takes over.</p>
 
@@ -697,7 +697,7 @@
 
   </details>
 
-- <a id="case-sheep-gate"></a><strong>Claude feeds sheep and runs the gate</strong><br>Four sheep are in. Claude shuts the gate and checks the camera again.
+- <a id="case-sheep-gate"></a><strong>Claude runs the sheep gate</strong><br>Four sheep are in. Claude shuts the gate and checks the camera again.
 
   <img src="https://pbs.twimg.com/media/HXiFUWLa4AALoS-.jpg?name=medium" alt="The owner’s camera log showing sheep at the enclosure and Claude’s checks on the gate" width="120" height="260">
 
