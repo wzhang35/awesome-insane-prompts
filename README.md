@@ -14,7 +14,7 @@
 
 ## Creative work
 
-- <a id="case-walk-beyond-the-camera"></a><strong>iPhone video to walkable 3D street</strong> ·&nbsp;<a href="https://x.com/iVinay/status/2132196698084807115">@iVinay</a><br>One prompt turned a 29.5-second iPhone clip into a walkable San Francisco street. The last three seconds show a route the camera never filmed.
+- <a id="case-walk-beyond-the-camera"></a><strong>iPhone video to walkable 3D street</strong> ·&nbsp;<a href="https://x.com/iVinay/status/2132196698084807115">@iVinay</a><br>One prompt turned a 29.5-second iPhone clip into a walkable 3D street. The last three seconds show an unfilmed route.
 
   https://github.com/user-attachments/assets/2b2c83eb-eea6-49d6-ab76-46989c9137f5
 
@@ -211,7 +211,7 @@
 
   </details>
 
-- <a id="case-peach-blossom-film"></a><strong>Playable 3D world from a film set</strong> ·&nbsp;<a href="https://x.com/abdussamad22940/status/2124081138432131161">@abdussamad22940</a><br>A boat glides under peach trees in the 4K short. The team says it reused the Blender set Claude built to make a browser scene you can steer through.
+- <a id="case-peach-blossom-film"></a><strong>Playable 3D world from a film set</strong> ·&nbsp;<a href="https://x.com/abdussamad22940/status/2124081138432131161">@abdussamad22940</a><br>The team says it reused the 4K short’s Blender set in a browser scene where you can steer a boat under peach trees.
 
   https://github.com/user-attachments/assets/8c7c4f13-d323-4771-b30a-249a8325387a
 
@@ -326,7 +326,7 @@
 
   </details>
 
-- <a id="case-football-replay-analysis"></a><strong>A tactical replay of Messi’s goal</strong> ·&nbsp;<a href="https://x.com/TheMoustafa_/status/2131471102853722370">@TheMoustafa_</a><br>The replay freezes Messi’s goal and marks Egypt’s defenders. Viewers disagreed about whether one arrow showed a real run or a suggested one.
+- <a id="case-football-replay-analysis"></a><strong>A tactical replay of Messi’s goal</strong> ·&nbsp;<a href="https://x.com/TheMoustafa_/status/2131471102853722370">@TheMoustafa_</a><br>The replay freezes Messi’s goal and marks Egypt’s defenders. Viewers disputed whether one arrow showed a run or a suggestion.
 
   https://github.com/user-attachments/assets/3f6678f8-1808-4513-b107-6076ccb1ebc5
 
@@ -540,7 +540,7 @@
 
 ## Software & evaluation
 
-- <a id="case-pelican-playtest"></a><strong>25 AI playtesters in one game</strong> ·&nbsp;<a href="https://x.com/GoogleDeepMind/status/2134045838598893973">@GoogleDeepMind</a><br>Google gave 25 AI playtesters distinct jobs in a 3D cycling game. The demo shows four fixes, including one for X-Ray mode that blurred the bike.
+- <a id="case-pelican-playtest"></a><strong>25 AI playtesters in one game</strong> ·&nbsp;<a href="https://x.com/GoogleDeepMind/status/2134045838598893973">@GoogleDeepMind</a><br>Google gave 25 AI playtesters different jobs in a cycling game. One fix stopped X-Ray mode from blurring the bike.
 
   <img src="https://i.ytimg.com/vi_webp/D_KMlyXzBtQ/maxresdefault.webp" alt="Google’s second fix shows the bike in X-Ray mode with the opening blur removed" width="528" height="297">
 

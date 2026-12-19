@@ -27,7 +27,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "label": "Find Pelican Swarm QA in Google’s demos"
     },
-    "preview": "Google gave 25 AI playtesters distinct jobs in a 3D cycling game. The demo shows four fixes, including one for X-Ray mode that blurred the bike."
+    "preview": "Google gave 25 AI playtesters different jobs in a cycling game. One fix stopped X-Ray mode from blurring the bike."
   },
   {
     "id": "mountains-in-a-canyon",
@@ -214,7 +214,7 @@
       "url": "https://x.com/iVinay/status/2132196699594768424",
       "label": "See the prompt and the author’s camera estimates"
     },
-    "preview": "One prompt turned a 29.5-second iPhone clip into a walkable San Francisco street. The last three seconds show a route the camera never filmed."
+    "preview": "One prompt turned a 29.5-second iPhone clip into a walkable 3D street. The last three seconds show an unfilmed route."
   },
   {
     "id": "animation-layer-breakdown",
@@ -480,7 +480,7 @@
         "result_label": "Read the Chinese prompt"
       }
     ],
-    "preview": "The replay freezes Messi’s goal and marks Egypt’s defenders. Viewers disagreed about whether one arrow showed a real run or a suggested one."
+    "preview": "The replay freezes Messi’s goal and marks Egypt’s defenders. Viewers disputed whether one arrow showed a run or a suggestion."
   },
   {
     "id": "ancient-atlas-id-audit",
@@ -860,7 +860,7 @@
       "label": "How the shots were directed"
     },
     "added_on": "2026-12-02",
-    "preview": "A boat glides under peach trees in the 4K short. The team says it reused the Blender set Claude built to make a browser scene you can steer through."
+    "preview": "The team says it reused the 4K short’s Blender set in a browser scene where you can steer a boat under peach trees."
   },
   {
     "id": "census-game-map",
