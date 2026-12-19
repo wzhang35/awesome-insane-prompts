@@ -53,9 +53,14 @@
   <div><a id="media-drawing-timelapse-evidence"><div><video src="https://github.com/user-attachments/assets/6b80f21f-7608-422d-84d0-7916c0b0315e" controls></video></div></a></div>
 
   <details>
-  <summary><a href="https://x.com/toyxyz3/status/2131839953026072838">Full prompt</a> · Prompt excerpt</summary>
+  <summary><a href="https://x.com/toyxyz3/status/2131839953026072838">Prompt on X</a> · Original prompt</summary>
 
-  <blockquote>Display a list of individual layers on the right side of the video, with each layer clearly labeled in English.</blockquote>
+  <pre><code>Create a timelapse video showing how this image would be drawn by hand, following the correct and realistic drawing process from start to finish.
+
+  Never insert the original input image as a whole. The artwork must be created entirely within the timelapse itself.
+  Display a list of individual layers on the right side of the video, with each layer clearly labeled in English.
+  Arrange the layers in the correct stacking order and show the drawing process as if the artwork were being created in Photoshop or Clip Studio Paint.
+  Once the artwork is complete, include a final sequence in which the layers are separated in 3D space, clearly visualizing their stacking order and how they combine to form the finished artwork.</code></pre>
 
   <p>Start with a finished illustration. The AI invents the sketch lines, inking and shading that seem to lead up to it. Even the layer panel is part of the generated video.</p>
 

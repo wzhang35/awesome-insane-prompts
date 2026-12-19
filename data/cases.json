@@ -299,10 +299,10 @@
     "title": "AI drawing timelapse",
     "significance": "Start with a finished illustration. The AI invents the sketch lines, inking and shading that seem to lead up to it. Even the layer panel is part of the generated video.",
     "summary": "The author also asked to see the layers separated in 3D. The clip shows how a convincing process video can be generated from the finished image.",
-    "excerpt": "Display a list of individual layers on the right side of the video, with each layer clearly labeled in English.",
+    "original": "Create a timelapse video showing how this image would be drawn by hand, following the correct and realistic drawing process from start to finish.\n\nNever insert the original input image as a whole. The artwork must be created entirely within the timelapse itself.\nDisplay a list of individual layers on the right side of the video, with each layer clearly labeled in English.\nArrange the layers in the correct stacking order and show the drawing process as if the artwork were being created in Photoshop or Clip Studio Paint.\nOnce the artwork is complete, include a final sequence in which the layers are separated in 3D space, clearly visualizing their stacking order and how they combine to form the finished artwork.",
     "result": {
       "url": "https://x.com/toyxyz3/status/2131839953026072838",
-      "label": "Full prompt",
+      "label": "Prompt on X",
       "video": "https://video.twimg.com/amplify_video/2131669413120397312/vid/avc1/1600x1402/8lXvlutUMK1Gcav9.mp4?tag=29",
       "video_seconds": 20,
       "github_video": "https://github.com/user-attachments/assets/6b80f21f-7608-422d-84d0-7916c0b0315e"
