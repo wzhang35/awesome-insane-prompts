@@ -221,25 +221,6 @@
 
 ## Product & knowledge work
 
-- <a id="case-adaptive-ai-interviews"></a><strong>AI asks survey follow-ups</strong> ·&nbsp;<a href="https://x.com/AnthropicAI/status/2131077830750732795">@AnthropicAI</a><br>Anthropic’s interviewer adapted its follow-ups to each answer. You can browse 187,098 interviews that participants agreed to share.
-
-  <img src="https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png" alt="Illustrated cover for Anthropic’s Your Thoughts on AI study" width="608" height="319">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://www.anthropic.com/institute/your-thoughts-on-ai/explore/">Browse interviews</a></p>
-
-  <p>Anthropic asked Claude users what they wanted AI to leave alone. Claude could ask a different follow-up based on each answer. You can read 187,098 interviews that participants agreed to share.</p>
-
-  <p>Start with the same core questions and let the interviewer probe each person’s answers. Readers can inspect the interviews behind the findings. Participants volunteered from Claude’s user base, which limits what the results say about the wider public.</p>
-
-  <p><a href="https://institute.anthropic.com/your-thoughts-on-ai/about/">Read how interviews were collected and analysed</a></p>
-
-  <p>2026-12-11</p>
-
-  </details>
-
 - <a id="case-microscope-data-reconstruction"></a><strong>A protein map from microscopy</strong> ·&nbsp;<a href="https://x.com/OpenAI/status/2131129311134650805">@OpenAI</a><br>In a published test, AI wrote analysis code and reconstructed a 2.2 Å protein density map, matching the expert result’s resolution.
 
   <img src="https://images.ctfassets.net/kftzwdyauwt9/4I8M94UEHzVfttYAZ7ncyc/97431cc80bc7eda188d03ecb86101621/cryo-em-proteasome-workflow-desktop-light.png?w=1080&amp;fm=webp" alt="The published workflow shows raw microscopy images and the reconstructed 20S proteasome density map" width="199" height="360">

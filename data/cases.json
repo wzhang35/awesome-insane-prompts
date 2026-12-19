@@ -312,35 +312,6 @@
     "preview": "All 47 AI-suggested place IDs returned a successful response. The atlas maker found 14 wrong matches, including a pin for Tyre at Tricomia."
   },
   {
-    "id": "adaptive-ai-interviews",
-    "group": "ask",
-    "task": "work",
-    "evidence": "artifact",
-    "author": "@AnthropicAI",
-    "source_language": "en",
-    "source_date": "2026-12-11",
-    "added_on": "2026-12-11",
-    "url": "https://x.com/AnthropicAI/status/2131077830750732795",
-    "title": "AI asks survey follow-ups",
-    "significance": "Anthropic asked Claude users what they wanted AI to leave alone. Claude could ask a different follow-up based on each answer. You can read 187,098 interviews that participants agreed to share.",
-    "summary": "Start with the same core questions and let the interviewer probe each person’s answers. Readers can inspect the interviews behind the findings. Participants volunteered from Claude’s user base, which limits what the results say about the wider public.",
-    "result": {
-      "url": "https://www.anthropic.com/institute/your-thoughts-on-ai/explore/",
-      "label": "Browse interviews",
-      "image": "https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png",
-      "alt": "Illustrated cover for Anthropic’s Your Thoughts on AI study",
-      "image_size": [
-        2400,
-        1260
-      ]
-    },
-    "followup": {
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/",
-      "label": "Read how interviews were collected and analysed"
-    },
-    "preview": "Anthropic’s interviewer adapted its follow-ups to each answer. You can browse 187,098 interviews that participants agreed to share."
-  },
-  {
     "id": "scroll-animation-checkpoints",
     "group": "make",
     "task": "build",
