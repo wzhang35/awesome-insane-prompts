@@ -540,6 +540,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 ## Contribute
 
-Seen an experiment that made you think, “I could use AI for that”? [Share the case](https://github.com/wzhang35/awesome-insane-prompts/issues/new?template=case.yml). Link the author’s X post from the past two weeks. Show the new use or workflow with a demo, a comparison, or a specific failure. For a rerun, link the entry and show what changed. Cases stay listed for three months from the original post.
+Seen an experiment that made you think, “I could use AI for that”? [Share the case](https://github.com/wzhang35/brave-new-ideas-with-ai/issues/new?template=case.yml). Link the author’s X post from the past two weeks. Show the new use or workflow with a demo, a comparison, or a specific failure. For a rerun, link the entry and show what changed. Cases stay listed for three months from the original post.
 
-[Suggest a correction](https://github.com/wzhang35/awesome-insane-prompts/issues/new) · [Case data](data/cases.json)
+[Suggest a correction](https://github.com/wzhang35/brave-new-ideas-with-ai/issues/new) · [Case data](data/cases.json)

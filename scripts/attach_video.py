@@ -9,10 +9,10 @@ import tempfile
 from pathlib import Path
 from urllib.parse import urlencode
 
+from collect import REPO
 from render import MEDIA_MAX_HEIGHT, MEDIA_MAX_WIDTH, ROOT, checked_attachment, checked_url
 
 CATALOGUE = ROOT / "data/cases.json"
-REPO = "wzhang35/awesome-insane-prompts"
 MIN_PLAYER_HEIGHT = 200  # GitHub's inline player sets this minimum height.
 RECEIPT_PROFILE = f"readme-mp4-v1:{MEDIA_MAX_WIDTH}x{MEDIA_MAX_HEIGHT}:{MIN_PLAYER_HEIGHT}"
 

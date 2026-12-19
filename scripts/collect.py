@@ -14,6 +14,7 @@ from pathlib import Path
 from urllib.parse import urlencode, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
+REPO = "wzhang35/brave-new-ideas-with-ai"
 SGT = timezone(timedelta(hours=8))
 WINDOW_DAYS = 14
 FOLLOWUP_DAYS = 2
@@ -540,7 +541,7 @@ def lead_url(db, match):
 
 
 def metrics(db):
-    project = "repos/wzhang35/awesome-insane-prompts"
+    project = f"repos/{REPO}"
     def github(path):
         return json.loads(subprocess.check_output(["gh", "api", path], text=True))
 

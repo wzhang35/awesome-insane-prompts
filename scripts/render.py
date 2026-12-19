@@ -9,10 +9,10 @@ from pathlib import Path
 from textwrap import shorten
 from urllib.parse import urlsplit
 
-from collect import SGT, WINDOW_DAYS, keep_through, post_parts, post_time, recent_post, scheduled_end, window_start
+from collect import REPO, SGT, WINDOW_DAYS, keep_through, post_parts, post_time, recent_post, scheduled_end, window_start
 
 ROOT = Path(__file__).resolve().parents[1]
-ISSUES = "https://github.com/wzhang35/awesome-insane-prompts/issues/new"
+ISSUES = f"https://github.com/{REPO}/issues/new"
 MEDIA_MAX_WIDTH = 608
 MEDIA_MAX_HEIGHT = 360
 PREVIEW_MAX_LENGTH = 150
