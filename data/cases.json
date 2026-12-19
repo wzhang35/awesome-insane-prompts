@@ -564,32 +564,5 @@
       "label": "What happens when a sheep walks back out"
     },
     "preview": "Claude closed the gate once four sheep were inside, then checked the camera again to make sure they stayed put."
-  },
-  {
-    "id": "racing-by-feedback",
-    "group": "make",
-    "task": "build",
-    "author": "@Benjaminsen",
-    "url": "https://x.com/Benjaminsen/status/2127404688232550591",
-    "title": "A 15-level racing game in 492 KiB",
-    "significance": "Six cars, 15 levels and a soundtrack fit under the 1 MB cap. Claude generated the 3D models and music in code, and Benjaminsen says he gave it 443 comments along the way.",
-    "summary": "The compressed download is 503,844 bytes.",
-    "followup": {
-      "url": "https://x.com/Benjaminsen/status/2127404691327696925",
-      "label": "Feedback, token counts and game size"
-    },
-    "result": {
-      "url": "https://compo.tv/w/fast-fable?theater",
-      "label": "Play Fast & Fable",
-      "video": "https://video.twimg.com/amplify_video/2127400856030978048/vid/avc1/1468x720/rtltv27D6S3hS3QS.mp4?tag=29",
-      "video_seconds": 60,
-      "github_video": "https://github.com/user-attachments/assets/b599750c-dab7-4074-bc0f-a279f62f8346"
-    },
-    "evidence": "artifact",
-    "source_language": "en",
-    "source_date": "2026-11-30",
-    "added_on": "2026-12-03",
-    "excerpt": "flesh it out to a full racing game with all the features still staying below the 1mb limit of compo.tv",
-    "preview": "Six cars, 15 levels and a soundtrack fit in 492 KiB. Claude coded the 3D models and music, and the author gave it 443 comments."
   }
 ]

@@ -335,29 +335,6 @@
 
   </details>
 
-- <a id="case-racing-by-feedback"></a><strong>A 15-level racing game in 492 KiB</strong> ·&nbsp;<a href="https://x.com/Benjaminsen/status/2127404688232550591">@Benjaminsen</a><br>Six cars, 15 levels and a soundtrack fit in 492 KiB. Claude coded the 3D models and music, and the author gave it 443 comments.
-
-  <div><a id="media-racing-by-feedback"><div><video src="https://github.com/user-attachments/assets/b599750c-dab7-4074-bc0f-a279f62f8346" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://compo.tv/w/fast-fable?theater">Play Fast &amp; Fable</a></p>
-
-  <p><strong>Prompt excerpt</strong></p>
-
-  <blockquote>flesh it out to a full racing game with all the features still staying below the 1mb limit of compo.tv</blockquote>
-
-  <p>Six cars, 15 levels and a soundtrack fit under the 1 MB cap. Claude generated the 3D models and music in code, and Benjaminsen says he gave it 443 comments along the way.</p>
-
-  <p>The compressed download is 503,844 bytes.</p>
-
-  <p><a href="https://x.com/Benjaminsen/status/2127404691327696925">Feedback, token counts and game size</a></p>
-
-  <p>2026-11-30 · <a href="https://video.twimg.com/amplify_video/2127400856030978048/vid/avc1/1468x720/rtltv27D6S3hS3QS.mp4?tag=29">Original video</a></p>
-
-  </details>
-
 - <a id="case-three-cities"></a><strong>Bridge previews in Cities: Skylines</strong> ·&nbsp;<a href="https://x.com/radshaan/status/2126737836208693490">@radshaan</a><br>Three agents started on the same coastline. A grid let them preview where bridges would land. After 11 hours, they had built different cities.
 
   <div><a id="media-three-cities"><div><video src="https://github.com/user-attachments/assets/b6f7c205-2b09-4185-abdc-3e46c06c4661" controls></video></div></a></div>
