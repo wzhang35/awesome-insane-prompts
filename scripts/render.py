@@ -6,12 +6,16 @@ import subprocess
 from datetime import date, datetime
 from html import escape
 from pathlib import Path
+from textwrap import shorten
 from urllib.parse import urlsplit
 
 from collect import SGT, WINDOW_DAYS, keep_through, post_parts, post_time, recent_post, scheduled_end, window_start
 
 ROOT = Path(__file__).resolve().parents[1]
 ISSUES = "https://github.com/wzhang35/awesome-insane-prompts/issues/new"
+MEDIA_MAX_WIDTH = 440
+MEDIA_MAX_HEIGHT = 260
+PREVIEW_MAX_LENGTH = 82
 TASKS = {
     "create": "Creative work",
     "learn": "Learning & teaching",
@@ -110,6 +114,8 @@ def validate(cases, now, review_day=None):
             checked_text(case["excerpt"])
         checked_text(case["title"])
         checked_text(case["summary"])
+        if "preview" in case and len(checked_text(case["preview"])) > PREVIEW_MAX_LENGTH:
+            raise ValueError(f"keep the README preview to {PREVIEW_MAX_LENGTH} characters: {key}")
         if "significance" in case:
             checked_text(case["significance"])
         if "prompt_idea" in case:
@@ -146,6 +152,10 @@ def validate(cases, now, review_day=None):
                     width = result["image_width"]
                     if type(width) is not int or width < 1:
                         raise ValueError(f"expected a positive image width: {key}")
+                if "image_size" in result:
+                    size = result["image_size"]
+                    if not isinstance(size, list) or len(size) != 2 or any(type(px) is not int or px < 1 for px in size):
+                        raise ValueError(f"expected the original image width and height: {key}")
             if "quote" in result:
                 checked_text(result["quote"])
         if source in sources:
@@ -179,11 +189,16 @@ def html_link(label, url):
     return f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
 
 
-def image_tag(result, width, *, align_right=False):
+def image_tag(result, max_width=MEDIA_MAX_WIDTH, max_height=MEDIA_MAX_HEIGHT, *, align_right=False):
     image = escape(result["image"], quote=True)
     alt = escape(result.get("alt", result["label"]), quote=True)
+    preferred_width = min(result.get("image_width", max_width), max_width)
+    original_width, original_height = result["image_size"]
+    scale = min(1, preferred_width / original_width, max_height / original_height)
+    width = max(1, round(original_width * scale))
+    height = max(1, round(original_height * scale))
     alignment = ' align="right"' if align_right else ""
-    return f'<img src="{image}" alt="{alt}" width="{width}"{alignment}>'
+    return f'<img src="{image}" alt="{alt}" width="{width}" height="{height}"{alignment}>'
 
 
 def source_credit(record):
@@ -203,45 +218,45 @@ def source_credit(record):
 
 def case_item(case):
     title = escape(case["title"])
-    lead = (f'- <a id="case-{case["id"]}"></a><strong>{title}</strong>'
-            f' · {case["source_date"]} · {source_credit(case)}<br>')
+    lead = f'- <a id="case-{case["id"]}"></a><strong>{title}</strong><br>'
     significance = case.get("significance", case["summary"])
+    preview = case.get("preview") or shorten(significance, width=PREVIEW_MAX_LENGTH, placeholder="…")
     result = case.get("result", {})
     video = result.get("video")
     image = result.get("image") if not video else None
     result_url = result.get("url")
     image_source = result.get("image_link", result_url) if image else None
     original_photos = case["url"] + "/photo/"
-    lines = [lead + escape(significance), ""]
+    lines = [lead + escape(preview), ""]
+    actions = []
     if result.get("github_video"):
         # GitHub turns an attachment URL in its own paragraph into a video player.
         lines += ["  " + result["github_video"], ""]
     elif video:
-        lines += ["  " + html_link("Watch the original video", video), ""]
+        actions.append(html_link("Watch video", video))
     elif image:
-        width = result.get("image_width", 448)
-        lines += ["  " + image_tag(result, width), ""]
-    elif result.get("quote"):
-        lines += [f'  <blockquote>{escape(result["quote"])}</blockquote>', ""]
+        if "image_size" in result:
+            lines += ["  " + image_tag(result), ""]
+        else:
+            actions.append(html_link("Open image", image))
     if result_url and result_url not in {video, image, case["url"]}:
-        if result_url != image_source or not result_url.startswith(original_photos):
-            lines += ["  " + html_link(result["label"], result_url), ""]
+        actions.append(html_link(result["label"], result_url))
     details = []
-    disclosure = "Case notes"
-    if case.get("followup"):
-        disclosure = case["followup"]["label"]
+    disclosure = "Notes"
     if "original" in case:
         disclosure = "Original prompt"
         details.append(f'<pre><code>{escape(case["original"])}</code></pre>')
     elif "excerpt" in case:
         disclosure = "Prompt excerpt"
         details.append(f'<blockquote>{escape(case["excerpt"])}</blockquote>')
-    if "image" in result and result.get("quote"):
+    for note in dict.fromkeys((significance, case["summary"])):
+        if note != preview:
+            details.append(f'<p>{escape(note)}</p>')
+    if result.get("quote"):
         details.append(f'<blockquote>{escape(result["quote"])}</blockquote>')
     if case.get("followup"):
         link = case["followup"]
-        link_label = "Read the follow-up" if disclosure == link["label"] else link["label"]
-        details.append(f'<p>{html_link(link_label, link["url"])}</p>')
+        details.append(f'<p>{html_link(link["label"], link["url"])}</p>')
     if image_source and image_source not in {image, result_url, case["url"]}:
         if not image_source.startswith(original_photos):
             details.append(f'<p>{html_link("See the source of this image", image_source)}</p>')
@@ -253,15 +268,16 @@ def case_item(case):
             lines += ["  " + note, ""]
         else:
             details.append(note)
-    if details:
-        if case["summary"] != significance:
-            at = 1 if "original" in case or "excerpt" in case else 0
-            details.insert(at, f'<p>{escape(case["summary"])}</p>')
-        lines += ["  <details>", f"  <summary>{escape(disclosure)}</summary>", ""]
-        for block in details:
-            lines += ["  " + line if line else "" for line in block.split("\n")]
-            lines.append("")
-        lines += ["  </details>", ""]
+    credit = f'{source_credit(case)} · {case["source_date"]}'
+    if result.get("github_video") and video != case["url"]:
+        credit += f' · {html_link("Original video", video)}'
+    details.append(f'<p>{credit}</p>')
+    actions.append(escape(disclosure))
+    lines += ["  <details>", f"  <summary>{' · '.join(actions)}</summary>", ""]
+    for block in details:
+        lines += ["  " + line if line else "" for line in block.split("\n")]
+        lines.append("")
+    lines += ["  </details>", ""]
     return lines
 
 
@@ -278,9 +294,9 @@ def featured_cases(cases):
         featured.extend(recent[:len(FEATURED_CASES) - len(featured)])
 
     lines = []
-    preview = next((case for case in featured if "image" in case.get("result", {})), None)
+    preview = next((case for case in featured if "image_size" in case.get("result", {})), None)
     if preview:
-        lines += [image_tag(preview["result"], "23%", align_right=True), ""]
+        lines += [image_tag(preview["result"], 180, 160, align_right=True), ""]
     for case in featured:
         lines.append("- " + html_link(case["title"], f'#case-{case["id"]}'))
     if featured:
