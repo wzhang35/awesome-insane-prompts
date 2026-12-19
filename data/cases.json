@@ -179,16 +179,15 @@
     "source_date": "2026-12-14",
     "added_on": "2026-12-14",
     "url": "https://x.com/iVinay/status/2132196698084807115",
-    "title": "Walk beyond the path of a phone camera",
-    "significance": "Vinay used AI to turn a 29.5-second iPhone video into a 3D street. Open Compare, find the blue sedan in frame 3 of 9, then choose View in 3D to walk away from the camera’s route.",
-    "summary": "At 7.4 seconds, the lamp and blue car line up roughly with the recording. The house fronts and car shapes show where the reconstruction takes liberties.",
+    "title": "Walk a route the iPhone never filmed",
+    "significance": "One prompt turned Vinay’s 29.5-second iPhone walk through San Francisco into a 4.3 MB webpage you can walk around in. The video puts the phone footage on the left and the AI-built street on the right. In the final three seconds, the 3D view follows a route his camera never took.",
+    "summary": "In the interactive demo, open Compare and advance to frame 3 of 9. Look for the lamppost and blue sedan in both views. The car’s shape changes, but it’s in roughly the same spot. Choose View in 3D to leave the camera’s route.",
     "result": {
       "url": "https://duboce-walk.layerpath.chatgpt.site/",
       "label": "Walk down the street",
-      "image": "https://duboce-walk.layerpath.chatgpt.site/frames/c-005.jpg",
-      "image_link": "https://duboce-walk.layerpath.chatgpt.site/",
-      "image_width": 300,
-      "alt": "Reconstructed street at 7.4 seconds with a lamp, a blue sedan and a row of gabled houses"
+      "video": "https://video.twimg.com/amplify_video/2132194232295436288/vid/avc1/1080x960/QpaHnIoemANvxhCV.mp4?tag=29",
+      "video_seconds": 20,
+      "github_video": "https://github.com/user-attachments/assets/115aef74-a525-41f0-ac5a-8a7d74c656f0"
     },
     "followup": {
       "url": "https://x.com/iVinay/status/2132196699594768424",

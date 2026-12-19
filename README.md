@@ -14,16 +14,16 @@
 
 ## Creative work
 
-- <a id="case-walk-beyond-the-camera"></a><strong>Walk beyond the path of a phone camera</strong> · 2026-12-14 · <a href="https://x.com/iVinay/status/2132196698084807115">@iVinay</a><br>Vinay used AI to turn a 29.5-second iPhone video into a 3D street. Open Compare, find the blue sedan in frame 3 of 9, then choose View in 3D to walk away from the camera’s route.
+- <a id="case-walk-beyond-the-camera"></a><strong>Walk a route the iPhone never filmed</strong> · 2026-12-14 · <a href="https://x.com/iVinay/status/2132196698084807115">@iVinay</a><br>One prompt turned Vinay’s 29.5-second iPhone walk through San Francisco into a 4.3 MB webpage you can walk around in. The video puts the phone footage on the left and the AI-built street on the right. In the final three seconds, the 3D view follows a route his camera never took.
 
-  <img src="https://duboce-walk.layerpath.chatgpt.site/frames/c-005.jpg" alt="Reconstructed street at 7.4 seconds with a lamp, a blue sedan and a row of gabled houses" width="300">
+  https://github.com/user-attachments/assets/115aef74-a525-41f0-ac5a-8a7d74c656f0
 
   <a href="https://duboce-walk.layerpath.chatgpt.site/">Walk down the street</a>
 
   <details>
   <summary>See the prompt and the author’s camera estimates</summary>
 
-  <p>At 7.4 seconds, the lamp and blue car line up roughly with the recording. The house fronts and car shapes show where the reconstruction takes liberties.</p>
+  <p>In the interactive demo, open Compare and advance to frame 3 of 9. Look for the lamppost and blue sedan in both views. The car’s shape changes, but it’s in roughly the same spot. Choose View in 3D to leave the camera’s route.</p>
 
   <p><a href="https://x.com/iVinay/status/2132196699594768424">Read the follow-up</a></p>
 
