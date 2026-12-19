@@ -436,12 +436,12 @@
     "id": "three-cities",
     "group": "challenge",
     "task": "build",
-    "title": "Bridge previews in Cities: Skylines",
-    "significance": "Three AI agents started with the same coastline. A coordinate grid let them see where a bridge would land before placing it.",
-    "summary": "The runs lasted 11 hours and produced different cities. The author found that the game masked some mistakes, such as removing vehicles that stayed stuck in traffic.",
+    "title": "Three AIs build in Cities: Skylines",
+    "significance": "Ishan’s mod gave the agents an overhead coordinate grid and written game state. They could see where a bridge would land before placing it.",
+    "summary": "The game removed vehicles that stayed stuck in traffic and boosted tax income when cash flow ran low. Those safeguards made the scores too similar to rank the models reliably.",
     "result": {
       "url": "https://ishanr.ai/writing/cities-skylines-ai/",
-      "label": "See the bridge preview",
+      "label": "Compare the three cities",
       "image": "data/previews/three-cities.jpg",
       "alt": "11-hour city scoreboard comparing population, happiness, traffic and transit across three models",
       "video": "https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4",
@@ -454,7 +454,7 @@
     "source_language": "en",
     "source_date": "2026-11-29",
     "added_on": "2026-12-02",
-    "preview": "Three agents started on the same coastline. A grid let them preview where bridges would land. After 11 hours, they had built different cities."
+    "preview": "Three AIs got the same coastline and 11 hours. One built a metropolis, one ringed a park with towers, and one curved roads around hills."
   },
   {
     "id": "watercolor-tree",

@@ -335,18 +335,18 @@
 
   </details>
 
-- <a id="case-three-cities"></a><strong>Bridge previews in Cities: Skylines</strong> ·&nbsp;<a href="https://x.com/radshaan/status/2126737836208693490">@radshaan</a><br>Three agents started on the same coastline. A grid let them preview where bridges would land. After 11 hours, they had built different cities.
+- <a id="case-three-cities"></a><strong>Three AIs build in Cities: Skylines</strong> ·&nbsp;<a href="https://x.com/radshaan/status/2126737836208693490">@radshaan</a><br>Three AIs got the same coastline and 11 hours. One built a metropolis, one ringed a park with towers, and one curved roads around hills.
 
   <div><a id="media-three-cities"><div><video src="https://github.com/user-attachments/assets/b6f7c205-2b09-4185-abdc-3e46c06c4661" controls></video></div></a></div>
 
   <details>
   <summary>More details</summary>
 
-  <p><a href="https://ishanr.ai/writing/cities-skylines-ai/">See the bridge preview</a></p>
+  <p><a href="https://ishanr.ai/writing/cities-skylines-ai/">Compare the three cities</a></p>
 
-  <p>Three AI agents started with the same coastline. A coordinate grid let them see where a bridge would land before placing it.</p>
+  <p>Ishan’s mod gave the agents an overhead coordinate grid and written game state. They could see where a bridge would land before placing it.</p>
 
-  <p>The runs lasted 11 hours and produced different cities. The author found that the game masked some mistakes, such as removing vehicles that stayed stuck in traffic.</p>
+  <p>The game removed vehicles that stayed stuck in traffic and boosted tax income when cash flow ran low. Those safeguards made the scores too similar to rank the models reliably.</p>
 
   <p>2026-11-29 · <a href="https://video.twimg.com/amplify_video/2126737265535987712/vid/avc1/1280x720/LUbLGbjhwwP45sV-.mp4">Original video</a></p>
 
