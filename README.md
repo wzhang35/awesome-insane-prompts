@@ -316,25 +316,6 @@
 
   </details>
 
-- <a id="case-silent-teammates"></a><strong>Solo training vs. AI teamwork</strong> ·&nbsp;<a href="https://x.com/Thom_Wolf/status/2133692071576023145">@Thom_Wolf</a><br>Solo training raised individual math accuracy from 50.5% to 54.2%. For agents working in fours, accuracy fell from 69.8% to 60.6%.
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://huggingface.co/blog/smolswarm">Compare training runs</a></p>
-
-  <p>Training on correct solo solutions raised math accuracy from 50.5% to 54.2% when agents worked alone. For agents working in fours, it fell from 69.8% to 60.6%. Nobody posted a message in 57.6% of those teams.</p>
-
-  <p>The SmolSwarm researchers report 76% individual accuracy on AoPS Bench for agents working in fours after training on collaborative runs. To repeat the experiment, check which runs qualify. The published filter checks the individual answer and message board activity. It does not require a correct team answer, and reading the board can count.</p>
-
-  <blockquote>Nearly 80% of Solo-SFT agents never posted a message, and over half of all teams completed their task without exchanging a single message.</blockquote>
-
-  <p><a href="https://github.com/huggingface/smol-swarm/blob/0777379572dbd3eda7d0545d2c8dfa2472e0db42/data/filter/clean_collab.py#L116-L147">Check which training examples pass the filter</a></p>
-
-  <p>2026-12-18</p>
-
-  </details>
-
 - <a id="case-ancient-atlas-id-audit"></a><strong>Check map pins by place name</strong> ·&nbsp;<a href="https://x.com/BenchStack/status/2131202616873099555">@BenchStack</a><br>All 47 AI-suggested place IDs returned a successful response. The atlas maker found 14 wrong matches, including a pin for Tyre at Tricomia.
 
   <img src="https://pbs.twimg.com/media/HZONdQGaMAAJdTY?format=jpg&amp;name=medium" alt="The author’s audit map shows mistaken AI-suggested locations and their corrected pins" width="603" height="360">
