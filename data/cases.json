@@ -364,7 +364,7 @@
       "url": "https://github.com/QinghongLin/paperdoctor",
       "label": "Read the authors’ verification and rerun workflow"
     },
-    "preview": "A paper says the model replays examples every ten steps. The default config says every step, and the review flags the mismatch for checking."
+    "preview": "The paper says to replay training examples every 10 steps. The default config says every step. PaperDoctor puts the two side by side."
   },
   {
     "id": "creature-geometry-spec",
