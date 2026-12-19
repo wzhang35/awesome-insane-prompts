@@ -572,36 +572,6 @@
     "preview": "Claude redrew Berlin in GTA VI’s colors using real map data, down to the city’s blue rooftops and turquoise waterways."
   },
   {
-    "id": "classroom-feedback",
-    "group": "make",
-    "task": "learn",
-    "evidence": "artifact",
-    "author": "@gdrpaul",
-    "source_language": "en",
-    "source_date": "2026-12-02",
-    "added_on": "2026-12-04",
-    "url": "https://x.com/gdrpaul/status/2127824193475797355",
-    "title": "Sync EEG with quiz feedback",
-    "significance": "A student guessed whether each photo was real or AI-generated. Claude Code marked when the student saw “correct” or “wrong” on the EEG clock. In that one session, the plotted trace dipped further after “wrong.”",
-    "summary": "The professor says Claude Code built both tasks and marked events on the EEG clock. The driving game produced just one crash in 20 rounds. In a separate photo quiz, the student guessed whether each image was real or AI-generated. The graph groups trials by the feedback the student saw at time zero. This was one session with one student. Confidence and response time also differed between groups.",
-    "result": {
-      "url": "https://hsmu-quiz.vercel.app/chicken",
-      "label": "Try the first task (Korean)",
-      "image": "https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&name=medium",
-      "image_link": "https://x.com/gdrpaul/status/2127824209812611525/photo/1",
-      "alt": "EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared.",
-      "image_size": [
-        1200,
-        1170
-      ]
-    },
-    "followup": {
-      "url": "https://x.com/gdrpaul/status/2127824225323086085",
-      "label": "How the two tasks differed"
-    },
-    "preview": "Claude Code synced quiz feedback with the EEG clock. In one session with one student, the trace dipped further after “wrong.”"
-  },
-  {
     "id": "census-game-map",
     "group": "make",
     "task": "work",

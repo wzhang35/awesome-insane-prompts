@@ -219,27 +219,6 @@
 
   </details>
 
-- <a id="case-classroom-feedback"></a><strong>Sync EEG with quiz feedback</strong> ·&nbsp;<a href="https://x.com/gdrpaul/status/2127824193475797355">@gdrpaul</a><br>Claude Code synced quiz feedback with the EEG clock. In one session with one student, the trace dipped further after “wrong.”
-
-  <img src="https://pbs.twimg.com/media/HYeMFNAbsAABEBk?format=jpg&amp;name=medium" alt="EEG traces for correct and wrong feedback at FCz and Cz. Yellow marks 250–350 milliseconds after feedback appeared." width="369" height="360">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://hsmu-quiz.vercel.app/chicken">Try the first task (Korean)</a></p>
-
-  <p>A student guessed whether each photo was real or AI-generated. Claude Code marked when the student saw “correct” or “wrong” on the EEG clock. In that one session, the plotted trace dipped further after “wrong.”</p>
-
-  <p>The professor says Claude Code built both tasks and marked events on the EEG clock. The driving game produced just one crash in 20 rounds. In a separate photo quiz, the student guessed whether each image was real or AI-generated. The graph groups trials by the feedback the student saw at time zero. This was one session with one student. Confidence and response time also differed between groups.</p>
-
-  <p><a href="https://x.com/gdrpaul/status/2127824225323086085">How the two tasks differed</a></p>
-
-  <p><a href="https://x.com/gdrpaul/status/2127824209812611525/photo/1">See the source of this image</a></p>
-
-  <p>2026-12-02</p>
-
-  </details>
-
 - <a id="case-push-up-cutaway"></a><strong>Elbow motion in a push-up</strong> ·&nbsp;<a href="https://x.com/Nyxera0x/status/2127409127081087229">@Nyxera0x</a><br>The first AI drawing put a kneecap at the elbow. Tracking the animation revealed a second mistake in how it estimated the tendon’s leverage.
 
   <div><a id="media-push-up-cutaway"><div><video src="https://github.com/user-attachments/assets/2c99edcb-3e86-450b-9045-e26b672466db" controls></video></div></a></div>
